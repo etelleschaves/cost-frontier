@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-11-23T20:53:07.357743Z",
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r2",
+  "baselineFileCount": 29,
+  "unchangedFileCount": 29,
+  "files": [
+    {
+      "path": "apps/web/public/snapshots/fcf-2026-11-22-r1-osdk-2026-11-23T01-30-36-107Z/validation-report.json",
+      "bytes": 1322,
+      "sha256": "2091c836318d6d2ef3a35f1d30ff1f9d9e56899dbcb3172bfa4dd447d4f9b753"
+    },
+    {
+      "path": "apps/web/public/snapshots/fcf-2026-11-22-r1-osdk-2026-11-23T01-30-36-107Z/snapshot.json",
+      "bytes": 7317271,
+      "sha256": "d86b8b1d83f275966a83ff338f43a38ed6623896ae658c346c59b30414e539fd"
+    },
+    {
+      "path": "apps/web/public/snapshots/fcf-2026-11-22-r1-osdk-2026-11-23T01-30-36-107Z/baseline-results.json",
+      "bytes": 1240008,
+      "sha256": "13f94d45e2e78a6dfa88f672057cde5537c2340ab37a629019cbb5fa83f4e19a"
+    },
+    {
+      "path": "apps/web/public/snapshots/fcf-2026-11-22-r1-osdk-2026-11-23T01-30-36-107Z/manifest.json",
+      "bytes": 2002,
+      "sha256": "78b113d883546b2c68016bca5fdf47b01f5529c991962858896edacfbddfb9fb"
+    },
+    {
+      "path": "apps/web/public/snapshots/warehouses/fcf-warehouses-2026-11-22-r1-osdk-2026-11-23T04-55-04-728Z/validation-report.json",
+      "bytes": 1194,
+      "sha256": "2582db1bf30c94ad6094a12eff2f71f655afba2636a082bcbfdef7b708d51a20"
+    },
+    {
+      "path": "apps/web/public/snapshots/warehouses/fcf-warehouses-2026-11-22-r1-osdk-2026-11-23T04-55-04-728Z/manifest.json",
+      "bytes": 926,
+      "sha256": "b69d60247cc0bf376958593000be7c99641a82a538b5613de5f187312823fa8e"
+    },
+    {
+      "path": "apps/web/public/snapshots/warehouses/fcf-warehouses-2026-11-22-r1-osdk-2026-11-23T04-55-04-728Z/catalog.json",
+      "bytes": 32853,
+      "sha256": "6edf2198feea8ebaec7009a14f809ce0c5a982c88e23b25a40a989751fec47e0"
+    },
+    {
+      "path": "apps/web/public/snapshots/current/validation-report.json",
+      "bytes": 1322,
+      "sha256": "2091c836318d6d2ef3a35f1d30ff1f9d9e56899dbcb3172bfa4dd447d4f9b753"
+    },
+    {
+      "path": "apps/web/public/snapshots/current/snapshot.json",
+      "bytes": 7317271,
+      "sha256": "d86b8b1d83f275966a83ff338f43a38ed6623896ae658c346c59b30414e539fd"
+    },
+    {
+      "path": "apps/web/public/snapshots/current/baseline-results.json",
+      "bytes": 1240008,
+      "sha256": "13f94d45e2e78a6dfa88f672057cde5537c2340ab37a629019cbb5fa83f4e19a"
+    },
+    {
+      "path": "apps/web/public/snapshots/current/manifest.json",
+      "bytes": 2002,
+      "sha256": "78b113d883546b2c68016bca5fdf47b01f5529c991962858896edacfbddfb9fb"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-warehouse-routes-2026-11-23-r1-osdk-2026-11-23T15-18-27-744Z/model.json",
+      "bytes": 3246878,
+      "sha256": "7c0009a7af958af99f59622e46a2950ff892acf880e802df42e4a2f7c7581264"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-warehouse-routes-2026-11-23-r1-osdk-2026-11-23T15-18-27-744Z/validation-report.json",
+      "bytes": 1390,
+      "sha256": "23939c9fa95aa6228969e6dc9921e733376568738cbb437f9f5e79cdceadc54e"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-warehouse-routes-2026-11-23-r1-osdk-2026-11-23T15-18-27-744Z/manifest.json",
+      "bytes": 1025,
+      "sha256": "95eadb09d7ff7d41359b2159fa4cf9dcde1871000a70d14c614ec645265ad92b"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-2026-11-22-r1-osdk-2026-11-23T03-13-23-459Z/model.json",
+      "bytes": 3196242,
+      "sha256": "5645313116d7f7c1ee78659eccbf6c7e5485bf413935cf5fe3695ce9038ff4ca"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-2026-11-22-r1-osdk-2026-11-23T03-13-23-459Z/validation-report.json",
+      "bytes": 1028,
+      "sha256": "b47bd739fbc3579eead7ebf0fad97ba33e7008fa3fd08a8aea772b8c6544faf7"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-2026-11-22-r1-osdk-2026-11-23T03-13-23-459Z/manifest.json",
+      "bytes": 911,
+      "sha256": "c541e77ae095dc74a00de3c9e9f4ac5dcc045054430247fbbaedbb9fd4c63a49"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-multi-origin-2026-11-22-r1-osdk-2026-11-23T04-11-40-839Z/model.json",
+      "bytes": 3129773,
+      "sha256": "373606ea3990c6e70fdc4303f4cc9fb68e8013db95473b9d23a3a7706d22f4b9"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-multi-origin-2026-11-22-r1-osdk-2026-11-23T04-11-40-839Z/validation-report.json",
+      "bytes": 1241,
+      "sha256": "9cd25bcd7958b02fb8439e801a8e9810ef9783d91a19372a7121e1ea1297e665"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-multi-origin-2026-11-22-r1-osdk-2026-11-23T04-11-40-839Z/manifest.json",
+      "bytes": 962,
+      "sha256": "bb47497c620ff6213d1f8026059eff64f74e4c1266ae740f5a42c21b26ca8590"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-road-grid-2026-11-23-r1-osdk-2026-11-23T18-53-07-898Z/model.json",
+      "bytes": 10550847,
+      "sha256": "c77ffce16a92c0216c3073e62dc9d5c28cf5a4a68af992d4e704f17de0e1532c"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-road-grid-2026-11-23-r1-osdk-2026-11-23T18-53-07-898Z/validation-report.json",
+      "bytes": 2775,
+      "sha256": "41d82bdc80305038ad6844ac8efe1684326e9391d39d7ad5530df4ceeacd2985"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-road-grid-2026-11-23-r1-osdk-2026-11-23T18-53-07-898Z/manifest.json",
+      "bytes": 1013,
+      "sha256": "12051f973c7c7a352e3db3c9597b3eeb93f04aa3ad45362ee06b3da235cea6d1"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-warehouse-routes-2026-11-23-r2-osdk-2026-11-23T16-05-48-727Z/model.json",
+      "bytes": 3246832,
+      "sha256": "125d9a9683c1b68c874bc71a94eeae2b86b84b4ab9d0805f9c408a02d733b6fd"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-warehouse-routes-2026-11-23-r2-osdk-2026-11-23T16-05-48-727Z/validation-report.json",
+      "bytes": 1390,
+      "sha256": "0f9b2b2bbf3beec34cb7475a400f7038a22c53bca3fc9084cd56ad53b2cf45e4"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-warehouse-routes-2026-11-23-r2-osdk-2026-11-23T16-05-48-727Z/manifest.json",
+      "bytes": 1025,
+      "sha256": "a61042df74dd1b56af54c091b148797ade8fc0f261b4bb60e79748f0ca2f582e"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-warehouse-routes-2026-11-23-r3-osdk-2026-11-23T17-03-25-964Z/model.json",
+      "bytes": 9182178,
+      "sha256": "afd5ae8da0198f5dbec05e11115169e4872328893e7372e96a0295070ffd2914"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-warehouse-routes-2026-11-23-r3-osdk-2026-11-23T17-03-25-964Z/validation-report.json",
+      "bytes": 1398,
+      "sha256": "48c337dde9b28cea7880b47697759a920ab73a84a262680f7e63df1ef79d325f"
+    },
+    {
+      "path": "apps/web/public/snapshots/isocost/fcf-isocost-warehouse-routes-2026-11-23-r3-osdk-2026-11-23T17-03-25-964Z/manifest.json",
+      "bytes": 1026,
+      "sha256": "477f0eceb4a1c35ce6820e7c092bd716f1d750734cba4ad7d8f1776865f3ca4b"
+    }
+  ]
+}

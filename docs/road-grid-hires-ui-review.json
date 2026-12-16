@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "road-grid-ui-review-1",
+  "reviewDate": "2026-11-23",
+  "status": "actual-export-and-desktop-verified-pending-final-package-and-hosted-compact-qa",
+  "scope": "The all-center tests and performance measurements below retain their local-reference identity. Actual authenticated OSDK export equivalence and desktop browser observations are recorded separately. Final packaging, hosted compact/mobile checks, and the postpublication receipt remain pending.",
+  "identity": {
+    "modelVersion": "isocost-4.3.0",
+    "releaseId": "fcf-isocost-road-grid-2026-11-23-r2",
+    "sourcePayloadSha256": "689e47b7bf2f218da321281d5fbf1dbb1836df8d0e37b4d01e3f2bd74af6aa1a",
+    "sourceMatrixSha256": "c90cd276a06735685eb081cdb118810b4de790dd133d181a2466cc05b855a5b4",
+    "sourceResponseDigestSha256": "f8d0ba9d3ec3a50d18d6a5ead37b9410ba76c0713d1418f6ec9dd74ad673ad11",
+    "referenceAssemblyTimestamp": "2026-11-23T21:00:00.000Z",
+    "referenceSnapshotId": "fcf-isocost-road-grid-2026-11-23-r2-osdk-2026-11-23T21-00-00-000Z",
+    "referenceIdentityNote": "The timestamp and snapshot ID above are local test-fixture metadata, not evidence of an actual OSDK export.",
+    "actualExportSnapshotId": "fcf-isocost-road-grid-2026-11-23-r2-osdk-2026-11-23T20-52-32-875Z",
+    "actualExportedAt": "2026-11-23T20:52:32.875Z",
+    "selectedArtifactSha256": "27671cfa2288fb6e56c860c3b691fd431afed69b3ea18b275931db791e215626",
+    "selectedArtifactBytes": 23950603,
+    "fixturePaths": ["tools/foundry-road-grid-hires/fixtures/reference-records.json", "tools/foundry-road-grid-hires/fixtures/reference-control.json"]
+  },
+  "source": {
+    "serviceUrl": "https://router.project-osrm.org/table/v1/driving/",
+    "retrievedAt": "2026-11-23T19:47:51.065625Z",
+    "completedAt": "2026-11-23T20:15:41.382276Z",
+    "requestCount": 557,
+    "providerDataVersions": [null],
+    "grid": { "width": 400, "height": 240, "bounds": [-125, 24, -66, 50], "projection": "mercator", "sampleLocation": "cell-center" },
+    "landCenters": 53946,
+    "perGatewayStatusCounts": { "routed": 48060, "snap-too-far": 5876, "no-route": 10, "offshore": 42054 },
+    "maxSnapDistanceMeters": 2000,
+    "offshoreMeaning": "Excluded by the contiguous-US sampling mask; the legacy status name can include non-US land and does not mean every excluded center is water."
+  },
+  "verification": {
+    "commands": ["npx vitest run --root . tests/road-grid-surface.test.ts tests/road-grid-sources.test.ts --maxWorkers=1", "npx tsc --noEmit"],
+    "targetedTests": { "passed": 21, "failed": 0, "durationSeconds": 14.27 },
+    "typeScript": "passed",
+    "centerScenarioChecks": 161838,
+    "scenarios": [
+      { "origin": "CNSGH", "cargoValueUsd": 80000, "deliveryDays": 45, "budgetUsd": 5000, "laDelayDays": 0 },
+      { "origin": "DEHAM", "cargoValueUsd": 300000, "deliveryDays": 30, "budgetUsd": 5500, "laDelayDays": 7 },
+      { "origin": "BRSSZ", "cargoValueUsd": 80000, "deliveryDays": 0, "budgetUsd": 7000, "laDelayDays": 0, "note": "Direct-engine edge case outside the UI delivery slider range; verifies the all-deadline-excluded mask." }
+    ],
+    "sharedScenarioInputs": { "costBasis": "economic", "annualCapitalRate": 0.12 },
+    "checks": [
+      "Every land center has exactly the independently evaluated cost band, unrounded feasible gateway winner, affordability state, and availability/deadline mask.",
+      "Independent scanline intersections verify rendered polygon membership, including holes and overlaps, at all 53946 centers in each scenario.",
+      "Budget-only changes preserve cost, gateway, no-road geometry and field identity.",
+      "Budget and gateway frontier lines separate differing known feasible categories only; no unavailable-hole or coastline outlines are introduced.",
+      "All-over-budget fading uses a unified cached polygon mask, not separate cost-band polygons that could create internal antialias seams.",
+      "400x240 geometry tests, exact ties, zero values, partial gateway availability, clipping, and legacy 200x120 source checks pass.",
+      "Source writer tests cover budget-only updates, changed cost inputs, map recreation, style reset, source replacement, null responses, and legacy responses."
+    ]
+  },
+  "performance": {
+    "method": "Three local Node trials using the same actual-source reference model before and after caching. Browser frame rate, network transfer, and MapLibre draw time are not measured here. Host load, JIT and garbage collection vary; ranges are observations, not guaranteed latency or isolated causal speedup estimates.",
+    "units": "milliseconds",
+    "before": {
+      "jsonParse": [123, 168.2], "mainValidation": [132.6, 242.4], "oneTimeModelClone": [201.2, 400.4],
+      "coldSurfaceIncludingWorkerValidation": [520.5, 1091.5], "originRebuild": [381.5, 473.6], "highCargoRebuild": [403.5, 532.6],
+      "mixedBudgetUpdate": [81, 163.5], "allAffordableBudgetUpdate": [70.6, 124.1], "resultClone": [18.6, 28.5]
+    },
+    "after": {
+      "jsonParse": [81.3, 146.8], "mainValidation": [71, 167.6], "oneTimeModelClone": [120.2, 342.1],
+      "coldSurfaceIncludingWorkerValidation": [358.6, 476.5], "originRebuild": [177.7, 306], "highCargoRebuild": [276.4, 303.3],
+      "mixedBudgetUpdate": [44.8, 89.5], "allAffordableBudgetUpdate": [0.4, 0.6], "resultClone": [8.6, 13.8]
+    },
+    "measuredSourceBytes": 23950602,
+    "defaultSerializedGeometryBytesBefore": 1520755,
+    "defaultSerializedGeometryBytesAfter": 1594226,
+    "largestMeasuredSerializedGeometryBytesAfter": 1660493,
+    "largestMeasuredGeometryScenario": "Changed-origin default scenario (Hamburg, cargo $80000, delivery 45 days, budget $7000). This is the largest observed among the benchmark presets, not a proven global maximum.",
+    "additionalStressScope": "All three origins at $1000000 cargo/90 days/$20000 budget and $300000 cargo/30 days/$5000 budget; observed post-change calculations 164.5-506.8 ms."
+  },
+  "actualExportVerification": {
+    "status": "passed",
+    "comparisonCheckedAt": "2026-11-23T20:52:57.332077Z",
+    "comparisonReceipt": "docs/foundry-road-grid-hires-comparison.json",
+    "pricingReceipt": "docs/road-grid-hires-pricing-review.json#actualExportValidation",
+    "numericValuesCompared": 432882,
+    "numericDifferences": 0,
+    "maximumAbsoluteDifference": 0,
+    "sourceMetadataRouteOriginAndWarehouseDifferences": 0,
+    "rawRoadMatrixExact": true,
+    "payloadHashMatchesReference": true,
+    "selectedMatchesImmutableArtifact": true,
+    "manifestHashesAndSizesVerified": true,
+    "pricingAudit": "passed"
+  },
+  "desktopBrowserVerification": {
+    "status": "passed-for-listed-checks",
+    "performedBy": "Root agent using CUA on the selected actual-export desktop preview; reported in this task.",
+    "snapshotId": "fcf-isocost-road-grid-2026-11-23-r2-osdk-2026-11-23T20-52-32-875Z",
+    "checks": [
+      "Provenance dialog displays the exact actual snapshot, model isocost-4.3.0, and 240 grid chunks.",
+      "The map legend displays 400 × 240.",
+      "At a $5000 budget, Chicago remains $5458 via Savannah and is correctly above budget.",
+      "Hamburg to Chicago displays $4113 via New York; Santos to Chicago displays $4585 via Savannah.",
+      "The gateway layer does not draw border halos around no-road holes.",
+      "A 25-day delivery limit puts Chicago outside the delivery limit, with distinct no-road and deadline masks in the legend.",
+      "No console errors were observed."
+    ],
+    "limitations": "This records the reported desktop checks only. It is not a browser performance benchmark, hosted-site verification, or final compact/mobile QA receipt."
+  },
+  "renderingAndCaching": {
+    "values": "Exact sampled-cell classifications and coast clipping are preserved. No blur, interpolated road distance, proxy fallback, nearest-neighbor gap fill, or snapping-limit relaxation is used.",
+    "unavailable": "No-road/snap-rejected/excluded samples retain the neutral no-routable-sample mask. Routable samples outside the delivery limit use a separate mask. Neither receives a winner or affordability classification.",
+    "finiteResolution": "The UI reports model.grid dimensions dynamically and states that exact destinations may vary within a cell. Named destinations and clicked points keep their separate exact-coordinate road evaluations.",
+    "visualNoise": "Road-grid cost-band outlines are hidden. Gateway lines draw only shared known feasible boundaries, so unavailable holes do not gain white border halos.",
+    "worker": "The full model is sent once per worker/snapshot; scenario messages reuse it. Model validation occurs once in the main loader and once when the worker initializes its grid cache, not on each slider change.",
+    "geometry": "The source-invariant no-road geometry is cached per immutable model. All-affordable polygons reuse already-clipped feasible cost bands; all-over-budget fading lazily caches a unified feasible mask. Mixed-budget calculations retain exact shared-edge frontiers.",
+    "mapSources": "A field key includes model version, release, snapshot, source hash, and all non-budget scenario inputs. Budget-only replies update affordability sources without retiling unchanged cost, gateway, or unavailable sources. Source identity and style.load invalidation refill recreated maps/styles."
+  },
+  "pendingEvidence": ["Final full-suite and production package validation", "Hosted compact/mobile checks", "Postpublication parent receipt"]
+}

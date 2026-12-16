@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "level": "financial",
+  "provenance": "seeded-development",
+  "snapshotId": "seeded-local-20261122-v1",
+  "checks": [
+    "Schema versions, field types, safe integer cents, unique release-scoped IDs",
+    "Source references, route/customer/charge joins, nullable costs with reason codes, invoice/accrual separation",
+    "Effective-date uniqueness, baseline cost completeness, cohort conservation, fixed adoption periods and lead-in dates",
+    "Calendar validity, required release population, 80 eligible golden containers per forecast month",
+    "Shared-engine baseline reset and independently specified 120-container / $16,000 contribution / -$48,000 revenue fixture",
+    "External manifest identity, required file list, declared bytes and SHA-256 payload integrity"
+  ],
+  "warnings": [
+    "This is a locally seeded development fixture; the real Foundry OSDK integration gate is not yet satisfied."
+  ],
+  "counts": {
+    "locations": 28,
+    "routes": 72,
+    "rateComponents": 288,
+    "customers": 75,
+    "customerOffers": 225,
+    "servicingAssumptions": 225,
+    "forecastCohorts": 226,
+    "capacity": 21,
+    "financingTerms": 1,
+    "shipments": 5400,
+    "shipmentCharges": 16200,
+    "sources": 3
+  },
+  "errors": [],
+  "golden": {
+    "migratedContainers": 120,
+    "contributionDeltaCents": 1600000,
+    "revenueDeltaCents": -4800000,
+    "bridgeResidualCents": 0
+  }
+}

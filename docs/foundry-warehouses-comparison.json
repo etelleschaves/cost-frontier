@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-11-23T04:55:18.976Z",
+  "purpose": "Audit of the selected actual warehouse OSDK artifact against frozen public research and immutable release files; no network calls, source changes or deployment claim.",
+  "actualSnapshotId": "fcf-warehouses-2026-11-22-r1-osdk-2026-11-23T04-55-04-728Z",
+  "actualExportedAt": "2026-11-23T04:55:04.728Z",
+  "sourcePayloadSha256": "fe282054ff9650fc8fbaf9e385d3de1d68f4305975f8166604c3cdd34da36af3",
+  "expectedSourcePayloadSha256": "fe282054ff9650fc8fbaf9e385d3de1d68f4305975f8166604c3cdd34da36af3",
+  "selectedPath": "apps/web/public/maps/warehouses.json",
+  "immutablePath": "apps/web/public/snapshots/warehouses/fcf-warehouses-2026-11-22-r1-osdk-2026-11-23T04-55-04-728Z",
+  "selectedCatalogBytes": 32853,
+  "selectedCatalogSha256": "6edf2198feea8ebaec7009a14f809ce0c5a982c88e23b25a40a989751fec47e0",
+  "frozenSeedCsvSha256": "a3d8d6079199637193ef168317f500454a82927ca8b1c0d359834bbbb457f3ba",
+  "frozenCatalogJsonSha256": "ce9deae5c520f847bba9bcc4437a06fd0eee8c8a4b52d8b35bf2c5edc6affc13",
+  "facilityCount": 25,
+  "sourceCount": 37,
+  "sourceFieldDifferenceCount": 0,
+  "sourceFieldDifferences": [],
+  "seedCsvDifferenceCount": 0,
+  "seedCsvDifferences": [],
+  "files": [
+    {
+      "path": "catalog.json",
+      "bytes": 32853,
+      "sha256": "6edf2198feea8ebaec7009a14f809ce0c5a982c88e23b25a40a989751fec47e0",
+      "matchesManifest": true
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 1194,
+      "sha256": "2582db1bf30c94ad6094a12eff2f71f655afba2636a082bcbfdef7b708d51a20",
+      "matchesManifest": true
+    }
+  ],
+  "pricing": {
+    "snapshotId": "fcf-isocost-multi-origin-2026-11-22-r1-osdk-2026-11-23T04-11-40-839Z",
+    "sha256": "373606ea3990c6e70fdc4303f4cc9fb68e8013db95473b9d23a3a7706d22f4b9",
+    "expectedSha256": "373606ea3990c6e70fdc4303f4cc9fb68e8013db95473b9d23a3a7706d22f4b9",
+    "unchanged": true
+  },
+  "checks": [
+    {
+      "name": "frozen_seed_csv_sha256",
+      "passed": true
+    },
+    {
+      "name": "catalog_json_equals_uploaded_seed_fields",
+      "passed": true
+    },
+    {
+      "name": "recomputed_frozen_source_digest",
+      "passed": true
+    },
+    {
+      "name": "every_seed_metadata_facility_source_field_unchanged",
+      "passed": true
+    },
+    {
+      "name": "selected_equals_immutable_catalog_bytes",
+      "passed": true
+    },
+    {
+      "name": "export_receipt_identity_counts_and_source_digest",
+      "passed": true
+    },
+    {
+      "name": "catalog_provenance",
+      "passed": true
+    },
+    {
+      "name": "manifest_identity_matches_catalog",
+      "passed": true
+    },
+    {
+      "name": "manifest_required_payload_set",
+      "passed": true
+    },
+    {
+      "name": "manifest_bytes_sha256:catalog.json",
+      "passed": true
+    },
+    {
+      "name": "manifest_bytes_sha256:validation-report.json",
+      "passed": true
+    },
+    {
+      "name": "financially_independent_catalog_validation_passed",
+      "passed": true
+    },
+    {
+      "name": "validation_source_location_status_totals",
+      "passed": true
+    },
+    {
+      "name": "existing_v3_pricing_bytes_unchanged",
+      "passed": true
+    }
+  ],
+  "failedChecks": []
+}

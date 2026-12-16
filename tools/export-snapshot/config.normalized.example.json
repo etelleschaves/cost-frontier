@@ -1,0 +1,211 @@
+{
+  "baseUrl": "https://YOUR-ENROLLMENT.palantirfoundry.com",
+  "ontologyRid": "REPLACE-WITH-ONTOLOGY-RID",
+  "sdkPackage": "@your-generated-app/sdk",
+  "sdkVersion": "REPLACE-WITH-PINNED-VERSION",
+  "releaseId": "fcf-2026-11-22-r1",
+  "sourceManifestPath": "tools/generated/foundry-upload/fcf-source-manifest.json",
+  "publishCurrent": true,
+  "releaseControl": {
+    "exportName": "FcfReleaseControl",
+    "releaseProperty": "releaseId",
+    "statusProperty": "status",
+    "countsProperty": "countsJson",
+    "revisionProperty": "sourceRevision",
+    "readyValue": "ready"
+  },
+  "oauth": {
+    "clientId": "REPLACE-WITH-PUBLIC-CLIENT-ID",
+    "redirectUri": "http://localhost:8788/callback",
+    "scopes": [
+      "api:use-ontologies-read"
+    ]
+  },
+  "collections": {
+    "locations": {
+      "exportName": "FcfLocation",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "name": "name",
+        "kind": "kind",
+        "longitude": "longitude",
+        "latitude": "latitude",
+        "region": "region",
+        "sourceId": "sourceId"
+      }
+    },
+    "routes": {
+      "exportName": "FcfRoute",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "name": "name",
+        "originId": "originId",
+        "gatewayId": "gatewayId",
+        "destinationId": "destinationId",
+        "inlandMode": "inlandMode",
+        "oceanDays": "oceanDays",
+        "dwellDays": "dwellDays",
+        "inlandDays": "inlandDays",
+        "available": "available",
+        "unavailableReason": "unavailableReason",
+        "equipment": "equipment",
+        "serviceScope": "serviceScope",
+        "sourceId": "sourceId"
+      }
+    },
+    "rateComponents": {
+      "exportName": "FcfRateComponent",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "routeId": "routeId",
+        "code": "code",
+        "label": "label",
+        "amountCents": "amountCents",
+        "required": "required",
+        "missingReason": "missingReason",
+        "validFrom": "validFrom",
+        "validTo": "validTo",
+        "sourceId": "sourceId"
+      }
+    },
+    "customers": {
+      "exportName": "FcfCustomer",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "name": "name",
+        "segment": "segment",
+        "destinationId": "destinationId",
+        "baselineRouteId": "baselineRouteId",
+        "inventoryValueCents": "inventoryValueCents",
+        "annualCapitalRate": "annualCapitalRate",
+        "maxTransitDays": "maxTransitDays",
+        "inventoryHoldingDays": "inventoryHoldingDays",
+        "collectionDays": "collectionDays",
+        "supplierPaymentOffsetDays": "supplierPaymentOffsetDays",
+        "financingEligible": "financingEligible",
+        "financingEligibilityReason": "financingEligibilityReason",
+        "demoCohort": "demoCohort",
+        "sourceId": "sourceId"
+      }
+    },
+    "customerOffers": {
+      "exportName": "FcfCustomerOffer",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "customerId": "customerId",
+        "routeId": "routeId",
+        "priceCents": "priceCents",
+        "validFrom": "validFrom",
+        "validTo": "validTo",
+        "sourceId": "sourceId"
+      }
+    },
+    "servicingAssumptions": {
+      "exportName": "FcfServicingAssumption",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "customerId": "customerId",
+        "routeId": "routeId",
+        "costCents": "costCents",
+        "validFrom": "validFrom",
+        "validTo": "validTo",
+        "sourceId": "sourceId"
+      }
+    },
+    "forecastCohorts": {
+      "exportName": "FcfForecastCohort",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "customerId": "customerId",
+        "baselineRouteId": "baselineRouteId",
+        "departureDate": "departureDate",
+        "baselineCompletionDate": "baselineCompletionDate",
+        "adoptionPeriod": "adoptionPeriod",
+        "containers": "containers",
+        "eligibleContainers": "eligibleContainers",
+        "locked": "locked",
+        "sourceId": "sourceId"
+      }
+    },
+    "capacity": {
+      "exportName": "FcfCapacity",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "gatewayId": "gatewayId",
+        "period": "period",
+        "dateBasis": "dateBasis",
+        "headroomContainers": "headroomContainers",
+        "sourceId": "sourceId"
+      }
+    },
+    "financingTerms": {
+      "exportName": "FcfFinancingTerms",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "name": "name",
+        "advanceFraction": "advanceFraction",
+        "annualBorrowingRate": "annualBorrowingRate",
+        "originationFeeBps": "originationFeeBps",
+        "fixedFeeCents": "fixedFeeCents",
+        "retainedFeeShare": "retainedFeeShare",
+        "retainedInterestShare": "retainedInterestShare",
+        "fundingCostBorne": "fundingCostBorne",
+        "annualFundingRate": "annualFundingRate",
+        "servicingCostCents": "servicingCostCents",
+        "annualProbabilityOfDefault": "annualProbabilityOfDefault",
+        "lossGivenDefault": "lossGivenDefault",
+        "retainedLossShare": "retainedLossShare",
+        "sourceId": "sourceId"
+      }
+    },
+    "shipments": {
+      "exportName": "FcfShipment",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "customerId": "customerId",
+        "routeId": "routeId",
+        "departureDate": "departureDate",
+        "completionDate": "completionDate",
+        "containerCount": "containerCount",
+        "status": "status",
+        "sourceId": "sourceId"
+      }
+    },
+    "shipmentCharges": {
+      "exportName": "FcfShipmentCharge",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "shipmentId": "shipmentId",
+        "classification": "classification",
+        "label": "label",
+        "expectedCents": "expectedCents",
+        "invoicedCents": "invoicedCents",
+        "bookedAccrualCents": "bookedAccrualCents",
+        "sourceId": "sourceId"
+      }
+    },
+    "sources": {
+      "exportName": "FcfSource",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "title": "title",
+        "classification": "classification",
+        "url": "url",
+        "description": "description",
+        "retrievedAt": "retrievedAt"
+      }
+    }
+  }
+}

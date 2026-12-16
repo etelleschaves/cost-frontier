@@ -1,0 +1,31 @@
+{
+  "snapshotId": "fcf-isocost-multi-origin-2026-11-22-r1-osdk-2026-11-23T04-11-40-839Z",
+  "provenance": "foundry-osdk-export",
+  "modelVersion": "isocost-3.0.0",
+  "exportedAt": "2026-11-23T04:11:40.839Z",
+  "releaseId": "fcf-isocost-multi-origin-2026-11-22-r1",
+  "sourceRevision": "isocost-3.0.0",
+  "sourcePayloadSha256": "b7aa6440427dff67bbc82992ecf332595cf4e0589dda534a058aaf7cb5a1e69b",
+  "sdkPackage": "@fcf-snapshot-exporter/sdk",
+  "sdkVersion": "0.1.0",
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 120,
+    "isocostDestination": 24,
+    "isocostOrigin": 25
+  },
+  "files": [
+    {
+      "path": "model.json",
+      "bytes": 3129773,
+      "sha256": "373606ea3990c6e70fdc4303f4cc9fb68e8013db95473b9d23a3a7706d22f4b9",
+      "required": true
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 1241,
+      "sha256": "9cd25bcd7958b02fb8439e801a8e9810ef9783d91a19372a7121e1ea1297e665",
+      "required": true
+    }
+  ]
+}

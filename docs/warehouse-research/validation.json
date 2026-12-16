@@ -1,0 +1,47 @@
+{
+  "seedSha256": "a3d8d6079199637193ef168317f500454a82927ca8b1c0d359834bbbb457f3ba",
+  "producerValidation": {
+    "status": "passed",
+    "releaseId": "fcf-warehouses-2026-11-22-r1",
+    "schemaVersion": "warehouses-1.0.0",
+    "counts": {
+      "warehouseCatalog": 1,
+      "warehouseFacility": 25
+    },
+    "transportRecords": 26,
+    "sourceCount": 37,
+    "geolocatedFacilities": 24,
+    "statusCounts": {
+      "current": 15,
+      "uncertain": 9,
+      "historical": 1
+    },
+    "precisionCounts": {
+      "metro": 18,
+      "address": 6,
+      "unlocated": 1
+    },
+    "sourcePayloadSha256": "fe282054ff9650fc8fbaf9e385d3de1d68f4305975f8166604c3cdd34da36af3",
+    "checks": [
+      "exact-schema",
+      "source-references",
+      "unique-identities",
+      "public-urls",
+      "date-validity",
+      "coordinate-precision",
+      "listing-affiliation-status",
+      "complete-transport"
+    ],
+    "errors": []
+  },
+  "control": {
+    "id": "fcf-warehouses-2026-11-22-r1:release-control",
+    "releaseId": "fcf-warehouses-2026-11-22-r1",
+    "status": "ready",
+    "sourceAsOfDate": "2026-11-22",
+    "countsJson": "{\"warehouseCatalog\":1,\"warehouseFacility\":25}",
+    "sourceRevision": "warehouses-1.0.0",
+    "sourcePayloadSha256": "fe282054ff9650fc8fbaf9e385d3de1d68f4305975f8166604c3cdd34da36af3",
+    "note": "Public-source warehouse catalog, not a live operational or ownership assurance. Seed/source/coordinate references and frozen transport validation passed."
+  }
+}

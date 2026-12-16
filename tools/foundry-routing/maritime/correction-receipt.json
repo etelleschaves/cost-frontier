@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "maritime-correction-receipt-1.0.0",
+  "correctedAt": "2026-11-23T15:22:58Z",
+  "sourceRetrievedAt": "2026-11-23T14:20:24Z",
+  "oldReleaseId": "fcf-isocost-warehouse-routes-2026-11-23-r1",
+  "newReleaseId": "fcf-isocost-warehouse-routes-2026-11-23-r2",
+  "oldActualSnapshotId": "fcf-isocost-warehouse-routes-2026-11-23-r1-osdk-2026-11-23T15-18-27-744Z",
+  "oldActualSourcePayloadSha256": "dbd5f8db204ae06bca1781d49de77178357e3b31c47c094d2e86ca2ad034178c",
+  "oldActualModelSha256": "7c0009a7af958af99f59622e46a2950ff892acf880e802df42e4a2f7c7581264",
+  "changes": [
+    {
+      "pair": "CNSGH:la",
+      "before": [
+        "Yangtze estuary approach",
+        "Pacific Ocean",
+        "Pacific Ocean",
+        "Los Angeles / Long Beach outer harbor"
+      ],
+      "after": [
+        "Yangtze estuary approach",
+        "Pacific Ocean",
+        "Los Angeles / Long Beach outer harbor"
+      ]
+    },
+    {
+      "pair": "DEHAM:sav",
+      "before": [
+        "Elbe",
+        "North Sea",
+        "English Channel",
+        "North Atlantic",
+        "North Atlantic",
+        "Savannah River sea approach"
+      ],
+      "after": [
+        "Elbe",
+        "North Sea",
+        "North of Scotland",
+        "North Atlantic",
+        "Savannah River sea approach"
+      ]
+    },
+    {
+      "pair": "DEHAM:ny",
+      "before": [
+        "Elbe",
+        "North Sea",
+        "English Channel",
+        "North Atlantic",
+        "North Atlantic",
+        "New York Harbor",
+        "Newark Bay"
+      ],
+      "after": [
+        "Elbe",
+        "North Sea",
+        "North of Scotland",
+        "North Atlantic",
+        "New York Harbor",
+        "Newark Bay"
+      ]
+    }
+  ],
+  "geometryIdentical": true,
+  "geometryDigestMethod": "SHA256 of route-pair-keyed geometry, sorted JSON keys, compact separators, integer-valued floats normalized to integers; direct numeric coordinate equality also asserted",
+  "geometryBeforeSha256": "8caf477698bfd0033059ff06f15647e6ccba1d29200190da2e6d28749fdac644",
+  "geometryAfterSha256": "8caf477698bfd0033059ff06f15647e6ccba1d29200190da2e6d28749fdac644",
+  "allNineDistancesIdentical": true,
+  "allOtherRouteFieldsIdenticalExceptReleaseIdentities": true,
+  "allGatewayPortRoadReferencesIdentical": true,
+  "pricingAssumptionsChanged": false,
+  "regressionTestsPassed": 5,
+  "landIntersectionsOutsideDocumentedChannels": 0,
+  "artifactSha256": {
+    "ports.json": "b8057d5bc3cd3db51b3e684cd12734c9419f58f20019f6b71998e0a63056fc27",
+    "routes.json": "d646d822eb009d40602f0c12ce888cf0b08b2e17df50aba6abab33a1a8c70c04",
+    "validation.json": "5efc95425d968e506d85ad6e5f9bf30fd53dcee9bc537bce762c974fa131af38"
+  }
+}

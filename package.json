@@ -1,0 +1,48 @@
+{
+  "name": "flexport-cost-frontier",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost",
+    "build": "tsc --noEmit && vite build",
+    "build:web": "npm run build",
+    "preview": "vite preview --host 127.0.0.1",
+    "data:generate": "node --import tsx tools/generate-data.ts",
+    "validate:snapshot": "node --import tsx tools/validate-snapshot.ts",
+    "export:snapshot": "node --import tsx tools/export-snapshot/index.ts",
+    "test": "vitest run --root .",
+    "test:finance": "vitest run --root . tests/finance.test.ts"
+  },
+  "dependencies": {
+    "d3-contour": "^4.0.2",
+    "d3-geo": "^3.1.1",
+    "polygon-clipping": "^0.15.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.468.0",
+    "echarts": "^6.0.0",
+    "maplibre-gl": "^6.19.0",
+    "@deck.gl/core": "^9.4.1",
+    "@deck.gl/layers": "^9.4.1",
+    "decimal.js": "^10.6.0",
+    "zod": "^4.0.0",
+    "@deck.gl/maplibre": "^9.4.1"
+  },
+  "devDependencies": {
+    "@types/d3-contour": "^3.0.6",
+    "@types/d3-geo": "^3.1.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/geojson": "^7946.0.16",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "tsx": "^4.20.0",
+    "vitest": "^5.1.1",
+    "@osdk/client": "2.94.0",
+    "@osdk/oauth": "1.15.0",
+    "@cost-frontier-operations/sdk": "file:packages/foundry-sdk/cost-frontier-operations-sdk-0.1.0.tgz"
+  }
+}

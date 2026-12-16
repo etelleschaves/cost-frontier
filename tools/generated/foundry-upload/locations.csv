@@ -1,0 +1,29 @@
+id,name,kind,longitude,latitude,region,sourceId,releaseId
+fcf-2026-11-22-r1:market-seattle,Seattle,destination,-122.315322,47.600423,Washington,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-portland,Portland,destination,-122.681936,45.52197,Oregon,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-sacramento,Sacramento,destination,-121.471984,38.576967,California,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-los-angeles,Los Angeles,destination,-118.231986,34.049219,California,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-phoenix,Phoenix,destination,-112.067365,33.448322,Arizona,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-salt-lake-city,Salt Lake City,destination,-111.931998,40.776962,Utah,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-denver,Denver,destination,-104.985962,39.741134,Colorado,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-dallas,Dallas,destination,-96.794687,32.771958,Texas,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-houston,Houston,destination,-95.348436,29.741273,Texas,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-kansas-city,Kansas City,destination,-94.60604,39.109034,Missouri,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-minneapolis,Minneapolis,destination,-93.253732,44.981925,Minnesota,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-chicago,Chicago,destination,-87.635237,41.847961,Illinois,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-indianapolis,Indianapolis,destination,-86.171994,39.751934,Indiana,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-columbus,Columbus,destination,-82.991956,39.98192,Ohio,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-detroit,Detroit,destination,-83.051334,42.333558,Michigan,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-memphis,Memphis,destination,-90.028777,35.144701,Tennessee,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-nashville,Nashville,destination,-86.781931,36.17192,Tennessee,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-atlanta,Atlanta,destination,-84.367642,33.739457,Georgia,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-charlotte,Charlotte,destination,-80.831984,35.20694,North Carolina,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-savannah,Savannah,destination,-81.109995,32.021106,Georgia,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-miami,Miami,destination,-80.226052,25.789557,Florida,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-washington-dc,Washington DC,destination,-77.011364,38.901495,District of Columbia,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-new-york,New York,destination,-73.995718,40.721562,New York,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:market-boston,Boston,destination,-71.07196,42.331906,Massachusetts,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:origin-shanghai,Shanghai,origin,121.434559,31.218398,China,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:gateway-la,Los Angeles / Long Beach,gateway,-118.231986,34.049219,California,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:gateway-ny,New York / New Jersey,gateway,-73.995718,40.721562,New York,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1
+fcf-2026-11-22-r1:gateway-sav,Savannah,gateway,-81.109995,32.021106,Georgia,fcf-2026-11-22-r1:source-natural-earth,fcf-2026-11-22-r1

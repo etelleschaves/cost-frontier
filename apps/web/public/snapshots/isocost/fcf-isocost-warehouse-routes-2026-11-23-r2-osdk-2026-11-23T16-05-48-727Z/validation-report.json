@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "snapshotId": "fcf-isocost-warehouse-routes-2026-11-23-r2-osdk-2026-11-23T16-05-48-727Z",
+  "releaseId": "fcf-isocost-warehouse-routes-2026-11-23-r2",
+  "exportedAt": "2026-11-23T16:05:48.727Z",
+  "provenance": "foundry-osdk-export",
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 120,
+    "isocostDestination": 38,
+    "isocostOrigin": 3,
+    "isocostOceanRoute": 9,
+    "isocostRoadRoute": 42
+  },
+  "cells": 24000,
+  "landCells": 13438,
+  "gatewayCount": 3,
+  "destinationCount": 38,
+  "warehouseCount": 14,
+  "originCount": 3,
+  "originGatewayOptions": 9,
+  "oceanRoutes": 9,
+  "roadRoutes": 42,
+  "sourcePayloadSha256": "badb05e1d60a92763fa5fa6f3be1deb1482bbec188949a6ed4d5f983d64cf083",
+  "checks": [
+    "Exactly one ready, unchanged release control before and after full extraction",
+    "Complete release-filtered OSDK traversal with exact counts and no unexpected/duplicate records",
+    "SHA-256 of original payload text sorted by ASCII entity ID matches frozen control",
+    "Version, release, fixed grid, gateway ordering, factorization and destination references",
+    "Every row/cell and destination present; finite nonnegative inland freight, days and miles",
+    "Exactly three ordered public-source origins,38destinations,nine ocean routes and42road routes with reconciled warehouse charges"
+  ],
+  "errors": [],
+  "warnings": []
+}

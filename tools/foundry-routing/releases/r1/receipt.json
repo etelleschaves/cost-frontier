@@ -1,0 +1,10 @@
+{
+  "snapshotId": "fcf-isocost-warehouse-routes-2026-11-23-r1-osdk-2026-11-23T15-18-27-744Z",
+  "sourcePayloadSha256": "dbd5f8db204ae06bca1781d49de77178357e3b31c47c094d2e86ca2ad034178c",
+  "files": {
+    "model.json": "7c0009a7af958af99f59622e46a2950ff892acf880e802df42e4a2f7c7581264",
+    "manifest.json": "95eadb09d7ff7d41359b2159fa4cf9dcde1871000a70d14c614ec645265ad92b",
+    "validation-report.json": "23939c9fa95aa6228969e6dc9921e733376568738cbb437f9f5e79cdceadc54e"
+  },
+  "sourceArchiveNote": "Frozen r1 producer/seed/local references preserved separately; accepted actual artifact remains in immutable public snapshots."
+}

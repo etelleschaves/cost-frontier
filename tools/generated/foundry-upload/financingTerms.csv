@@ -1,0 +1,2 @@
+id,name,advanceFraction,annualBorrowingRate,originationFeeBps,fixedFeeCents,retainedFeeShare,retainedInterestShare,fundingCostBorne,annualFundingRate,servicingCostCents,annualProbabilityOfDefault,lossGivenDefault,retainedLossShare,sourceId,releaseId
+fcf-2026-11-22-r1:finance-standard,Illustrative inventory finance,0.8,0.12,75,0,0.2,0,false,0.08,2500,0.03,0.45,0,fcf-2026-11-22-r1:source-hypothetical-finance,fcf-2026-11-22-r1

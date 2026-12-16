@@ -1,0 +1,46 @@
+{
+  "artifactKind": "public-reference-inputs-not-Foundry-export",
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r1",
+  "routing": {
+    "configJsonBytes": 6062401,
+    "configJsonSha256": "bcdde5f91b10f88291864dd2ec732160ce6fe90afe53d0cb838b1bb529b05261",
+    "files": {
+      "json": {
+        "bytes": 6062402,
+        "sha256": "733a6863a661e80e8237707554193a6178c9c43ac654183736e5af3a2875b6c2"
+      },
+      "csv": {
+        "bytes": 6074105,
+        "sha256": "fbafd8d2c3deeb888384bb796e8ec0cbb822d1c3a58c27bd3fef819c0ccf06e4"
+      },
+      "parquet": {
+        "bytes": 3428145,
+        "sha256": "fd5b74dd31a68db46923db72360360ca9dd289ad1c9166cd201a45aa1ea668b4"
+      }
+    }
+  },
+  "matrix": {
+    "configJsonBytes": 2439930,
+    "configJsonSha256": "12620bd756d712a0f57dc23dfcff53e6c2b2ea7f66661c73991a6d7ce58f77f7",
+    "files": {
+      "json": {
+        "bytes": 2439931,
+        "sha256": "427b0a56ebccd2787547752e87297db8dd6debe424422f286bddf7b0730a0edc"
+      },
+      "csv": {
+        "bytes": 2584118,
+        "sha256": "8fb51195433e015723eb18c49bc9368d911a480ccd55e34950f7b5e53adb8ae3"
+      },
+      "parquet": {
+        "bytes": 912931,
+        "sha256": "cb69c190fc5cd03d46649e2e65e933b7f39530d1c488a1e86cebf2fdd8d0f93f"
+      }
+    }
+  },
+  "producer": {
+    "path": "tools/foundry-road-grid/producer_r4.py",
+    "bytes": 25401,
+    "sha256": "93a2d10ca0b54a2dc8b8c53d204f9cdd39aa63ee6001ec6a96908403b79beb73"
+  },
+  "referenceSourcePayloadSha256": "e581dc84d0e7a3f5bc1052b826e57e07822e61847886d45e47e0daa6bddae127"
+}

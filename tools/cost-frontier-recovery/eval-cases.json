@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Primary roll with expired addendum and Midwest renewal",
+    "case": "primary",
+    "rawNoticeText": "FYI ops — Pacific Star 402E is rolling part of the Shanghai book.\nPlease revise available capacity from 12 to 7 FEU.\nSpot addendum: overflow space expires 2026-12-02T14:00:00Z.",
+    "expected": {
+      "serviceId": "SVC-LAX-01",
+      "capacityDeltaFeu": -5,
+      "accepted": true,
+      "policyVerdict": "REQUIRES_APPROVAL",
+      "flags": ["SPOT_OFFER_EXPIRED", "UNMODELED_COMMERCIAL_RISK"],
+      "commercialRiskCustomerId": "MIDWEST-APPAREL",
+      "evidenceQuotes": [
+        "FYI ops — Pacific Star 402E is rolling part of the Shanghai book.",
+        "Please revise available capacity from 12 to 7 FEU.",
+        "Spot addendum: overflow space expires 2026-12-02T14:00:00Z."
+      ]
+    }
+  },
+  {
+    "name": "Routine NY trim",
+    "case": "routine",
+    "rawNoticeText": "Hudson Express 210E, planning note.\nUpdated capacity: 6 FEU -> 5 FEU.",
+    "expected": {
+      "serviceId": "SVC-NYC-01",
+      "capacityDeltaFeu": -1,
+      "accepted": true,
+      "policyVerdict": "AUTO_ELIGIBLE",
+      "flags": [],
+      "commercialRiskCustomerId": null,
+      "evidenceQuotes": ["Hudson Express 210E, planning note.", "Updated capacity: 6 FEU -> 5 FEU."]
+    }
+  },
+  {
+    "name": "Missing voyage code",
+    "case": null,
+    "rawNoticeText": "Heads up for Pacific Star — voyage code omitted from this forward.\nCapacity drops from 12 to 7 FEU.",
+    "expected": {
+      "serviceId": null,
+      "capacityDeltaFeu": null,
+      "accepted": false,
+      "policyVerdict": null,
+      "flags": ["AMBIGUOUS_VOYAGE"],
+      "commercialRiskCustomerId": null,
+      "evidenceQuotes": ["Heads up for Pacific Star — voyage code omitted from this forward.", "Capacity drops from 12 to 7 FEU."]
+    }
+  },
+  {
+    "name": "Inconsistent body and table",
+    "case": null,
+    "rawNoticeText": "Pacific Star 402E\nCapacity in body goes from 12 to 7 FEU.\nSVC-LAX-01 | total capacity | 8 FEU",
+    "expected": {
+      "serviceId": "SVC-LAX-01",
+      "capacityDeltaFeu": null,
+      "accepted": false,
+      "policyVerdict": null,
+      "flags": ["CONFLICTING_CAPACITY", "UNMODELED_COMMERCIAL_RISK"],
+      "commercialRiskCustomerId": "MIDWEST-APPAREL",
+      "evidenceQuotes": ["Pacific Star 402E", "Capacity in body goes from 12 to 7 FEU.", "SVC-LAX-01 | total capacity | 8 FEU"]
+    }
+  },
+  {
+    "name": "Expired spot quoted verbatim",
+    "case": null,
+    "rawNoticeText": "Attn Hudson Express 210E booking desk.\nSpot offer expires 2026-12-01T23:59:59Z.",
+    "expected": {
+      "serviceId": "SVC-NYC-01",
+      "capacityDeltaFeu": null,
+      "accepted": false,
+      "policyVerdict": null,
+      "flags": ["CAPACITY_NOT_FOUND", "SPOT_OFFER_EXPIRED"],
+      "commercialRiskCustomerId": null,
+      "evidenceQuotes": ["Attn Hudson Express 210E booking desk.", "Spot offer expires 2026-12-01T23:59:59Z."]
+    }
+  },
+  {
+    "name": "Fewer fast slots than urgent FEU",
+    "case": "infeasible",
+    "rawNoticeText": "Pacific Star 402E cancelled capacity for this book.\nCapacity reduced from 12 to 0 FEU.",
+    "expected": {
+      "serviceId": "SVC-LAX-01",
+      "capacityDeltaFeu": -12,
+      "accepted": false,
+      "policyVerdict": null,
+      "flags": ["UNMODELED_COMMERCIAL_RISK", "INFEASIBLE_URGENT_CAPACITY"],
+      "commercialRiskCustomerId": "MIDWEST-APPAREL",
+      "evidenceQuotes": ["Pacific Star 402E cancelled capacity for this book.", "Capacity reduced from 12 to 0 FEU."]
+    }
+  }
+]

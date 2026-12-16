@@ -1,0 +1,75 @@
+{
+  "snapshotId": "fcf-2026-11-22-r1-osdk-2026-11-23T01-30-36-107Z",
+  "releaseId": "fcf-2026-11-22-r1",
+  "schemaVersion": "1.0.0",
+  "modelVersion": "1.0.0",
+  "engineVersion": "1.0.0",
+  "sourceAsOfDate": "2026-10-31",
+  "exportedAt": "2026-11-23T01:30:36.107Z",
+  "provenance": "foundry-osdk-export",
+  "seed": 20261122,
+  "currency": "USD",
+  "equipment": "40ft-dry",
+  "forecastMonths": [
+    "2026-12",
+    "2027-01",
+    "2027-02"
+  ],
+  "leadInMonths": [
+    "2026-11"
+  ],
+  "historyMonths": [
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "sourceDescription": "Frozen public-reference and fictional operating release read through the generated Foundry OSDK. Financial scenarios execute locally; export does not imply observed Flexport operating data.",
+  "sdkPackage": "@fcf-snapshot-exporter/sdk",
+  "sdkVersion": "0.1.0",
+  "exporterVersion": "1.0.0",
+  "releaseRevision": "seed-20261122-v1",
+  "sourceDataSha256": "ab4a5f1de7c5771a856eac6ad585ab6bfcd8b6d2755a7e8f26ef0bf7167ddf3f",
+  "counts": {
+    "locations": 28,
+    "routes": 72,
+    "rateComponents": 288,
+    "customers": 75,
+    "customerOffers": 225,
+    "servicingAssumptions": 225,
+    "forecastCohorts": 226,
+    "capacity": 21,
+    "financingTerms": 1,
+    "shipments": 5400,
+    "shipmentCharges": 16200,
+    "sources": 3
+  },
+  "files": [
+    {
+      "path": "snapshot.json",
+      "bytes": 7317271,
+      "sha256": "d86b8b1d83f275966a83ff338f43a38ed6623896ae658c346c59b30414e539fd",
+      "required": true
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 1322,
+      "sha256": "2091c836318d6d2ef3a35f1d30ff1f9d9e56899dbcb3172bfa4dd447d4f9b753",
+      "required": true
+    },
+    {
+      "path": "baseline-results.json",
+      "bytes": 1240008,
+      "sha256": "13f94d45e2e78a6dfa88f672057cde5537c2340ab37a629019cbb5fa83f4e19a",
+      "required": true
+    }
+  ]
+}

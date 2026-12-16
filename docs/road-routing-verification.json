@@ -1,0 +1,46 @@
+{
+  "applicationTests": {
+    "files": 13,
+    "passed": 130
+  },
+  "typescript": "passed",
+  "sourceRoadTests": 7,
+  "producerTests": 9,
+  "workerProtocolTests": 6,
+  "previewObserved": [
+    "Live point fetched all three road routes and price breakdown",
+    "Origin changes reuse same US road geometry and distance",
+    "Fit inland hides ocean/contours and reveals street tiles/compact legend",
+    "Fit full route restores regional surface legend",
+    "Mobile390x844 no horizontal overflow, before final compact legend",
+    "Final compact inland view verified at390x844 with street tiles, price chip and no horizontal overflow; viewport reset"
+  ],
+  "knownLimits": [
+    "OSRM general driving, not HGV certification or live traffic",
+    "Regional continuous isocost surface remains distance proxy",
+    "Map-point routing requires network access"
+  ],
+  "snapshotId": "fcf-isocost-warehouse-routes-2026-11-23-r3-osdk-2026-11-23T17-03-25-964Z",
+  "finalSnapshotDesktop": {
+    "chicagoFromShanghai": {
+      "gateway": "Savannah",
+      "totalRoundedUsd": 5458,
+      "inlandMilesRounded": 920
+    },
+    "phillipsburgFromHamburg": {
+      "gateway": "New York / New Jersey",
+      "totalRoundedUsd": 2987,
+      "inlandMilesRounded": 61
+    },
+    "liveNewJerseyPoint": {
+      "coordinatesDisplayed": "40.646 N,74.665 W",
+      "threeRoutesReturned": true,
+      "hamburgRoundedUsd": 2940,
+      "santosRoundedUsd": 3498,
+      "originChangeReusesRoads": true
+    },
+    "sourceDialogVersion": "isocost-4.1.0",
+    "sourceDialogHashMatches": true,
+    "capturedConsoleErrorsAfterFinalReload": 0
+  }
+}

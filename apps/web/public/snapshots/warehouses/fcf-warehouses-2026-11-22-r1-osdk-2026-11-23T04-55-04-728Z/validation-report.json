@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "snapshotId": "fcf-warehouses-2026-11-22-r1-osdk-2026-11-23T04-55-04-728Z",
+  "releaseId": "fcf-warehouses-2026-11-22-r1",
+  "schemaVersion": "warehouses-1.0.0",
+  "exportedAt": "2026-11-23T04:55:04.728Z",
+  "provenance": "foundry-osdk-export",
+  "counts": {
+    "warehouseCatalog": 1,
+    "warehouseFacility": 25
+  },
+  "sourceCount": 37,
+  "geolocatedFacilities": 24,
+  "statusCounts": {
+    "current": 15,
+    "historical": 1,
+    "uncertain": 9
+  },
+  "precisionCounts": {
+    "address": 6,
+    "metro": 18,
+    "unlocated": 1
+  },
+  "sourcePayloadSha256": "fe282054ff9650fc8fbaf9e385d3de1d68f4305975f8166604c3cdd34da36af3",
+  "checks": [
+    "Complete release-filtered OSDK traversal, exact counts and unique identities",
+    "Unchanged ready control including cutoff and note before/after extraction",
+    "Original payload text SHA-256 matches frozen control",
+    "Exact catalog/facility/source schemas, IDs and evidence references",
+    "Coordinate bounds, explicit precision, nullable unlocated entries and source attribution",
+    "Listing status and affiliation remain separate from ownership/operational assurance"
+  ],
+  "errors": [],
+  "warnings": []
+}

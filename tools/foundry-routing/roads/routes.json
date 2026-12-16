@@ -1,0 +1,7498 @@
+[
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:atlanta-moreland:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:atlanta-moreland",
+    "facilityId": "atlanta-moreland",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.545053,
+          34.068042
+        ],
+        [
+          -117.060054,
+          34.883843
+        ],
+        [
+          -116.041926,
+          34.714276
+        ],
+        [
+          -114.697941,
+          34.891279
+        ],
+        [
+          -114.529841,
+          34.718223
+        ],
+        [
+          -114.273958,
+          34.730963
+        ],
+        [
+          -114.050606,
+          35.21329
+        ],
+        [
+          -113.557677,
+          35.158713
+        ],
+        [
+          -112.932272,
+          35.322025
+        ],
+        [
+          -111.409885,
+          35.202205
+        ],
+        [
+          -110.190529,
+          34.904897
+        ],
+        [
+          -108.680834,
+          35.5344
+        ],
+        [
+          -108.014496,
+          35.34778
+        ],
+        [
+          -107.755287,
+          35.073982
+        ],
+        [
+          -107.29552,
+          34.99386
+        ],
+        [
+          -106.325947,
+          35.115261
+        ],
+        [
+          -104.667397,
+          34.943239
+        ],
+        [
+          -102.72173,
+          35.2696
+        ],
+        [
+          -99.787701,
+          35.230166
+        ],
+        [
+          -98.674799,
+          35.536202
+        ],
+        [
+          -97.046833,
+          35.376327
+        ],
+        [
+          -95.007165,
+          35.493252
+        ],
+        [
+          -94.575474,
+          35.392747
+        ],
+        [
+          -93.936976,
+          35.533194
+        ],
+        [
+          -92.436192,
+          35.112178
+        ],
+        [
+          -92.259595,
+          34.777373
+        ],
+        [
+          -90.024797,
+          35.149535
+        ],
+        [
+          -88.803233,
+          34.316233
+        ],
+        [
+          -88.075471,
+          34.17813
+        ],
+        [
+          -86.824307,
+          33.521694
+        ],
+        [
+          -85.175189,
+          33.687893
+        ],
+        [
+          -84.767704,
+          33.28677
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 3516678.8,
+    "durationSeconds": 138450.6,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-84.76771,33.28679?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:20:48.337700Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -84.76771,
+      33.28679
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -84.767704,
+      33.28677
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      2.287532666
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-franklin-park:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:chicago-franklin-park",
+    "facilityId": "chicago-franklin-park",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.545053,
+          34.068042
+        ],
+        [
+          -117.062397,
+          34.882797
+        ],
+        [
+          -115.451929,
+          35.469867
+        ],
+        [
+          -115.115186,
+          36.229074
+        ],
+        [
+          -114.421908,
+          36.743306
+        ],
+        [
+          -113.627204,
+          36.989226
+        ],
+        [
+          -112.6113,
+          38.148442
+        ],
+        [
+          -112.601609,
+          38.577559
+        ],
+        [
+          -112.281251,
+          38.579611
+        ],
+        [
+          -111.860767,
+          38.932733
+        ],
+        [
+          -111.390801,
+          38.755227
+        ],
+        [
+          -110.184308,
+          38.991329
+        ],
+        [
+          -109.427602,
+          38.932384
+        ],
+        [
+          -108.913411,
+          39.229602
+        ],
+        [
+          -108.329085,
+          39.117984
+        ],
+        [
+          -107.847469,
+          39.520023
+        ],
+        [
+          -106.700452,
+          39.711859
+        ],
+        [
+          -106.164253,
+          39.501344
+        ],
+        [
+          -105.628493,
+          39.765942
+        ],
+        [
+          -105.209287,
+          39.695318
+        ],
+        [
+          -104.59966,
+          40.103162
+        ],
+        [
+          -103.573343,
+          40.27496
+        ],
+        [
+          -102.971761,
+          40.756433
+        ],
+        [
+          -101.733394,
+          41.114455
+        ],
+        [
+          -100.737271,
+          41.107078
+        ],
+        [
+          -99.66414,
+          40.707635
+        ],
+        [
+          -99.018609,
+          40.669772
+        ],
+        [
+          -98.404668,
+          40.823345
+        ],
+        [
+          -96.758829,
+          40.816485
+        ],
+        [
+          -96.08806,
+          41.223616
+        ],
+        [
+          -95.829509,
+          41.232991
+        ],
+        [
+          -95.576532,
+          41.49871
+        ],
+        [
+          -94.224105,
+          41.493936
+        ],
+        [
+          -93.207764,
+          41.699753
+        ],
+        [
+          -91.601982,
+          41.69374
+        ],
+        [
+          -90.311821,
+          41.533702
+        ],
+        [
+          -90.118376,
+          41.688069
+        ],
+        [
+          -89.071797,
+          41.900135
+        ],
+        [
+          -88.331533,
+          41.795443
+        ],
+        [
+          -87.889393,
+          41.940033
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 3261627,
+    "durationSeconds": 128537.7,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.889390234878,41.93996313945?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:20:50.025071Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -87.889390234878,
+      41.93996313945
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -87.889393,
+      41.940033
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      7.779009094
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:dallas-lewisville:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:dallas-lewisville",
+    "facilityId": "dallas-lewisville",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -118.190284,
+          33.876311
+        ],
+        [
+          -117.555676,
+          33.879023
+        ],
+        [
+          -117.355872,
+          33.992072
+        ],
+        [
+          -116.543884,
+          33.904313
+        ],
+        [
+          -116.189769,
+          33.715891
+        ],
+        [
+          -115.887713,
+          33.665172
+        ],
+        [
+          -115.380708,
+          33.71047
+        ],
+        [
+          -114.983761,
+          33.606078
+        ],
+        [
+          -114.51671,
+          33.602324
+        ],
+        [
+          -114.076782,
+          33.678867
+        ],
+        [
+          -112.623048,
+          33.427129
+        ],
+        [
+          -112.040003,
+          33.461659
+        ],
+        [
+          -111.681267,
+          32.816118
+        ],
+        [
+          -111.379395,
+          32.637905
+        ],
+        [
+          -110.973913,
+          32.189281
+        ],
+        [
+          -110.681173,
+          32.001712
+        ],
+        [
+          -110.247336,
+          31.967246
+        ],
+        [
+          -109.649479,
+          32.362198
+        ],
+        [
+          -109.028696,
+          32.22238
+        ],
+        [
+          -108.746639,
+          32.354495
+        ],
+        [
+          -108.380751,
+          32.178866
+        ],
+        [
+          -107.633214,
+          32.286852
+        ],
+        [
+          -107.390212,
+          32.235944
+        ],
+        [
+          -106.802129,
+          32.29488
+        ],
+        [
+          -106.649568,
+          32.144781
+        ],
+        [
+          -106.504397,
+          31.761285
+        ],
+        [
+          -106.325534,
+          31.740193
+        ],
+        [
+          -105.711472,
+          31.178953
+        ],
+        [
+          -105.484449,
+          31.2175
+        ],
+        [
+          -104.886217,
+          31.036555
+        ],
+        [
+          -104.059548,
+          31.085318
+        ],
+        [
+          -103.741872,
+          31.339579
+        ],
+        [
+          -102.87652,
+          31.57925
+        ],
+        [
+          -101.501717,
+          32.260998
+        ],
+        [
+          -100.269035,
+          32.496256
+        ],
+        [
+          -98.833639,
+          32.375572
+        ],
+        [
+          -97.886562,
+          32.725877
+        ],
+        [
+          -97.522885,
+          32.720604
+        ],
+        [
+          -97.347568,
+          32.842317
+        ],
+        [
+          -97.123553,
+          32.837472
+        ],
+        [
+          -97.01531,
+          32.995089
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 2330260.9,
+    "durationSeconds": 90356,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-97.015304075231,32.995092981632?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:20:51.514317Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -97.015304075231,
+      32.995092981632
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -97.01531,
+      32.995089
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      0.7151074203
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:los-angeles-mckinley:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:los-angeles-mckinley",
+    "facilityId": "los-angeles-mckinley",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -118.25911,
+          33.736432
+        ],
+        [
+          -118.253049,
+          33.740575
+        ],
+        [
+          -118.254834,
+          33.743583
+        ],
+        [
+          -118.251325,
+          33.753935
+        ],
+        [
+          -118.207148,
+          33.768876
+        ],
+        [
+          -118.208655,
+          33.834179
+        ],
+        [
+          -118.204192,
+          33.854269
+        ],
+        [
+          -118.19463,
+          33.870108
+        ],
+        [
+          -118.186293,
+          33.90172
+        ],
+        [
+          -118.180617,
+          33.909917
+        ],
+        [
+          -118.178396,
+          33.932055
+        ],
+        [
+          -118.171365,
+          33.940078
+        ],
+        [
+          -118.16757,
+          33.969412
+        ],
+        [
+          -118.168485,
+          33.984213
+        ],
+        [
+          -118.17683,
+          33.995382
+        ],
+        [
+          -118.172622,
+          34.005465
+        ],
+        [
+          -118.17288,
+          34.016099
+        ],
+        [
+          -118.181158,
+          34.019988
+        ],
+        [
+          -118.194386,
+          34.020743
+        ],
+        [
+          -118.218345,
+          34.03119
+        ],
+        [
+          -118.221547,
+          34.035173
+        ],
+        [
+          -118.221213,
+          34.046706
+        ],
+        [
+          -118.224394,
+          34.052328
+        ],
+        [
+          -118.23717,
+          34.054006
+        ],
+        [
+          -118.240856,
+          34.057313
+        ],
+        [
+          -118.24357,
+          34.05234
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 45749.5,
+    "durationSeconds": 2657,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-118.24368,34.05223?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:20:53.101382Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -118.24368,
+      34.05223
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -118.24357,
+      34.05234
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      15.87358126
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:san-bernardino:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:san-bernardino",
+    "facilityId": "san-bernardino",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -118.251325,
+          33.753935
+        ],
+        [
+          -118.207196,
+          33.768763
+        ],
+        [
+          -118.2087,
+          33.833914
+        ],
+        [
+          -118.203626,
+          33.855651
+        ],
+        [
+          -118.191013,
+          33.876088
+        ],
+        [
+          -118.068072,
+          33.87635
+        ],
+        [
+          -118.025838,
+          33.855976
+        ],
+        [
+          -117.88817,
+          33.854075
+        ],
+        [
+          -117.864461,
+          33.846226
+        ],
+        [
+          -117.839951,
+          33.851401
+        ],
+        [
+          -117.826798,
+          33.844037
+        ],
+        [
+          -117.809676,
+          33.853649
+        ],
+        [
+          -117.789474,
+          33.854465
+        ],
+        [
+          -117.75899,
+          33.868531
+        ],
+        [
+          -117.738108,
+          33.870801
+        ],
+        [
+          -117.714499,
+          33.86618
+        ],
+        [
+          -117.693815,
+          33.873561
+        ],
+        [
+          -117.674846,
+          33.868721
+        ],
+        [
+          -117.655563,
+          33.879524
+        ],
+        [
+          -117.63445,
+          33.884531
+        ],
+        [
+          -117.557421,
+          33.878906
+        ],
+        [
+          -117.523848,
+          33.884132
+        ],
+        [
+          -117.4955,
+          33.89666
+        ],
+        [
+          -117.461558,
+          33.903585
+        ],
+        [
+          -117.387307,
+          33.947275
+        ],
+        [
+          -117.37086,
+          33.978886
+        ],
+        [
+          -117.339991,
+          34.018813
+        ],
+        [
+          -117.299515,
+          34.053914
+        ],
+        [
+          -117.29582,
+          34.078586
+        ],
+        [
+          -117.278649,
+          34.079673
+        ],
+        [
+          -117.278762,
+          34.104592
+        ],
+        [
+          -117.223503,
+          34.106703
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 126393.1,
+    "durationSeconds": 6263,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-117.223505458202,34.106652020226?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:20:54.603199Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -117.223505458202,
+      34.106652020226
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -117.223503,
+      34.106703
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      5.660164688
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:new-jersey-phillipsburg:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:new-jersey-phillipsburg",
+    "facilityId": "new-jersey-phillipsburg",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.545053,
+          34.068042
+        ],
+        [
+          -117.060054,
+          34.883843
+        ],
+        [
+          -116.041926,
+          34.714276
+        ],
+        [
+          -114.697941,
+          34.891279
+        ],
+        [
+          -114.529841,
+          34.718223
+        ],
+        [
+          -114.273958,
+          34.730963
+        ],
+        [
+          -114.050606,
+          35.21329
+        ],
+        [
+          -113.557677,
+          35.158713
+        ],
+        [
+          -112.932272,
+          35.322025
+        ],
+        [
+          -111.409885,
+          35.202205
+        ],
+        [
+          -110.190529,
+          34.904897
+        ],
+        [
+          -108.680834,
+          35.5344
+        ],
+        [
+          -108.014496,
+          35.34778
+        ],
+        [
+          -107.755287,
+          35.073982
+        ],
+        [
+          -107.29552,
+          34.99386
+        ],
+        [
+          -106.325947,
+          35.115261
+        ],
+        [
+          -104.667397,
+          34.943239
+        ],
+        [
+          -102.723015,
+          35.269514
+        ],
+        [
+          -100.833546,
+          35.179198
+        ],
+        [
+          -99.783684,
+          35.230753
+        ],
+        [
+          -98.909216,
+          35.516032
+        ],
+        [
+          -97.709818,
+          35.478975
+        ],
+        [
+          -97.673821,
+          35.609334
+        ],
+        [
+          -96.627175,
+          35.767426
+        ],
+        [
+          -95.733024,
+          36.16245
+        ],
+        [
+          -94.501735,
+          37.044237
+        ],
+        [
+          -93.047157,
+          37.274841
+        ],
+        [
+          -92.581187,
+          37.748264
+        ],
+        [
+          -91.422534,
+          38.064234
+        ],
+        [
+          -90.843053,
+          38.482236
+        ],
+        [
+          -86.115174,
+          39.798009
+        ],
+        [
+          -81.992001,
+          39.943539
+        ],
+        [
+          -79.60785,
+          40.224794
+        ],
+        [
+          -78.847659,
+          39.957079
+        ],
+        [
+          -78.23849,
+          39.984538
+        ],
+        [
+          -75.190381,
+          40.693912
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 4385016.8,
+    "durationSeconds": 176800.1,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-75.19018,40.69371?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:20:56.183939Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -75.19018,
+      40.69371
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -75.190381,
+      40.693912
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      28.14200662
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:pleasant-prairie:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:pleasant-prairie",
+    "facilityId": "pleasant-prairie",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.545053,
+          34.068042
+        ],
+        [
+          -117.062397,
+          34.882797
+        ],
+        [
+          -115.451929,
+          35.469867
+        ],
+        [
+          -115.115186,
+          36.229074
+        ],
+        [
+          -114.421908,
+          36.743306
+        ],
+        [
+          -113.627204,
+          36.989226
+        ],
+        [
+          -112.6113,
+          38.148442
+        ],
+        [
+          -112.601609,
+          38.577559
+        ],
+        [
+          -112.281251,
+          38.579611
+        ],
+        [
+          -111.860767,
+          38.932733
+        ],
+        [
+          -111.390801,
+          38.755227
+        ],
+        [
+          -110.184308,
+          38.991329
+        ],
+        [
+          -109.427602,
+          38.932384
+        ],
+        [
+          -108.913411,
+          39.229602
+        ],
+        [
+          -108.329085,
+          39.117984
+        ],
+        [
+          -107.847469,
+          39.520023
+        ],
+        [
+          -106.700452,
+          39.711859
+        ],
+        [
+          -106.164253,
+          39.501344
+        ],
+        [
+          -105.628493,
+          39.765942
+        ],
+        [
+          -105.209287,
+          39.695318
+        ],
+        [
+          -104.59966,
+          40.103162
+        ],
+        [
+          -103.573343,
+          40.27496
+        ],
+        [
+          -102.971761,
+          40.756433
+        ],
+        [
+          -101.733394,
+          41.114455
+        ],
+        [
+          -100.737271,
+          41.107078
+        ],
+        [
+          -99.66414,
+          40.707635
+        ],
+        [
+          -99.019172,
+          40.669743
+        ],
+        [
+          -98.404668,
+          40.823345
+        ],
+        [
+          -96.758829,
+          40.816485
+        ],
+        [
+          -96.08806,
+          41.223616
+        ],
+        [
+          -95.829509,
+          41.232991
+        ],
+        [
+          -95.576532,
+          41.49871
+        ],
+        [
+          -94.224105,
+          41.493936
+        ],
+        [
+          -93.207764,
+          41.699753
+        ],
+        [
+          -91.601982,
+          41.69374
+        ],
+        [
+          -90.309939,
+          41.533894
+        ],
+        [
+          -90.118376,
+          41.688069
+        ],
+        [
+          -89.017611,
+          41.903049
+        ],
+        [
+          -88.964491,
+          42.370062
+        ],
+        [
+          -87.913327,
+          42.54194
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 3306833.3,
+    "durationSeconds": 131470,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.91323539397,42.541941024611?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:20:57.695759Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -87.91323539397,
+      42.541941024611
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -87.913327,
+      42.54194
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      7.560111938
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-des-plaines:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:chicago-des-plaines",
+    "facilityId": "chicago-des-plaines",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.545053,
+          34.068042
+        ],
+        [
+          -117.062397,
+          34.882797
+        ],
+        [
+          -115.451929,
+          35.469867
+        ],
+        [
+          -115.115186,
+          36.229074
+        ],
+        [
+          -114.421908,
+          36.743306
+        ],
+        [
+          -113.627204,
+          36.989226
+        ],
+        [
+          -112.6113,
+          38.148442
+        ],
+        [
+          -112.601609,
+          38.577559
+        ],
+        [
+          -112.281251,
+          38.579611
+        ],
+        [
+          -111.860767,
+          38.932733
+        ],
+        [
+          -111.390801,
+          38.755227
+        ],
+        [
+          -110.184308,
+          38.991329
+        ],
+        [
+          -109.427602,
+          38.932384
+        ],
+        [
+          -108.913411,
+          39.229602
+        ],
+        [
+          -108.329085,
+          39.117984
+        ],
+        [
+          -107.847469,
+          39.520023
+        ],
+        [
+          -106.700452,
+          39.711859
+        ],
+        [
+          -106.164253,
+          39.501344
+        ],
+        [
+          -105.628493,
+          39.765942
+        ],
+        [
+          -105.209287,
+          39.695318
+        ],
+        [
+          -104.59966,
+          40.103162
+        ],
+        [
+          -103.573343,
+          40.27496
+        ],
+        [
+          -102.971761,
+          40.756433
+        ],
+        [
+          -101.733394,
+          41.114455
+        ],
+        [
+          -100.664125,
+          41.094735
+        ],
+        [
+          -99.55937,
+          40.69041
+        ],
+        [
+          -96.76389,
+          40.815704
+        ],
+        [
+          -96.08806,
+          41.223616
+        ],
+        [
+          -95.829509,
+          41.232991
+        ],
+        [
+          -95.576938,
+          41.498663
+        ],
+        [
+          -94.224105,
+          41.493936
+        ],
+        [
+          -93.207764,
+          41.699753
+        ],
+        [
+          -91.601982,
+          41.69374
+        ],
+        [
+          -90.311526,
+          41.533719
+        ],
+        [
+          -90.118376,
+          41.688069
+        ],
+        [
+          -89.07139,
+          41.900193
+        ],
+        [
+          -88.034688,
+          41.80972
+        ],
+        [
+          -87.883406,
+          42.033449
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 3271989.9,
+    "durationSeconds": 129117.9,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.8834,42.03336?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:20:59.343186Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -87.8834,
+      42.03336
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -87.883406,
+      42.033449
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      9.898046458
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-northlake-sortation:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:chicago-northlake-sortation",
+    "facilityId": "chicago-northlake-sortation",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.545053,
+          34.068042
+        ],
+        [
+          -117.062397,
+          34.882797
+        ],
+        [
+          -115.451929,
+          35.469867
+        ],
+        [
+          -115.115186,
+          36.229074
+        ],
+        [
+          -114.421908,
+          36.743306
+        ],
+        [
+          -113.627204,
+          36.989226
+        ],
+        [
+          -112.6113,
+          38.148442
+        ],
+        [
+          -112.601609,
+          38.577559
+        ],
+        [
+          -112.281251,
+          38.579611
+        ],
+        [
+          -111.860767,
+          38.932733
+        ],
+        [
+          -111.390801,
+          38.755227
+        ],
+        [
+          -110.184308,
+          38.991329
+        ],
+        [
+          -109.427602,
+          38.932384
+        ],
+        [
+          -108.913411,
+          39.229602
+        ],
+        [
+          -108.329085,
+          39.117984
+        ],
+        [
+          -107.847469,
+          39.520023
+        ],
+        [
+          -106.700452,
+          39.711859
+        ],
+        [
+          -106.164253,
+          39.501344
+        ],
+        [
+          -105.628493,
+          39.765942
+        ],
+        [
+          -105.209287,
+          39.695318
+        ],
+        [
+          -104.59966,
+          40.103162
+        ],
+        [
+          -103.573343,
+          40.27496
+        ],
+        [
+          -102.971761,
+          40.756433
+        ],
+        [
+          -101.733394,
+          41.114455
+        ],
+        [
+          -100.737271,
+          41.107078
+        ],
+        [
+          -99.66414,
+          40.707635
+        ],
+        [
+          -99.018609,
+          40.669772
+        ],
+        [
+          -98.404668,
+          40.823345
+        ],
+        [
+          -96.758829,
+          40.816485
+        ],
+        [
+          -96.08806,
+          41.223616
+        ],
+        [
+          -95.829509,
+          41.232991
+        ],
+        [
+          -95.576532,
+          41.49871
+        ],
+        [
+          -94.224105,
+          41.493936
+        ],
+        [
+          -93.207764,
+          41.699753
+        ],
+        [
+          -91.601982,
+          41.69374
+        ],
+        [
+          -90.311821,
+          41.533702
+        ],
+        [
+          -90.118376,
+          41.688069
+        ],
+        [
+          -89.071797,
+          41.900135
+        ],
+        [
+          -88.333699,
+          41.795411
+        ],
+        [
+          -87.895607,
+          41.916829
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 3258136.3,
+    "durationSeconds": 128519.7,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.89562,41.91725?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:00.901829Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -87.89562,
+      41.91725
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -87.895607,
+      41.916829
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      46.77367089
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:perris-replenishment:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:perris-replenishment",
+    "facilityId": "perris-replenishment",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -118.251325,
+          33.753935
+        ],
+        [
+          -118.207196,
+          33.768763
+        ],
+        [
+          -118.208655,
+          33.834179
+        ],
+        [
+          -118.203626,
+          33.855651
+        ],
+        [
+          -118.188414,
+          33.876639
+        ],
+        [
+          -118.068072,
+          33.87635
+        ],
+        [
+          -118.025838,
+          33.855976
+        ],
+        [
+          -117.88817,
+          33.854075
+        ],
+        [
+          -117.864461,
+          33.846226
+        ],
+        [
+          -117.839951,
+          33.851401
+        ],
+        [
+          -117.826564,
+          33.844042
+        ],
+        [
+          -117.809676,
+          33.853649
+        ],
+        [
+          -117.789474,
+          33.854465
+        ],
+        [
+          -117.75899,
+          33.868531
+        ],
+        [
+          -117.738108,
+          33.870801
+        ],
+        [
+          -117.714499,
+          33.86618
+        ],
+        [
+          -117.693815,
+          33.873561
+        ],
+        [
+          -117.674846,
+          33.868721
+        ],
+        [
+          -117.655563,
+          33.879524
+        ],
+        [
+          -117.63445,
+          33.884531
+        ],
+        [
+          -117.556588,
+          33.878919
+        ],
+        [
+          -117.472951,
+          33.899545
+        ],
+        [
+          -117.455931,
+          33.880477
+        ],
+        [
+          -117.453483,
+          33.858379
+        ],
+        [
+          -117.405733,
+          33.857679
+        ],
+        [
+          -117.375491,
+          33.845767
+        ],
+        [
+          -117.365665,
+          33.832558
+        ],
+        [
+          -117.261632,
+          33.837399
+        ],
+        [
+          -117.260983,
+          33.848291
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 115510.4,
+    "durationSeconds": 5997.5,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-117.260982214126,33.848282396778?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:02.509912Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -117.260982214126,
+      33.848282396778
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -117.260983,
+      33.848291
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      1.002556241
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:fontana-custom-goods:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:fontana-custom-goods",
+    "facilityId": "fontana-custom-goods",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -118.251325,
+          33.753935
+        ],
+        [
+          -118.207148,
+          33.768876
+        ],
+        [
+          -118.2087,
+          33.833914
+        ],
+        [
+          -118.185205,
+          33.903739
+        ],
+        [
+          -118.177837,
+          33.91114
+        ],
+        [
+          -118.105389,
+          33.914567
+        ],
+        [
+          -118.10219,
+          33.930127
+        ],
+        [
+          -118.066611,
+          34.001598
+        ],
+        [
+          -118.053178,
+          34.017569
+        ],
+        [
+          -118.010782,
+          34.043279
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.931085,
+          34.072256
+        ],
+        [
+          -117.869553,
+          34.071597
+        ],
+        [
+          -117.812141,
+          34.063767
+        ],
+        [
+          -117.789182,
+          34.072455
+        ],
+        [
+          -117.760921,
+          34.070811
+        ],
+        [
+          -117.733417,
+          34.081224
+        ],
+        [
+          -117.699812,
+          34.081816
+        ],
+        [
+          -117.682913,
+          34.08721
+        ],
+        [
+          -117.640863,
+          34.086774
+        ],
+        [
+          -117.600987,
+          34.067767
+        ],
+        [
+          -117.508102,
+          34.069983
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 97893.5,
+    "durationSeconds": 4958.6,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-117.508104948352,34.070010650497?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:04.067571Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -117.508104948352,
+      34.070010650497
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -117.508102,
+      34.069983
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      3.118184624
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:springfield-gardens-amazon-prep:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+    "facilityId": "springfield-gardens-amazon-prep",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.545053,
+          34.068042
+        ],
+        [
+          -117.062397,
+          34.882797
+        ],
+        [
+          -115.451929,
+          35.469867
+        ],
+        [
+          -115.115186,
+          36.229074
+        ],
+        [
+          -114.421908,
+          36.743306
+        ],
+        [
+          -113.627204,
+          36.989226
+        ],
+        [
+          -112.6113,
+          38.148442
+        ],
+        [
+          -112.601609,
+          38.577559
+        ],
+        [
+          -112.281251,
+          38.579611
+        ],
+        [
+          -111.864007,
+          38.931595
+        ],
+        [
+          -111.390801,
+          38.755227
+        ],
+        [
+          -110.184308,
+          38.991329
+        ],
+        [
+          -109.427602,
+          38.932384
+        ],
+        [
+          -108.913411,
+          39.229602
+        ],
+        [
+          -108.329085,
+          39.117984
+        ],
+        [
+          -107.847469,
+          39.520023
+        ],
+        [
+          -106.700452,
+          39.711859
+        ],
+        [
+          -106.164253,
+          39.501344
+        ],
+        [
+          -105.628493,
+          39.765942
+        ],
+        [
+          -105.209287,
+          39.695318
+        ],
+        [
+          -104.59966,
+          40.103162
+        ],
+        [
+          -103.573343,
+          40.27496
+        ],
+        [
+          -102.971761,
+          40.756433
+        ],
+        [
+          -101.735174,
+          41.114211
+        ],
+        [
+          -100.737271,
+          41.107078
+        ],
+        [
+          -99.66414,
+          40.707635
+        ],
+        [
+          -99.019172,
+          40.669743
+        ],
+        [
+          -98.404668,
+          40.823345
+        ],
+        [
+          -96.759956,
+          40.816245
+        ],
+        [
+          -96.08806,
+          41.223616
+        ],
+        [
+          -95.829509,
+          41.232991
+        ],
+        [
+          -95.577642,
+          41.498529
+        ],
+        [
+          -94.224105,
+          41.493936
+        ],
+        [
+          -93.209431,
+          41.699693
+        ],
+        [
+          -90.838631,
+          41.632851
+        ],
+        [
+          -90.578372,
+          41.446454
+        ],
+        [
+          -89.173157,
+          41.364406
+        ],
+        [
+          -86.984544,
+          41.570913
+        ],
+        [
+          -86.45987,
+          41.755726
+        ],
+        [
+          -85.126786,
+          41.755277
+        ],
+        [
+          -84.811978,
+          41.628071
+        ],
+        [
+          -83.640478,
+          41.590242
+        ],
+        [
+          -82.87306,
+          41.353265
+        ],
+        [
+          -82.123549,
+          41.391769
+        ],
+        [
+          -80.992642,
+          41.240792
+        ],
+        [
+          -80.830152,
+          41.108827
+        ],
+        [
+          -79.214873,
+          41.190046
+        ],
+        [
+          -77.726835,
+          40.943796
+        ],
+        [
+          -77.408399,
+          41.068923
+        ],
+        [
+          -76.717971,
+          40.985728
+        ],
+        [
+          -75.417325,
+          41.071661
+        ],
+        [
+          -75.062371,
+          40.92248
+        ],
+        [
+          -74.087621,
+          40.902063
+        ],
+        [
+          -73.796982,
+          40.815414
+        ],
+        [
+          -73.762264,
+          40.662992
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 4557845.8,
+    "durationSeconds": 182736.4,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-73.76221,40.66312?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:05.567988Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -73.76221,
+      40.66312
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -73.762264,
+      40.662992
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      14.92932459
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:north-bergen-amazon-prep:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:north-bergen-amazon-prep",
+    "facilityId": "north-bergen-amazon-prep",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.545053,
+          34.068042
+        ],
+        [
+          -117.062397,
+          34.882797
+        ],
+        [
+          -115.451929,
+          35.469867
+        ],
+        [
+          -115.115186,
+          36.229074
+        ],
+        [
+          -114.421908,
+          36.743306
+        ],
+        [
+          -113.627204,
+          36.989226
+        ],
+        [
+          -112.6113,
+          38.148442
+        ],
+        [
+          -112.601609,
+          38.577559
+        ],
+        [
+          -112.281251,
+          38.579611
+        ],
+        [
+          -111.864007,
+          38.931595
+        ],
+        [
+          -111.390801,
+          38.755227
+        ],
+        [
+          -110.184308,
+          38.991329
+        ],
+        [
+          -109.427602,
+          38.932384
+        ],
+        [
+          -108.913411,
+          39.229602
+        ],
+        [
+          -108.329085,
+          39.117984
+        ],
+        [
+          -107.847469,
+          39.520023
+        ],
+        [
+          -106.700452,
+          39.711859
+        ],
+        [
+          -106.164253,
+          39.501344
+        ],
+        [
+          -105.628493,
+          39.765942
+        ],
+        [
+          -105.209287,
+          39.695318
+        ],
+        [
+          -104.59966,
+          40.103162
+        ],
+        [
+          -103.573343,
+          40.27496
+        ],
+        [
+          -102.971761,
+          40.756433
+        ],
+        [
+          -101.736404,
+          41.114025
+        ],
+        [
+          -100.737271,
+          41.107078
+        ],
+        [
+          -99.66414,
+          40.707635
+        ],
+        [
+          -99.019172,
+          40.669743
+        ],
+        [
+          -98.404668,
+          40.823345
+        ],
+        [
+          -96.759956,
+          40.816245
+        ],
+        [
+          -96.08806,
+          41.223616
+        ],
+        [
+          -95.829509,
+          41.232991
+        ],
+        [
+          -95.577642,
+          41.498529
+        ],
+        [
+          -94.224105,
+          41.493936
+        ],
+        [
+          -93.209431,
+          41.699693
+        ],
+        [
+          -90.838631,
+          41.632851
+        ],
+        [
+          -90.578372,
+          41.446454
+        ],
+        [
+          -89.173157,
+          41.364406
+        ],
+        [
+          -86.984544,
+          41.570913
+        ],
+        [
+          -86.45987,
+          41.755726
+        ],
+        [
+          -85.219573,
+          41.756693
+        ],
+        [
+          -84.811978,
+          41.628071
+        ],
+        [
+          -83.640478,
+          41.590242
+        ],
+        [
+          -82.87306,
+          41.353265
+        ],
+        [
+          -82.123549,
+          41.391769
+        ],
+        [
+          -80.992642,
+          41.240792
+        ],
+        [
+          -80.830152,
+          41.108827
+        ],
+        [
+          -79.214873,
+          41.190046
+        ],
+        [
+          -77.726835,
+          40.943796
+        ],
+        [
+          -77.408399,
+          41.068923
+        ],
+        [
+          -76.717971,
+          40.985728
+        ],
+        [
+          -75.625722,
+          41.083173
+        ],
+        [
+          -74.012269,
+          40.804037
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 4523466.5,
+    "durationSeconds": 180941.9,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-74.01208,40.80427?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:07.252026Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -74.01208,
+      40.80427
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -74.012269,
+      40.804037
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      30.39243554
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:edison-amazon-prep:la",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:edison-amazon-prep",
+    "facilityId": "edison-amazon-prep",
+    "geometry": {
+      "coordinates": [
+        [
+          -118.257195,
+          33.73269
+        ],
+        [
+          -117.99801,
+          34.065064
+        ],
+        [
+          -117.545053,
+          34.068042
+        ],
+        [
+          -117.060054,
+          34.883843
+        ],
+        [
+          -116.041926,
+          34.714276
+        ],
+        [
+          -114.697941,
+          34.891279
+        ],
+        [
+          -114.529841,
+          34.718223
+        ],
+        [
+          -114.273958,
+          34.730963
+        ],
+        [
+          -114.050606,
+          35.21329
+        ],
+        [
+          -113.557677,
+          35.158713
+        ],
+        [
+          -112.932272,
+          35.322025
+        ],
+        [
+          -111.409885,
+          35.202205
+        ],
+        [
+          -110.190529,
+          34.904897
+        ],
+        [
+          -108.680834,
+          35.5344
+        ],
+        [
+          -108.014496,
+          35.34778
+        ],
+        [
+          -107.755287,
+          35.073982
+        ],
+        [
+          -107.29552,
+          34.99386
+        ],
+        [
+          -106.325947,
+          35.115261
+        ],
+        [
+          -104.667397,
+          34.943239
+        ],
+        [
+          -102.723015,
+          35.269514
+        ],
+        [
+          -100.833546,
+          35.179198
+        ],
+        [
+          -99.783684,
+          35.230753
+        ],
+        [
+          -98.909216,
+          35.516032
+        ],
+        [
+          -97.709818,
+          35.478975
+        ],
+        [
+          -97.673821,
+          35.609334
+        ],
+        [
+          -96.627175,
+          35.767426
+        ],
+        [
+          -95.733024,
+          36.16245
+        ],
+        [
+          -94.501735,
+          37.044237
+        ],
+        [
+          -93.047157,
+          37.274841
+        ],
+        [
+          -92.581187,
+          37.748264
+        ],
+        [
+          -91.422534,
+          38.064234
+        ],
+        [
+          -90.843053,
+          38.482236
+        ],
+        [
+          -86.115174,
+          39.798009
+        ],
+        [
+          -81.992001,
+          39.943539
+        ],
+        [
+          -79.60785,
+          40.224794
+        ],
+        [
+          -78.818518,
+          39.95468
+        ],
+        [
+          -77.151998,
+          40.228073
+        ],
+        [
+          -74.756896,
+          40.094408
+        ],
+        [
+          -74.411858,
+          40.518472
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 4483705.5,
+    "durationSeconds": 179895.3,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-74.4121,40.51872?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:08.796188Z",
+    "profile": "driving",
+    "requestedStart": [
+      -118.25725,
+      33.73282
+    ],
+    "requestedEnd": [
+      -74.4121,
+      40.51872
+    ],
+    "snappedStart": [
+      -118.257195,
+      33.73269
+    ],
+    "snappedEnd": [
+      -74.411858,
+      40.518472
+    ],
+    "snapDistancesMeters": [
+      15.29377362,
+      34.33518963
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:atlanta-moreland:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:atlanta-moreland",
+    "facilityId": "atlanta-moreland",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.165158,
+          32.069642
+        ],
+        [
+          -81.255802,
+          32.075586
+        ],
+        [
+          -81.381394,
+          32.121333
+        ],
+        [
+          -81.500213,
+          32.2102
+        ],
+        [
+          -81.678321,
+          32.239658
+        ],
+        [
+          -82.025921,
+          32.372639
+        ],
+        [
+          -82.166363,
+          32.374597
+        ],
+        [
+          -82.500811,
+          32.435378
+        ],
+        [
+          -82.69887,
+          32.433855
+        ],
+        [
+          -82.819818,
+          32.473194
+        ],
+        [
+          -83.066552,
+          32.512383
+        ],
+        [
+          -83.28983,
+          32.586394
+        ],
+        [
+          -83.481785,
+          32.677544
+        ],
+        [
+          -83.532615,
+          32.721866
+        ],
+        [
+          -83.578051,
+          32.8123
+        ],
+        [
+          -83.687489,
+          32.903911
+        ],
+        [
+          -83.798202,
+          32.948046
+        ],
+        [
+          -83.988549,
+          33.08076
+        ],
+        [
+          -84.093755,
+          33.261945
+        ],
+        [
+          -84.17533,
+          33.236345
+        ],
+        [
+          -84.404808,
+          33.238349
+        ],
+        [
+          -84.516544,
+          33.26238
+        ],
+        [
+          -84.548321,
+          33.295782
+        ],
+        [
+          -84.581942,
+          33.293855
+        ],
+        [
+          -84.670708,
+          33.341499
+        ],
+        [
+          -84.780837,
+          33.32963
+        ],
+        [
+          -84.767704,
+          33.28677
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 407378.7,
+    "durationSeconds": 17545.1,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-84.76771,33.28679?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:10.311136Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -84.76771,
+      33.28679
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -84.767704,
+      33.28677
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      2.287532666
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-franklin-park:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:chicago-franklin-park",
+    "facilityId": "chicago-franklin-park",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.19416,
+          32.190583
+        ],
+        [
+          -80.717976,
+          32.875285
+        ],
+        [
+          -80.545406,
+          33.3194
+        ],
+        [
+          -80.849938,
+          33.586292
+        ],
+        [
+          -81.208932,
+          34.132129
+        ],
+        [
+          -81.871934,
+          34.516404
+        ],
+        [
+          -82.007097,
+          34.973197
+        ],
+        [
+          -82.207746,
+          35.248218
+        ],
+        [
+          -82.396907,
+          35.279811
+        ],
+        [
+          -82.612442,
+          35.554934
+        ],
+        [
+          -82.995756,
+          35.587257
+        ],
+        [
+          -83.033284,
+          35.755068
+        ],
+        [
+          -83.182912,
+          35.823286
+        ],
+        [
+          -83.282927,
+          36.332477
+        ],
+        [
+          -83.555826,
+          36.425738
+        ],
+        [
+          -83.701395,
+          36.606897
+        ],
+        [
+          -83.69379,
+          36.7636
+        ],
+        [
+          -83.942977,
+          36.945231
+        ],
+        [
+          -84.109559,
+          36.9768
+        ],
+        [
+          -84.114954,
+          37.161995
+        ],
+        [
+          -84.782321,
+          37.646353
+        ],
+        [
+          -84.990607,
+          38.146962
+        ],
+        [
+          -85.504268,
+          38.223041
+        ],
+        [
+          -85.502929,
+          38.284717
+        ],
+        [
+          -85.75338,
+          38.348049
+        ],
+        [
+          -85.810479,
+          38.889475
+        ],
+        [
+          -85.957371,
+          39.119025
+        ],
+        [
+          -85.943321,
+          39.398883
+        ],
+        [
+          -86.140664,
+          39.782538
+        ],
+        [
+          -86.48709,
+          40.044266
+        ],
+        [
+          -87.161693,
+          40.814991
+        ],
+        [
+          -87.270266,
+          41.007608
+        ],
+        [
+          -87.307186,
+          41.563548
+        ],
+        [
+          -87.67759,
+          41.580258
+        ],
+        [
+          -87.905979,
+          41.770021
+        ],
+        [
+          -87.889393,
+          41.940033
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1511202.3,
+    "durationSeconds": 65375.4,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.889390234878,41.93996313945?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:11.807784Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -87.889390234878,
+      41.93996313945
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -87.889393,
+      41.940033
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      7.779009094
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:dallas-lewisville:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:dallas-lewisville",
+    "facilityId": "dallas-lewisville",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.254977,
+          32.075374
+        ],
+        [
+          -82.024656,
+          32.37238
+        ],
+        [
+          -82.699413,
+          32.433935
+        ],
+        [
+          -83.310275,
+          32.599314
+        ],
+        [
+          -83.451552,
+          32.540237
+        ],
+        [
+          -84.232896,
+          32.541507
+        ],
+        [
+          -84.479685,
+          32.607721
+        ],
+        [
+          -85.032137,
+          32.48977
+        ],
+        [
+          -85.35348,
+          32.6436
+        ],
+        [
+          -85.731623,
+          32.45453
+        ],
+        [
+          -86.646528,
+          32.262375
+        ],
+        [
+          -86.939387,
+          32.327728
+        ],
+        [
+          -87.024387,
+          32.431359
+        ],
+        [
+          -87.752935,
+          32.511141
+        ],
+        [
+          -87.981733,
+          32.443043
+        ],
+        [
+          -88.393294,
+          32.453967
+        ],
+        [
+          -88.70125,
+          32.349179
+        ],
+        [
+          -90.141821,
+          32.265695
+        ],
+        [
+          -90.413213,
+          32.35707
+        ],
+        [
+          -90.89751,
+          32.309991
+        ],
+        [
+          -91.502667,
+          32.444736
+        ],
+        [
+          -93.315886,
+          32.594473
+        ],
+        [
+          -93.934299,
+          32.444082
+        ],
+        [
+          -94.233028,
+          32.49634
+        ],
+        [
+          -95.12083,
+          32.437859
+        ],
+        [
+          -95.68708,
+          32.514782
+        ],
+        [
+          -96.62393,
+          32.793078
+        ],
+        [
+          -96.751975,
+          32.921961
+        ],
+        [
+          -96.896082,
+          32.908969
+        ],
+        [
+          -97.01531,
+          32.995089
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1611799.5,
+    "durationSeconds": 67869.2,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-97.015304075231,32.995092981632?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:13.316976Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -97.015304075231,
+      32.995092981632
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -97.01531,
+      32.995089
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      0.7151074203
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:los-angeles-mckinley:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:los-angeles-mckinley",
+    "facilityId": "los-angeles-mckinley",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -83.442129,
+          32.655271
+        ],
+        [
+          -83.989508,
+          33.081761
+        ],
+        [
+          -84.391363,
+          33.746124
+        ],
+        [
+          -86.818419,
+          33.520121
+        ],
+        [
+          -88.075203,
+          34.178293
+        ],
+        [
+          -88.802967,
+          34.316417
+        ],
+        [
+          -90.023789,
+          35.150013
+        ],
+        [
+          -92.259344,
+          34.778679
+        ],
+        [
+          -92.435583,
+          35.112246
+        ],
+        [
+          -93.935848,
+          35.53376
+        ],
+        [
+          -94.577547,
+          35.393
+        ],
+        [
+          -95.007612,
+          35.493518
+        ],
+        [
+          -97.04654,
+          35.376528
+        ],
+        [
+          -98.6748,
+          35.536365
+        ],
+        [
+          -99.788517,
+          35.230431
+        ],
+        [
+          -102.721855,
+          35.269792
+        ],
+        [
+          -104.66711,
+          34.943404
+        ],
+        [
+          -106.326131,
+          35.115428
+        ],
+        [
+          -107.295885,
+          34.994124
+        ],
+        [
+          -107.755651,
+          35.074342
+        ],
+        [
+          -108.014806,
+          35.348263
+        ],
+        [
+          -108.680628,
+          35.534628
+        ],
+        [
+          -110.191045,
+          34.905168
+        ],
+        [
+          -111.411085,
+          35.202828
+        ],
+        [
+          -112.927094,
+          35.32294
+        ],
+        [
+          -113.558354,
+          35.15894
+        ],
+        [
+          -114.050716,
+          35.213567
+        ],
+        [
+          -114.274844,
+          34.731225
+        ],
+        [
+          -114.529725,
+          34.718557
+        ],
+        [
+          -114.698058,
+          34.89172
+        ],
+        [
+          -115.744326,
+          34.716798
+        ],
+        [
+          -117.058873,
+          34.884394
+        ],
+        [
+          -117.545927,
+          34.068494
+        ],
+        [
+          -118.24357,
+          34.05234
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 3900611.7,
+    "durationSeconds": 152565.9,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-118.24368,34.05223?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:14.845157Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -118.24368,
+      34.05223
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -118.24357,
+      34.05234
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      15.87358126
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:san-bernardino:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:san-bernardino",
+    "facilityId": "san-bernardino",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -83.442129,
+          32.655271
+        ],
+        [
+          -83.989508,
+          33.081761
+        ],
+        [
+          -84.391363,
+          33.746124
+        ],
+        [
+          -86.818419,
+          33.520121
+        ],
+        [
+          -88.075203,
+          34.178293
+        ],
+        [
+          -88.802967,
+          34.316417
+        ],
+        [
+          -90.023789,
+          35.150013
+        ],
+        [
+          -92.259344,
+          34.778679
+        ],
+        [
+          -92.435583,
+          35.112246
+        ],
+        [
+          -93.935848,
+          35.53376
+        ],
+        [
+          -94.577547,
+          35.393
+        ],
+        [
+          -95.007612,
+          35.493518
+        ],
+        [
+          -97.04654,
+          35.376528
+        ],
+        [
+          -98.6748,
+          35.536365
+        ],
+        [
+          -99.788517,
+          35.230431
+        ],
+        [
+          -102.721855,
+          35.269792
+        ],
+        [
+          -104.66711,
+          34.943404
+        ],
+        [
+          -106.326131,
+          35.115428
+        ],
+        [
+          -107.295885,
+          34.994124
+        ],
+        [
+          -107.755651,
+          35.074342
+        ],
+        [
+          -108.014806,
+          35.348263
+        ],
+        [
+          -108.680628,
+          35.534628
+        ],
+        [
+          -110.191045,
+          34.905168
+        ],
+        [
+          -111.411085,
+          35.202828
+        ],
+        [
+          -112.927094,
+          35.32294
+        ],
+        [
+          -113.558354,
+          35.15894
+        ],
+        [
+          -114.050716,
+          35.213567
+        ],
+        [
+          -114.274844,
+          34.731225
+        ],
+        [
+          -114.529725,
+          34.718557
+        ],
+        [
+          -114.698058,
+          34.89172
+        ],
+        [
+          -115.744326,
+          34.716798
+        ],
+        [
+          -117.060298,
+          34.884031
+        ],
+        [
+          -117.482453,
+          34.340826
+        ],
+        [
+          -117.223503,
+          34.106703
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 3835232.6,
+    "durationSeconds": 149933.4,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-117.223505458202,34.106652020226?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:16.357050Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -117.223505458202,
+      34.106652020226
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -117.223503,
+      34.106703
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      5.660164688
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:new-jersey-phillipsburg:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:new-jersey-phillipsburg",
+    "facilityId": "new-jersey-phillipsburg",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.19416,
+          32.190583
+        ],
+        [
+          -80.717976,
+          32.875285
+        ],
+        [
+          -80.466928,
+          33.49335
+        ],
+        [
+          -79.829292,
+          34.209691
+        ],
+        [
+          -79.018686,
+          34.638577
+        ],
+        [
+          -78.953793,
+          34.912731
+        ],
+        [
+          -78.543103,
+          35.374185
+        ],
+        [
+          -78.140204,
+          35.582768
+        ],
+        [
+          -78.010341,
+          35.735891
+        ],
+        [
+          -77.293467,
+          37.21909
+        ],
+        [
+          -77.346829,
+          37.390122
+        ],
+        [
+          -77.270817,
+          37.523674
+        ],
+        [
+          -77.44728,
+          37.662067
+        ],
+        [
+          -77.498228,
+          38.33308
+        ],
+        [
+          -77.171438,
+          38.794791
+        ],
+        [
+          -76.968174,
+          38.876929
+        ],
+        [
+          -76.406495,
+          39.419035
+        ],
+        [
+          -76.130976,
+          39.575351
+        ],
+        [
+          -75.543355,
+          39.718317
+        ],
+        [
+          -75.343626,
+          39.8668
+        ],
+        [
+          -75.363148,
+          40.029654
+        ],
+        [
+          -75.277638,
+          40.114142
+        ],
+        [
+          -75.428859,
+          40.553644
+        ],
+        [
+          -75.190381,
+          40.693912
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1246164.3,
+    "durationSeconds": 53683,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-75.19018,40.69371?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:17.873564Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -75.19018,
+      40.69371
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -75.190381,
+      40.693912
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      28.14200662
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:pleasant-prairie:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:pleasant-prairie",
+    "facilityId": "pleasant-prairie",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.19416,
+          32.190583
+        ],
+        [
+          -80.717976,
+          32.875285
+        ],
+        [
+          -80.545406,
+          33.3194
+        ],
+        [
+          -80.849938,
+          33.586292
+        ],
+        [
+          -81.208932,
+          34.132129
+        ],
+        [
+          -81.871934,
+          34.516404
+        ],
+        [
+          -82.007097,
+          34.973197
+        ],
+        [
+          -82.207746,
+          35.248218
+        ],
+        [
+          -82.396907,
+          35.279811
+        ],
+        [
+          -82.612442,
+          35.554934
+        ],
+        [
+          -82.995756,
+          35.587257
+        ],
+        [
+          -83.033284,
+          35.755068
+        ],
+        [
+          -83.182912,
+          35.823286
+        ],
+        [
+          -83.282927,
+          36.332477
+        ],
+        [
+          -83.555826,
+          36.425738
+        ],
+        [
+          -83.701395,
+          36.606897
+        ],
+        [
+          -83.69379,
+          36.7636
+        ],
+        [
+          -83.942977,
+          36.945231
+        ],
+        [
+          -84.109559,
+          36.9768
+        ],
+        [
+          -84.114954,
+          37.161995
+        ],
+        [
+          -84.782321,
+          37.646353
+        ],
+        [
+          -84.990607,
+          38.146962
+        ],
+        [
+          -85.504268,
+          38.223041
+        ],
+        [
+          -85.502929,
+          38.284717
+        ],
+        [
+          -85.753632,
+          38.348347
+        ],
+        [
+          -85.810479,
+          38.889475
+        ],
+        [
+          -85.957371,
+          39.119025
+        ],
+        [
+          -85.943813,
+          39.400161
+        ],
+        [
+          -86.140957,
+          39.782956
+        ],
+        [
+          -86.48709,
+          40.044266
+        ],
+        [
+          -87.161693,
+          40.814991
+        ],
+        [
+          -87.270266,
+          41.007608
+        ],
+        [
+          -87.296254,
+          41.578685
+        ],
+        [
+          -87.487249,
+          41.615956
+        ],
+        [
+          -87.630118,
+          41.777881
+        ],
+        [
+          -87.937514,
+          42.407509
+        ],
+        [
+          -87.913327,
+          42.54194
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1568019.8,
+    "durationSeconds": 68329.2,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.91323539397,42.541941024611?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:19.374086Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -87.91323539397,
+      42.541941024611
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -87.913327,
+      42.54194
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      7.560111938
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-des-plaines:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:chicago-des-plaines",
+    "facilityId": "chicago-des-plaines",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.19416,
+          32.190583
+        ],
+        [
+          -80.717976,
+          32.875285
+        ],
+        [
+          -80.545406,
+          33.3194
+        ],
+        [
+          -80.849938,
+          33.586292
+        ],
+        [
+          -81.208932,
+          34.132129
+        ],
+        [
+          -81.871934,
+          34.516404
+        ],
+        [
+          -82.007097,
+          34.973197
+        ],
+        [
+          -82.207746,
+          35.248218
+        ],
+        [
+          -82.396907,
+          35.279811
+        ],
+        [
+          -82.612442,
+          35.554934
+        ],
+        [
+          -82.995756,
+          35.587257
+        ],
+        [
+          -83.033284,
+          35.755068
+        ],
+        [
+          -83.182912,
+          35.823286
+        ],
+        [
+          -83.282927,
+          36.332477
+        ],
+        [
+          -83.555826,
+          36.425738
+        ],
+        [
+          -83.701395,
+          36.606897
+        ],
+        [
+          -83.69379,
+          36.7636
+        ],
+        [
+          -83.942977,
+          36.945231
+        ],
+        [
+          -84.109559,
+          36.9768
+        ],
+        [
+          -84.114954,
+          37.161995
+        ],
+        [
+          -84.782321,
+          37.646353
+        ],
+        [
+          -84.990607,
+          38.146962
+        ],
+        [
+          -85.504268,
+          38.223041
+        ],
+        [
+          -85.502929,
+          38.284717
+        ],
+        [
+          -85.75338,
+          38.348049
+        ],
+        [
+          -85.810479,
+          38.889475
+        ],
+        [
+          -85.957371,
+          39.119025
+        ],
+        [
+          -85.943321,
+          39.398883
+        ],
+        [
+          -86.140664,
+          39.782538
+        ],
+        [
+          -86.48709,
+          40.044266
+        ],
+        [
+          -87.161693,
+          40.814991
+        ],
+        [
+          -87.270266,
+          41.007608
+        ],
+        [
+          -87.30703,
+          41.598238
+        ],
+        [
+          -87.487831,
+          41.616343
+        ],
+        [
+          -87.668819,
+          41.916712
+        ],
+        [
+          -87.883406,
+          42.033449
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1511282.9,
+    "durationSeconds": 65829.6,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.8834,42.03336?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:20.876499Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -87.8834,
+      42.03336
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -87.883406,
+      42.033449
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      9.898046458
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-northlake-sortation:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:chicago-northlake-sortation",
+    "facilityId": "chicago-northlake-sortation",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.19416,
+          32.190583
+        ],
+        [
+          -80.717976,
+          32.875285
+        ],
+        [
+          -80.545406,
+          33.3194
+        ],
+        [
+          -80.849938,
+          33.586292
+        ],
+        [
+          -81.208932,
+          34.132129
+        ],
+        [
+          -81.871934,
+          34.516404
+        ],
+        [
+          -82.007097,
+          34.973197
+        ],
+        [
+          -82.207746,
+          35.248218
+        ],
+        [
+          -82.396907,
+          35.279811
+        ],
+        [
+          -82.612442,
+          35.554934
+        ],
+        [
+          -82.995756,
+          35.587257
+        ],
+        [
+          -83.033284,
+          35.755068
+        ],
+        [
+          -83.182912,
+          35.823286
+        ],
+        [
+          -83.282927,
+          36.332477
+        ],
+        [
+          -83.555826,
+          36.425738
+        ],
+        [
+          -83.701395,
+          36.606897
+        ],
+        [
+          -83.69379,
+          36.7636
+        ],
+        [
+          -83.942977,
+          36.945231
+        ],
+        [
+          -84.109559,
+          36.9768
+        ],
+        [
+          -84.114954,
+          37.161995
+        ],
+        [
+          -84.782321,
+          37.646353
+        ],
+        [
+          -84.990607,
+          38.146962
+        ],
+        [
+          -85.504268,
+          38.223041
+        ],
+        [
+          -85.502929,
+          38.284717
+        ],
+        [
+          -85.75338,
+          38.348049
+        ],
+        [
+          -85.810479,
+          38.889475
+        ],
+        [
+          -85.957371,
+          39.119025
+        ],
+        [
+          -85.943321,
+          39.398883
+        ],
+        [
+          -86.140664,
+          39.782538
+        ],
+        [
+          -86.48709,
+          40.044266
+        ],
+        [
+          -87.161693,
+          40.814991
+        ],
+        [
+          -87.270266,
+          41.007608
+        ],
+        [
+          -87.307186,
+          41.563548
+        ],
+        [
+          -87.676756,
+          41.579736
+        ],
+        [
+          -87.905353,
+          41.769001
+        ],
+        [
+          -87.895607,
+          41.916829
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1507721.8,
+    "durationSeconds": 65357.9,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.89562,41.91725?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:22.369804Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -87.89562,
+      41.91725
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -87.895607,
+      41.916829
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      46.77367089
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:perris-replenishment:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:perris-replenishment",
+    "facilityId": "perris-replenishment",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -83.442129,
+          32.655271
+        ],
+        [
+          -83.989508,
+          33.081761
+        ],
+        [
+          -84.391363,
+          33.746124
+        ],
+        [
+          -86.818419,
+          33.520121
+        ],
+        [
+          -88.075203,
+          34.178293
+        ],
+        [
+          -88.802967,
+          34.316417
+        ],
+        [
+          -90.023789,
+          35.150013
+        ],
+        [
+          -92.259344,
+          34.778679
+        ],
+        [
+          -92.435583,
+          35.112246
+        ],
+        [
+          -93.935848,
+          35.53376
+        ],
+        [
+          -94.577547,
+          35.393
+        ],
+        [
+          -95.007612,
+          35.493518
+        ],
+        [
+          -97.04654,
+          35.376528
+        ],
+        [
+          -98.6748,
+          35.536365
+        ],
+        [
+          -99.788517,
+          35.230431
+        ],
+        [
+          -102.721855,
+          35.269792
+        ],
+        [
+          -104.66711,
+          34.943404
+        ],
+        [
+          -106.326131,
+          35.115428
+        ],
+        [
+          -107.295885,
+          34.994124
+        ],
+        [
+          -107.755651,
+          35.074342
+        ],
+        [
+          -108.014806,
+          35.348263
+        ],
+        [
+          -108.680628,
+          35.534628
+        ],
+        [
+          -110.191045,
+          34.905168
+        ],
+        [
+          -111.411085,
+          35.202828
+        ],
+        [
+          -112.929616,
+          35.322783
+        ],
+        [
+          -113.558354,
+          35.15894
+        ],
+        [
+          -114.050716,
+          35.213567
+        ],
+        [
+          -114.274844,
+          34.731225
+        ],
+        [
+          -114.529725,
+          34.718557
+        ],
+        [
+          -114.698058,
+          34.89172
+        ],
+        [
+          -115.744326,
+          34.716798
+        ],
+        [
+          -117.060298,
+          34.884031
+        ],
+        [
+          -117.482453,
+          34.340826
+        ],
+        [
+          -117.260983,
+          33.848291
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 3862601.1,
+    "durationSeconds": 150983,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-117.260982214126,33.848282396778?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:23.882219Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -117.260982214126,
+      33.848282396778
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -117.260983,
+      33.848291
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      1.002556241
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:fontana-custom-goods:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:fontana-custom-goods",
+    "facilityId": "fontana-custom-goods",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -83.442129,
+          32.655271
+        ],
+        [
+          -83.989508,
+          33.081761
+        ],
+        [
+          -84.391363,
+          33.746124
+        ],
+        [
+          -86.818419,
+          33.520121
+        ],
+        [
+          -88.075203,
+          34.178293
+        ],
+        [
+          -88.802967,
+          34.316417
+        ],
+        [
+          -90.023789,
+          35.150013
+        ],
+        [
+          -92.259344,
+          34.778679
+        ],
+        [
+          -92.435583,
+          35.112246
+        ],
+        [
+          -93.935848,
+          35.53376
+        ],
+        [
+          -94.577547,
+          35.393
+        ],
+        [
+          -95.007612,
+          35.493518
+        ],
+        [
+          -97.04654,
+          35.376528
+        ],
+        [
+          -98.6748,
+          35.536365
+        ],
+        [
+          -99.788517,
+          35.230431
+        ],
+        [
+          -102.721855,
+          35.269792
+        ],
+        [
+          -104.66711,
+          34.943404
+        ],
+        [
+          -106.326131,
+          35.115428
+        ],
+        [
+          -107.295885,
+          34.994124
+        ],
+        [
+          -107.755651,
+          35.074342
+        ],
+        [
+          -108.014806,
+          35.348263
+        ],
+        [
+          -108.680628,
+          35.534628
+        ],
+        [
+          -110.191045,
+          34.905168
+        ],
+        [
+          -111.411085,
+          35.202828
+        ],
+        [
+          -112.927094,
+          35.32294
+        ],
+        [
+          -113.558354,
+          35.15894
+        ],
+        [
+          -114.050716,
+          35.213567
+        ],
+        [
+          -114.274844,
+          34.731225
+        ],
+        [
+          -114.529725,
+          34.718557
+        ],
+        [
+          -114.698058,
+          34.89172
+        ],
+        [
+          -115.744326,
+          34.716798
+        ],
+        [
+          -117.060298,
+          34.884031
+        ],
+        [
+          -117.481685,
+          34.342977
+        ],
+        [
+          -117.508102,
+          34.069983
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 3834013.2,
+    "durationSeconds": 149838.5,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-117.508104948352,34.070010650497?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:25.377599Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -117.508104948352,
+      34.070010650497
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -117.508102,
+      34.069983
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      3.118184624
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:springfield-gardens-amazon-prep:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+    "facilityId": "springfield-gardens-amazon-prep",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.19416,
+          32.190583
+        ],
+        [
+          -80.717976,
+          32.875285
+        ],
+        [
+          -80.466928,
+          33.49335
+        ],
+        [
+          -79.829292,
+          34.209691
+        ],
+        [
+          -79.018686,
+          34.638577
+        ],
+        [
+          -78.953793,
+          34.912731
+        ],
+        [
+          -78.543103,
+          35.374185
+        ],
+        [
+          -78.140204,
+          35.582768
+        ],
+        [
+          -78.009783,
+          35.736785
+        ],
+        [
+          -77.293677,
+          37.218236
+        ],
+        [
+          -77.346829,
+          37.390122
+        ],
+        [
+          -77.270892,
+          37.52408
+        ],
+        [
+          -77.447152,
+          37.661642
+        ],
+        [
+          -77.514295,
+          38.268056
+        ],
+        [
+          -77.172832,
+          38.793353
+        ],
+        [
+          -76.968174,
+          38.876929
+        ],
+        [
+          -76.708588,
+          39.194409
+        ],
+        [
+          -76.133578,
+          39.574253
+        ],
+        [
+          -75.414659,
+          39.69114
+        ],
+        [
+          -75.011338,
+          39.876503
+        ],
+        [
+          -74.520784,
+          40.246409
+        ],
+        [
+          -74.401725,
+          40.482506
+        ],
+        [
+          -74.211819,
+          40.642584
+        ],
+        [
+          -73.920398,
+          40.583732
+        ],
+        [
+          -73.762264,
+          40.662992
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1314406.3,
+    "durationSeconds": 56608.7,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-73.76221,40.66312?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:26.892096Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -73.76221,
+      40.66312
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -73.762264,
+      40.662992
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      14.92932459
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:north-bergen-amazon-prep:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:north-bergen-amazon-prep",
+    "facilityId": "north-bergen-amazon-prep",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.19416,
+          32.190583
+        ],
+        [
+          -80.717976,
+          32.875285
+        ],
+        [
+          -80.466928,
+          33.49335
+        ],
+        [
+          -79.829292,
+          34.209691
+        ],
+        [
+          -79.018686,
+          34.638577
+        ],
+        [
+          -78.953793,
+          34.912731
+        ],
+        [
+          -78.543103,
+          35.374185
+        ],
+        [
+          -78.140204,
+          35.582768
+        ],
+        [
+          -78.009783,
+          35.736785
+        ],
+        [
+          -77.293677,
+          37.218236
+        ],
+        [
+          -77.346829,
+          37.390122
+        ],
+        [
+          -77.270892,
+          37.52408
+        ],
+        [
+          -77.447152,
+          37.661642
+        ],
+        [
+          -77.514295,
+          38.268056
+        ],
+        [
+          -77.173642,
+          38.792433
+        ],
+        [
+          -76.968174,
+          38.876929
+        ],
+        [
+          -76.708588,
+          39.194409
+        ],
+        [
+          -76.133578,
+          39.574253
+        ],
+        [
+          -75.414659,
+          39.69114
+        ],
+        [
+          -75.011338,
+          39.876503
+        ],
+        [
+          -74.521119,
+          40.246093
+        ],
+        [
+          -74.399767,
+          40.484831
+        ],
+        [
+          -74.012269,
+          40.804037
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1292539.5,
+    "durationSeconds": 55268.6,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-74.01208,40.80427?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:28.393899Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -74.01208,
+      40.80427
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -74.012269,
+      40.804037
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      30.39243554
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:edison-amazon-prep:sav",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:edison-amazon-prep",
+    "facilityId": "edison-amazon-prep",
+    "geometry": {
+      "coordinates": [
+        [
+          -81.149852,
+          32.120948
+        ],
+        [
+          -81.19416,
+          32.190583
+        ],
+        [
+          -80.717976,
+          32.875285
+        ],
+        [
+          -80.466928,
+          33.49335
+        ],
+        [
+          -79.829292,
+          34.209691
+        ],
+        [
+          -79.018686,
+          34.638577
+        ],
+        [
+          -78.953793,
+          34.912731
+        ],
+        [
+          -78.543103,
+          35.374185
+        ],
+        [
+          -78.140204,
+          35.582768
+        ],
+        [
+          -78.009783,
+          35.736785
+        ],
+        [
+          -77.293677,
+          37.218236
+        ],
+        [
+          -77.346829,
+          37.390122
+        ],
+        [
+          -77.270892,
+          37.52408
+        ],
+        [
+          -77.447152,
+          37.661642
+        ],
+        [
+          -77.514295,
+          38.268056
+        ],
+        [
+          -77.173642,
+          38.792433
+        ],
+        [
+          -76.968174,
+          38.876929
+        ],
+        [
+          -76.708588,
+          39.194409
+        ],
+        [
+          -76.133578,
+          39.574253
+        ],
+        [
+          -75.414659,
+          39.69114
+        ],
+        [
+          -75.011338,
+          39.876503
+        ],
+        [
+          -74.519496,
+          40.247425
+        ],
+        [
+          -74.411858,
+          40.518472
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1246468.8,
+    "durationSeconds": 53170.9,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-74.4121,40.51872?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:29.902532Z",
+    "profile": "driving",
+    "requestedStart": [
+      -81.149797926411,
+      32.120960958979
+    ],
+    "requestedEnd": [
+      -74.4121,
+      40.51872
+    ],
+    "snappedStart": [
+      -81.149852,
+      32.120948
+    ],
+    "snappedEnd": [
+      -74.411858,
+      40.518472
+    ],
+    "snapDistancesMeters": [
+      5.295676815,
+      34.33518963
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:atlanta-moreland:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:atlanta-moreland",
+    "facilityId": "atlanta-moreland",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.401926,
+          40.483252
+        ],
+        [
+          -74.521353,
+          40.246416
+        ],
+        [
+          -75.011418,
+          39.876622
+        ],
+        [
+          -75.414997,
+          39.691194
+        ],
+        [
+          -75.597032,
+          39.706879
+        ],
+        [
+          -76.133291,
+          39.574687
+        ],
+        [
+          -76.708999,
+          39.194615
+        ],
+        [
+          -76.968453,
+          38.876874
+        ],
+        [
+          -77.175649,
+          38.79151
+        ],
+        [
+          -77.51471,
+          38.269662
+        ],
+        [
+          -77.39181,
+          37.217899
+        ],
+        [
+          -77.836819,
+          36.865452
+        ],
+        [
+          -78.088879,
+          36.757372
+        ],
+        [
+          -78.237469,
+          36.478297
+        ],
+        [
+          -78.581108,
+          36.295379
+        ],
+        [
+          -78.791361,
+          36.060516
+        ],
+        [
+          -78.872848,
+          36.013378
+        ],
+        [
+          -79.223,
+          36.07941
+        ],
+        [
+          -79.805288,
+          36.032579
+        ],
+        [
+          -80.012979,
+          35.870993
+        ],
+        [
+          -80.337707,
+          35.763437
+        ],
+        [
+          -80.776187,
+          35.283973
+        ],
+        [
+          -80.916569,
+          35.238093
+        ],
+        [
+          -81.2036,
+          35.28537
+        ],
+        [
+          -81.976115,
+          35.012364
+        ],
+        [
+          -82.453225,
+          34.78335
+        ],
+        [
+          -82.686725,
+          34.581776
+        ],
+        [
+          -83.090731,
+          34.46366
+        ],
+        [
+          -83.678942,
+          34.133745
+        ],
+        [
+          -84.027884,
+          34.04656
+        ],
+        [
+          -84.392585,
+          33.798911
+        ],
+        [
+          -84.401659,
+          33.686734
+        ],
+        [
+          -84.724775,
+          33.425942
+        ],
+        [
+          -84.767704,
+          33.28677
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1441223.4,
+    "durationSeconds": 62890.9,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-84.76771,33.28679?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:31.500873Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -84.76771,
+      33.28679
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -84.767704,
+      33.28677
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      2.287532666
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-franklin-park:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:chicago-franklin-park",
+    "facilityId": "chicago-franklin-park",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.505593,
+          40.910137
+        ],
+        [
+          -75.089791,
+          40.927692
+        ],
+        [
+          -75.398283,
+          41.074605
+        ],
+        [
+          -76.715363,
+          40.986373
+        ],
+        [
+          -76.930699,
+          41.077196
+        ],
+        [
+          -77.408902,
+          41.069482
+        ],
+        [
+          -77.726759,
+          40.944459
+        ],
+        [
+          -77.911119,
+          41.024915
+        ],
+        [
+          -78.104942,
+          40.962662
+        ],
+        [
+          -78.56955,
+          41.126987
+        ],
+        [
+          -79.215243,
+          41.190507
+        ],
+        [
+          -80.515546,
+          41.185356
+        ],
+        [
+          -80.831429,
+          41.110897
+        ],
+        [
+          -80.992467,
+          41.240955
+        ],
+        [
+          -81.584431,
+          41.252847
+        ],
+        [
+          -82.123581,
+          41.391959
+        ],
+        [
+          -82.524633,
+          41.325816
+        ],
+        [
+          -82.872834,
+          41.353459
+        ],
+        [
+          -83.638843,
+          41.590142
+        ],
+        [
+          -84.811938,
+          41.628294
+        ],
+        [
+          -85.125283,
+          41.755429
+        ],
+        [
+          -86.459293,
+          41.755988
+        ],
+        [
+          -86.981248,
+          41.57172
+        ],
+        [
+          -87.296772,
+          41.585151
+        ],
+        [
+          -87.487249,
+          41.615956
+        ],
+        [
+          -87.645261,
+          41.875481
+        ],
+        [
+          -87.862746,
+          41.871469
+        ],
+        [
+          -87.889393,
+          41.940033
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1292229.2,
+    "durationSeconds": 54404.6,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.889390234878,41.93996313945?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:33.050969Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -87.889390234878,
+      41.93996313945
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -87.889393,
+      41.940033
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      7.779009094
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:dallas-lewisville:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:dallas-lewisville",
+    "facilityId": "dallas-lewisville",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -75.959735,
+          40.570922
+        ],
+        [
+          -77.291272,
+          40.160703
+        ],
+        [
+          -77.663454,
+          39.899539
+        ],
+        [
+          -79.02663,
+          38.135503
+        ],
+        [
+          -79.9161,
+          37.371918
+        ],
+        [
+          -80.86697,
+          36.953459
+        ],
+        [
+          -81.877874,
+          36.751322
+        ],
+        [
+          -83.467372,
+          36.025445
+        ],
+        [
+          -84.404153,
+          35.860317
+        ],
+        [
+          -84.837536,
+          35.888789
+        ],
+        [
+          -85.272793,
+          36.140365
+        ],
+        [
+          -86.801793,
+          36.172864
+        ],
+        [
+          -89.252368,
+          35.537476
+        ],
+        [
+          -89.883725,
+          35.153459
+        ],
+        [
+          -92.162633,
+          34.78195
+        ],
+        [
+          -93.985244,
+          33.480432
+        ],
+        [
+          -94.444714,
+          33.475962
+        ],
+        [
+          -95.03651,
+          33.158506
+        ],
+        [
+          -96.598719,
+          33.204559
+        ],
+        [
+          -97.01531,
+          32.995089
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 2501028.1,
+    "durationSeconds": 102150.9,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-97.015304075231,32.995092981632?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:34.551710Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -97.015304075231,
+      32.995092981632
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -97.01531,
+      32.995089
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      0.7151074203
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:los-angeles-mckinley:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:los-angeles-mckinley",
+    "facilityId": "los-angeles-mckinley",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.505593,
+          40.910137
+        ],
+        [
+          -75.089791,
+          40.927692
+        ],
+        [
+          -75.398283,
+          41.074605
+        ],
+        [
+          -76.715363,
+          40.986373
+        ],
+        [
+          -77.408902,
+          41.069482
+        ],
+        [
+          -77.726759,
+          40.944459
+        ],
+        [
+          -79.215243,
+          41.190507
+        ],
+        [
+          -80.830954,
+          41.110864
+        ],
+        [
+          -80.992467,
+          41.240955
+        ],
+        [
+          -82.123581,
+          41.391959
+        ],
+        [
+          -82.872834,
+          41.353459
+        ],
+        [
+          -83.638843,
+          41.590142
+        ],
+        [
+          -84.811277,
+          41.628221
+        ],
+        [
+          -85.126765,
+          41.755499
+        ],
+        [
+          -86.459293,
+          41.755988
+        ],
+        [
+          -86.984646,
+          41.571124
+        ],
+        [
+          -89.173136,
+          41.364612
+        ],
+        [
+          -90.578252,
+          41.44668
+        ],
+        [
+          -90.83838,
+          41.633023
+        ],
+        [
+          -93.20946,
+          41.699895
+        ],
+        [
+          -94.224206,
+          41.494152
+        ],
+        [
+          -95.580771,
+          41.498678
+        ],
+        [
+          -95.82954,
+          41.23325
+        ],
+        [
+          -96.088213,
+          41.223682
+        ],
+        [
+          -96.760718,
+          40.816277
+        ],
+        [
+          -98.404939,
+          40.82356
+        ],
+        [
+          -99.019075,
+          40.669989
+        ],
+        [
+          -99.66553,
+          40.708256
+        ],
+        [
+          -100.737194,
+          41.107314
+        ],
+        [
+          -101.734671,
+          41.114535
+        ],
+        [
+          -102.971967,
+          40.756778
+        ],
+        [
+          -103.573993,
+          40.27499
+        ],
+        [
+          -104.598924,
+          40.103882
+        ],
+        [
+          -105.209444,
+          39.695589
+        ],
+        [
+          -105.628433,
+          39.766065
+        ],
+        [
+          -106.164636,
+          39.501736
+        ],
+        [
+          -106.700014,
+          39.712051
+        ],
+        [
+          -107.847518,
+          39.52038
+        ],
+        [
+          -108.32859,
+          39.118282
+        ],
+        [
+          -108.910036,
+          39.232931
+        ],
+        [
+          -109.424317,
+          38.933491
+        ],
+        [
+          -110.184026,
+          38.991681
+        ],
+        [
+          -111.390818,
+          38.755465
+        ],
+        [
+          -111.863705,
+          38.932204
+        ],
+        [
+          -112.281383,
+          38.579844
+        ],
+        [
+          -112.606176,
+          38.575716
+        ],
+        [
+          -112.615871,
+          38.143987
+        ],
+        [
+          -113.627112,
+          36.990455
+        ],
+        [
+          -114.422653,
+          36.743914
+        ],
+        [
+          -115.115116,
+          36.229537
+        ],
+        [
+          -115.451705,
+          35.470349
+        ],
+        [
+          -117.063565,
+          34.882388
+        ],
+        [
+          -117.546771,
+          34.067974
+        ],
+        [
+          -118.24357,
+          34.05234
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 4489306.8,
+    "durationSeconds": 178764.2,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-118.24368,34.05223?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:36.057919Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -118.24368,
+      34.05223
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -118.24357,
+      34.05234
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      15.87358126
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:san-bernardino:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:san-bernardino",
+    "facilityId": "san-bernardino",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.505593,
+          40.910137
+        ],
+        [
+          -75.089791,
+          40.927692
+        ],
+        [
+          -75.398283,
+          41.074605
+        ],
+        [
+          -76.715363,
+          40.986373
+        ],
+        [
+          -77.408902,
+          41.069482
+        ],
+        [
+          -77.726759,
+          40.944459
+        ],
+        [
+          -79.215243,
+          41.190507
+        ],
+        [
+          -80.830954,
+          41.110864
+        ],
+        [
+          -80.992467,
+          41.240955
+        ],
+        [
+          -82.123581,
+          41.391959
+        ],
+        [
+          -82.872834,
+          41.353459
+        ],
+        [
+          -83.638843,
+          41.590142
+        ],
+        [
+          -84.811277,
+          41.628221
+        ],
+        [
+          -85.126765,
+          41.755499
+        ],
+        [
+          -86.459293,
+          41.755988
+        ],
+        [
+          -86.984646,
+          41.571124
+        ],
+        [
+          -89.173136,
+          41.364612
+        ],
+        [
+          -90.578252,
+          41.44668
+        ],
+        [
+          -90.83838,
+          41.633023
+        ],
+        [
+          -93.20946,
+          41.699895
+        ],
+        [
+          -94.224206,
+          41.494152
+        ],
+        [
+          -95.580771,
+          41.498678
+        ],
+        [
+          -95.82954,
+          41.23325
+        ],
+        [
+          -96.088213,
+          41.223682
+        ],
+        [
+          -96.760718,
+          40.816277
+        ],
+        [
+          -98.404939,
+          40.82356
+        ],
+        [
+          -99.019075,
+          40.669989
+        ],
+        [
+          -99.66553,
+          40.708256
+        ],
+        [
+          -100.737194,
+          41.107314
+        ],
+        [
+          -101.734671,
+          41.114535
+        ],
+        [
+          -102.971967,
+          40.756778
+        ],
+        [
+          -103.573993,
+          40.27499
+        ],
+        [
+          -104.598924,
+          40.103882
+        ],
+        [
+          -105.209444,
+          39.695589
+        ],
+        [
+          -105.628433,
+          39.766065
+        ],
+        [
+          -106.164636,
+          39.501736
+        ],
+        [
+          -106.700014,
+          39.712051
+        ],
+        [
+          -107.847518,
+          39.52038
+        ],
+        [
+          -108.32859,
+          39.118282
+        ],
+        [
+          -108.910036,
+          39.232931
+        ],
+        [
+          -109.424317,
+          38.933491
+        ],
+        [
+          -110.184026,
+          38.991681
+        ],
+        [
+          -111.390818,
+          38.755465
+        ],
+        [
+          -111.864654,
+          38.931797
+        ],
+        [
+          -112.281383,
+          38.579844
+        ],
+        [
+          -112.606176,
+          38.575716
+        ],
+        [
+          -112.615871,
+          38.143987
+        ],
+        [
+          -113.627112,
+          36.990455
+        ],
+        [
+          -114.422653,
+          36.743914
+        ],
+        [
+          -115.115116,
+          36.229537
+        ],
+        [
+          -115.451705,
+          35.470349
+        ],
+        [
+          -117.078488,
+          34.869186
+        ],
+        [
+          -117.482453,
+          34.340826
+        ],
+        [
+          -117.223503,
+          34.106703
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 4423927.7,
+    "durationSeconds": 176131.7,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-117.223505458202,34.106652020226?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:37.586253Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -117.223505458202,
+      34.106652020226
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -117.223503,
+      34.106703
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      5.660164688
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:new-jersey-phillipsburg:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:new-jersey-phillipsburg",
+    "facilityId": "new-jersey-phillipsburg",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.147029,
+          40.703851
+        ],
+        [
+          -74.167365,
+          40.711172
+        ],
+        [
+          -74.190246,
+          40.708765
+        ],
+        [
+          -74.216714,
+          40.716654
+        ],
+        [
+          -74.242321,
+          40.705251
+        ],
+        [
+          -74.274769,
+          40.713642
+        ],
+        [
+          -74.29695,
+          40.714239
+        ],
+        [
+          -74.328391,
+          40.711144
+        ],
+        [
+          -74.366055,
+          40.69828
+        ],
+        [
+          -74.416962,
+          40.665344
+        ],
+        [
+          -74.454958,
+          40.651787
+        ],
+        [
+          -74.613449,
+          40.642639
+        ],
+        [
+          -74.717899,
+          40.644575
+        ],
+        [
+          -74.747385,
+          40.650882
+        ],
+        [
+          -74.78312,
+          40.652163
+        ],
+        [
+          -74.811237,
+          40.646706
+        ],
+        [
+          -74.856297,
+          40.646155
+        ],
+        [
+          -74.919486,
+          40.631443
+        ],
+        [
+          -74.974855,
+          40.635732
+        ],
+        [
+          -75.012922,
+          40.648832
+        ],
+        [
+          -75.034048,
+          40.651242
+        ],
+        [
+          -75.047123,
+          40.661897
+        ],
+        [
+          -75.06541,
+          40.659384
+        ],
+        [
+          -75.10831,
+          40.671947
+        ],
+        [
+          -75.136568,
+          40.671767
+        ],
+        [
+          -75.164803,
+          40.699328
+        ],
+        [
+          -75.190381,
+          40.693912
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 98545.3,
+    "durationSeconds": 4655.8,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-75.19018,40.69371?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:39.175976Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -75.19018,
+      40.69371
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -75.190381,
+      40.693912
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      28.14200662
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:pleasant-prairie:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:pleasant-prairie",
+    "facilityId": "pleasant-prairie",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.505593,
+          40.910137
+        ],
+        [
+          -75.089791,
+          40.927692
+        ],
+        [
+          -75.398283,
+          41.074605
+        ],
+        [
+          -76.715363,
+          40.986373
+        ],
+        [
+          -76.930699,
+          41.077196
+        ],
+        [
+          -77.408902,
+          41.069482
+        ],
+        [
+          -77.726759,
+          40.944459
+        ],
+        [
+          -77.911119,
+          41.024915
+        ],
+        [
+          -78.104942,
+          40.962662
+        ],
+        [
+          -78.56955,
+          41.126987
+        ],
+        [
+          -79.215243,
+          41.190507
+        ],
+        [
+          -80.515546,
+          41.185356
+        ],
+        [
+          -80.831429,
+          41.110897
+        ],
+        [
+          -80.992467,
+          41.240955
+        ],
+        [
+          -81.584431,
+          41.252847
+        ],
+        [
+          -82.123581,
+          41.391959
+        ],
+        [
+          -82.524633,
+          41.325816
+        ],
+        [
+          -82.872834,
+          41.353459
+        ],
+        [
+          -83.638843,
+          41.590142
+        ],
+        [
+          -84.811938,
+          41.628294
+        ],
+        [
+          -85.125283,
+          41.755429
+        ],
+        [
+          -86.459293,
+          41.755988
+        ],
+        [
+          -86.981248,
+          41.57172
+        ],
+        [
+          -87.297284,
+          41.585201
+        ],
+        [
+          -87.487249,
+          41.615956
+        ],
+        [
+          -87.630118,
+          41.777881
+        ],
+        [
+          -87.937514,
+          42.407509
+        ],
+        [
+          -87.913327,
+          42.54194
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1351681.9,
+    "durationSeconds": 57082.7,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.91323539397,42.541941024611?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:40.672143Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -87.91323539397,
+      42.541941024611
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -87.913327,
+      42.54194
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      7.560111938
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-des-plaines:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:chicago-des-plaines",
+    "facilityId": "chicago-des-plaines",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.505593,
+          40.910137
+        ],
+        [
+          -75.089791,
+          40.927692
+        ],
+        [
+          -75.398283,
+          41.074605
+        ],
+        [
+          -76.715363,
+          40.986373
+        ],
+        [
+          -76.930699,
+          41.077196
+        ],
+        [
+          -77.408902,
+          41.069482
+        ],
+        [
+          -77.726759,
+          40.944459
+        ],
+        [
+          -77.911119,
+          41.024915
+        ],
+        [
+          -78.104942,
+          40.962662
+        ],
+        [
+          -78.56955,
+          41.126987
+        ],
+        [
+          -79.215243,
+          41.190507
+        ],
+        [
+          -80.515546,
+          41.185356
+        ],
+        [
+          -80.831429,
+          41.110897
+        ],
+        [
+          -80.992467,
+          41.240955
+        ],
+        [
+          -81.584431,
+          41.252847
+        ],
+        [
+          -82.123581,
+          41.391959
+        ],
+        [
+          -82.524633,
+          41.325816
+        ],
+        [
+          -82.872834,
+          41.353459
+        ],
+        [
+          -83.638843,
+          41.590142
+        ],
+        [
+          -84.811938,
+          41.628294
+        ],
+        [
+          -85.125283,
+          41.755429
+        ],
+        [
+          -86.459293,
+          41.755988
+        ],
+        [
+          -86.981248,
+          41.57172
+        ],
+        [
+          -87.296772,
+          41.585151
+        ],
+        [
+          -87.487831,
+          41.616343
+        ],
+        [
+          -87.668819,
+          41.916712
+        ],
+        [
+          -87.883406,
+          42.033449
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1294945,
+    "durationSeconds": 54583.1,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.8834,42.03336?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:42.189278Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -87.8834,
+      42.03336
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -87.883406,
+      42.033449
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      9.898046458
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-northlake-sortation:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:chicago-northlake-sortation",
+    "facilityId": "chicago-northlake-sortation",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.505593,
+          40.910137
+        ],
+        [
+          -75.089791,
+          40.927692
+        ],
+        [
+          -75.398283,
+          41.074605
+        ],
+        [
+          -76.715363,
+          40.986373
+        ],
+        [
+          -76.930699,
+          41.077196
+        ],
+        [
+          -77.408902,
+          41.069482
+        ],
+        [
+          -77.726759,
+          40.944459
+        ],
+        [
+          -77.911119,
+          41.024915
+        ],
+        [
+          -78.104942,
+          40.962662
+        ],
+        [
+          -78.56955,
+          41.126987
+        ],
+        [
+          -79.215243,
+          41.190507
+        ],
+        [
+          -80.515546,
+          41.185356
+        ],
+        [
+          -80.831429,
+          41.110897
+        ],
+        [
+          -80.992467,
+          41.240955
+        ],
+        [
+          -81.584431,
+          41.252847
+        ],
+        [
+          -82.123581,
+          41.391959
+        ],
+        [
+          -82.524633,
+          41.325816
+        ],
+        [
+          -82.872834,
+          41.353459
+        ],
+        [
+          -83.638843,
+          41.590142
+        ],
+        [
+          -84.811938,
+          41.628294
+        ],
+        [
+          -85.125283,
+          41.755429
+        ],
+        [
+          -86.459293,
+          41.755988
+        ],
+        [
+          -86.981248,
+          41.57172
+        ],
+        [
+          -87.296772,
+          41.585151
+        ],
+        [
+          -87.488322,
+          41.616745
+        ],
+        [
+          -87.645456,
+          41.875623
+        ],
+        [
+          -87.895607,
+          41.916829
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 1290713,
+    "durationSeconds": 54404.4,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.89562,41.91725?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:43.702221Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -87.89562,
+      41.91725
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -87.895607,
+      41.916829
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      46.77367089
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:perris-replenishment:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:perris-replenishment",
+    "facilityId": "perris-replenishment",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.505593,
+          40.910137
+        ],
+        [
+          -75.089791,
+          40.927692
+        ],
+        [
+          -75.398283,
+          41.074605
+        ],
+        [
+          -76.715363,
+          40.986373
+        ],
+        [
+          -77.408902,
+          41.069482
+        ],
+        [
+          -77.726759,
+          40.944459
+        ],
+        [
+          -79.215243,
+          41.190507
+        ],
+        [
+          -80.830954,
+          41.110864
+        ],
+        [
+          -80.992467,
+          41.240955
+        ],
+        [
+          -82.123581,
+          41.391959
+        ],
+        [
+          -82.872834,
+          41.353459
+        ],
+        [
+          -83.638843,
+          41.590142
+        ],
+        [
+          -84.811277,
+          41.628221
+        ],
+        [
+          -85.126765,
+          41.755499
+        ],
+        [
+          -86.459293,
+          41.755988
+        ],
+        [
+          -86.984646,
+          41.571124
+        ],
+        [
+          -89.173136,
+          41.364612
+        ],
+        [
+          -90.578252,
+          41.44668
+        ],
+        [
+          -90.83838,
+          41.633023
+        ],
+        [
+          -93.20946,
+          41.699895
+        ],
+        [
+          -94.224206,
+          41.494152
+        ],
+        [
+          -95.580771,
+          41.498678
+        ],
+        [
+          -95.82954,
+          41.23325
+        ],
+        [
+          -96.088213,
+          41.223682
+        ],
+        [
+          -96.760718,
+          40.816277
+        ],
+        [
+          -98.404939,
+          40.82356
+        ],
+        [
+          -99.019075,
+          40.669989
+        ],
+        [
+          -99.66553,
+          40.708256
+        ],
+        [
+          -100.737194,
+          41.107314
+        ],
+        [
+          -101.734671,
+          41.114535
+        ],
+        [
+          -102.971967,
+          40.756778
+        ],
+        [
+          -103.573993,
+          40.27499
+        ],
+        [
+          -104.598924,
+          40.103882
+        ],
+        [
+          -105.209444,
+          39.695589
+        ],
+        [
+          -105.628433,
+          39.766065
+        ],
+        [
+          -106.164636,
+          39.501736
+        ],
+        [
+          -106.700014,
+          39.712051
+        ],
+        [
+          -107.847518,
+          39.52038
+        ],
+        [
+          -108.32859,
+          39.118282
+        ],
+        [
+          -108.910036,
+          39.232931
+        ],
+        [
+          -109.424317,
+          38.933491
+        ],
+        [
+          -110.184026,
+          38.991681
+        ],
+        [
+          -111.390818,
+          38.755465
+        ],
+        [
+          -111.864654,
+          38.931797
+        ],
+        [
+          -112.281383,
+          38.579844
+        ],
+        [
+          -112.606176,
+          38.575716
+        ],
+        [
+          -112.615871,
+          38.143987
+        ],
+        [
+          -113.627112,
+          36.990455
+        ],
+        [
+          -114.422653,
+          36.743914
+        ],
+        [
+          -115.115116,
+          36.229537
+        ],
+        [
+          -115.451705,
+          35.470349
+        ],
+        [
+          -117.078878,
+          34.868818
+        ],
+        [
+          -117.482453,
+          34.340826
+        ],
+        [
+          -117.260983,
+          33.848291
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 4451296.2,
+    "durationSeconds": 177181.3,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-117.260982214126,33.848282396778?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:45.337395Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -117.260982214126,
+      33.848282396778
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -117.260983,
+      33.848291
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      1.002556241
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:fontana-custom-goods:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:fontana-custom-goods",
+    "facilityId": "fontana-custom-goods",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.505593,
+          40.910137
+        ],
+        [
+          -75.089791,
+          40.927692
+        ],
+        [
+          -75.398283,
+          41.074605
+        ],
+        [
+          -76.715363,
+          40.986373
+        ],
+        [
+          -77.408902,
+          41.069482
+        ],
+        [
+          -77.726759,
+          40.944459
+        ],
+        [
+          -79.215243,
+          41.190507
+        ],
+        [
+          -80.830954,
+          41.110864
+        ],
+        [
+          -80.992467,
+          41.240955
+        ],
+        [
+          -82.123581,
+          41.391959
+        ],
+        [
+          -82.872834,
+          41.353459
+        ],
+        [
+          -83.638843,
+          41.590142
+        ],
+        [
+          -84.811277,
+          41.628221
+        ],
+        [
+          -85.126765,
+          41.755499
+        ],
+        [
+          -86.459293,
+          41.755988
+        ],
+        [
+          -86.984646,
+          41.571124
+        ],
+        [
+          -89.173136,
+          41.364612
+        ],
+        [
+          -90.578252,
+          41.44668
+        ],
+        [
+          -90.83838,
+          41.633023
+        ],
+        [
+          -93.20946,
+          41.699895
+        ],
+        [
+          -94.224206,
+          41.494152
+        ],
+        [
+          -95.580771,
+          41.498678
+        ],
+        [
+          -95.82954,
+          41.23325
+        ],
+        [
+          -96.088213,
+          41.223682
+        ],
+        [
+          -96.760718,
+          40.816277
+        ],
+        [
+          -98.404939,
+          40.82356
+        ],
+        [
+          -99.019075,
+          40.669989
+        ],
+        [
+          -99.66553,
+          40.708256
+        ],
+        [
+          -100.737194,
+          41.107314
+        ],
+        [
+          -101.734671,
+          41.114535
+        ],
+        [
+          -102.971967,
+          40.756778
+        ],
+        [
+          -103.573993,
+          40.27499
+        ],
+        [
+          -104.598924,
+          40.103882
+        ],
+        [
+          -105.209444,
+          39.695589
+        ],
+        [
+          -105.628433,
+          39.766065
+        ],
+        [
+          -106.164636,
+          39.501736
+        ],
+        [
+          -106.700014,
+          39.712051
+        ],
+        [
+          -107.847518,
+          39.52038
+        ],
+        [
+          -108.32859,
+          39.118282
+        ],
+        [
+          -108.910036,
+          39.232931
+        ],
+        [
+          -109.424317,
+          38.933491
+        ],
+        [
+          -110.184026,
+          38.991681
+        ],
+        [
+          -111.390818,
+          38.755465
+        ],
+        [
+          -111.864654,
+          38.931797
+        ],
+        [
+          -112.281383,
+          38.579844
+        ],
+        [
+          -112.606176,
+          38.575716
+        ],
+        [
+          -112.615871,
+          38.143987
+        ],
+        [
+          -113.62657,
+          36.990912
+        ],
+        [
+          -114.422653,
+          36.743914
+        ],
+        [
+          -115.114384,
+          36.230196
+        ],
+        [
+          -115.453532,
+          35.469112
+        ],
+        [
+          -117.063565,
+          34.882388
+        ],
+        [
+          -117.481685,
+          34.342977
+        ],
+        [
+          -117.508102,
+          34.069983
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 4422708.3,
+    "durationSeconds": 176036.8,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-117.508104948352,34.070010650497?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:47.184126Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -117.508104948352,
+      34.070010650497
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -117.508102,
+      34.069983
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      3.118184624
+    ],
+    "endpointPrecision": "address",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:springfield-gardens-amazon-prep:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+    "facilityId": "springfield-gardens-amazon-prep",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.150387,
+          40.704585
+        ],
+        [
+          -74.14702,
+          40.703799
+        ],
+        [
+          -74.161219,
+          40.709016
+        ],
+        [
+          -74.146047,
+          40.722665
+        ],
+        [
+          -74.123392,
+          40.734933
+        ],
+        [
+          -74.101592,
+          40.734484
+        ],
+        [
+          -74.063013,
+          40.739072
+        ],
+        [
+          -74.051638,
+          40.731211
+        ],
+        [
+          -74.012065,
+          40.726126
+        ],
+        [
+          -74.006575,
+          40.722492
+        ],
+        [
+          -74.007046,
+          40.720508
+        ],
+        [
+          -74.003768,
+          40.722384
+        ],
+        [
+          -73.998515,
+          40.719792
+        ],
+        [
+          -73.997396,
+          40.721459
+        ],
+        [
+          -73.96063,
+          40.710026
+        ],
+        [
+          -73.95598,
+          40.710798
+        ],
+        [
+          -73.938809,
+          40.723401
+        ],
+        [
+          -73.93084,
+          40.725878
+        ],
+        [
+          -73.924055,
+          40.732867
+        ],
+        [
+          -73.904941,
+          40.726292
+        ],
+        [
+          -73.893551,
+          40.725208
+        ],
+        [
+          -73.846951,
+          40.73879
+        ],
+        [
+          -73.833688,
+          40.719619
+        ],
+        [
+          -73.820149,
+          40.709217
+        ],
+        [
+          -73.802078,
+          40.67442
+        ],
+        [
+          -73.786537,
+          40.672723
+        ],
+        [
+          -73.780022,
+          40.666761
+        ],
+        [
+          -73.770788,
+          40.666973
+        ],
+        [
+          -73.768573,
+          40.664045
+        ],
+        [
+          -73.762264,
+          40.662992
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 47212.8,
+    "durationSeconds": 3356,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-73.76221,40.66312?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:48.713166Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -73.76221,
+      40.66312
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -73.762264,
+      40.662992
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      14.92932459
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:north-bergen-amazon-prep:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:north-bergen-amazon-prep",
+    "facilityId": "north-bergen-amazon-prep",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.150387,
+          40.704585
+        ],
+        [
+          -74.14702,
+          40.703799
+        ],
+        [
+          -74.161297,
+          40.708882
+        ],
+        [
+          -74.153395,
+          40.71496
+        ],
+        [
+          -74.147079,
+          40.721913
+        ],
+        [
+          -74.123811,
+          40.734855
+        ],
+        [
+          -74.101592,
+          40.734484
+        ],
+        [
+          -74.065128,
+          40.739147
+        ],
+        [
+          -74.060353,
+          40.749559
+        ],
+        [
+          -74.051186,
+          40.759964
+        ],
+        [
+          -74.025244,
+          40.796713
+        ],
+        [
+          -74.017223,
+          40.806151
+        ],
+        [
+          -74.012269,
+          40.804037
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 22435.5,
+    "durationSeconds": 1431.1,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-74.01208,40.80427?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:50.211555Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -74.01208,
+      40.80427
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -74.012269,
+      40.804037
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      30.39243554
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  },
+  {
+    "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:edison-amazon-prep:ny",
+    "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+    "destinationId": "fcf-isocost-warehouse-routes-2026-11-23-r1:warehouse:edison-amazon-prep",
+    "facilityId": "edison-amazon-prep",
+    "geometry": {
+      "coordinates": [
+        [
+          -74.162649,
+          40.685724
+        ],
+        [
+          -74.165257,
+          40.681371
+        ],
+        [
+          -74.157758,
+          40.677497
+        ],
+        [
+          -74.165343,
+          40.665627
+        ],
+        [
+          -74.186269,
+          40.6722
+        ],
+        [
+          -74.183283,
+          40.665605
+        ],
+        [
+          -74.188022,
+          40.657498
+        ],
+        [
+          -74.20293,
+          40.647276
+        ],
+        [
+          -74.243869,
+          40.580839
+        ],
+        [
+          -74.270651,
+          40.55386
+        ],
+        [
+          -74.286903,
+          40.545397
+        ],
+        [
+          -74.323514,
+          40.536969
+        ],
+        [
+          -74.337562,
+          40.528569
+        ],
+        [
+          -74.342215,
+          40.527984
+        ],
+        [
+          -74.341854,
+          40.524134
+        ],
+        [
+          -74.336145,
+          40.526071
+        ],
+        [
+          -74.334667,
+          40.524613
+        ],
+        [
+          -74.351603,
+          40.516561
+        ],
+        [
+          -74.366303,
+          40.514188
+        ],
+        [
+          -74.375089,
+          40.515179
+        ],
+        [
+          -74.398921,
+          40.505448
+        ],
+        [
+          -74.40554,
+          40.516132
+        ],
+        [
+          -74.411858,
+          40.518472
+        ]
+      ],
+      "type": "LineString"
+    },
+    "distanceMeters": 36487.4,
+    "durationSeconds": 2187.9,
+    "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-74.4121,40.51872?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+    "retrievedAt": "2026-11-23T14:21:51.674343Z",
+    "profile": "driving",
+    "requestedStart": [
+      -74.162584717128,
+      40.685698045091
+    ],
+    "requestedEnd": [
+      -74.4121,
+      40.51872
+    ],
+    "snappedStart": [
+      -74.162649,
+      40.685724
+    ],
+    "snappedEnd": [
+      -74.411858,
+      40.518472
+    ],
+    "snapDistancesMeters": [
+      6.133124811,
+      34.33518963
+    ],
+    "endpointPrecision": "metro",
+    "note": "OSRM/OpenStreetMap driving-network distance and simplified road geometry from a representative port road access to the catalog reference point. Not an HGV-approved route, terminal gate instruction, or surveyed warehouse entrance. Metro references do not locate the actual building. Foundry uses road miles for modeled inland charge and miles/480 for inland days; OSRM driving duration is diagnostic only."
+  }
+]

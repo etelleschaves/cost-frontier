@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "maritime-source-receipt-1.0.0",
+  "retrievedAt": "2026-11-23T14:20:24Z",
+  "package": "searoute",
+  "version": "1.6.0",
+  "sourceFiles": {
+    "data/marnet_dict.py": "3622fff283e71b940ba5d58280b07c5cb2e95959ffb48f647b39b500b6c50ea3",
+    "data/ports_dict.py": "58a4cafe52a4852fed5fb268327078e722b0b9a4f532e1c0d5b0b7fff330ee5b"
+  },
+  "artifactSha256": {
+    "ports.json": "b8057d5bc3cd3db51b3e684cd12734c9419f58f20019f6b71998e0a63056fc27",
+    "routes.json": "d646d822eb009d40602f0c12ce888cf0b08b2e17df50aba6abab33a1a8c70c04",
+    "validation.json": "5efc95425d968e506d85ad6e5f9bf30fd53dcee9bc537bce762c974fa131af38"
+  },
+  "previousArtifactSha256": {
+    "ports.json": "65937c6f47cbd8a60428a7e59b7d9487f989d95e5f0323f763b21516ab34935a",
+    "routes.json": "8cda44a303f6de2d18e8035f1736fdda7a80daf82435b837f3956f59fe8ac2b1",
+    "validation.json": "36919a02f075171998521e4ddd667fd8eaacd0aca48da0547893ab14706843fd"
+  },
+  "releaseId": "fcf-isocost-warehouse-routes-2026-11-23-r2",
+  "correctionReceipt": "correction-receipt.json"
+}

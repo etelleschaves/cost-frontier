@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "landCells": 13438,
+  "excludedOffshoreCells": 10562,
+  "matrixPairs": 72000,
+  "requestedPairs": 40314,
+  "statusCounts": {
+    "fcf-2026-11-22-r1:gateway-la": {
+      "offshore": 10562,
+      "snap-too-far": 1444,
+      "routed": 11991,
+      "no-route": 3
+    },
+    "fcf-2026-11-22-r1:gateway-sav": {
+      "offshore": 10562,
+      "snap-too-far": 1444,
+      "routed": 11991,
+      "no-route": 3
+    },
+    "fcf-2026-11-22-r1:gateway-ny": {
+      "offshore": 10562,
+      "snap-too-far": 1444,
+      "routed": 11991,
+      "no-route": 3
+    }
+  },
+  "requestCount": 139,
+  "sourceResponseBytes": 1796864,
+  "sourceResponseDigestSha256": "c706550c0214b3c2ef79717a023466ddfaac8ee95a7a41c3b9fc32722c9e3c22",
+  "matrixSha256": "427b0a56ebccd2787547752e87297db8dd6debe424422f286bddf7b0730a0edc",
+  "matrixBytes": 2439931,
+  "maxAcceptedDestinationSnapMeters": 1999.331387,
+  "maxRequestedDestinationSnapMeters": 91822.23056,
+  "usagePolicy": "https://routing.openstreetmap.de/about.html",
+  "apiDocumentation": "https://project-osrm.org/docs/v5.24.0/api/#table-service",
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL; routing by OSRM",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "policy": "Serial batches of at most97 destinations plus3 sources, >=2s request-start spacing, cached raw responses, bounded overload backoff; no parallel bursts.",
+  "comparisonReportSha256": "ffbdb952ab879dc0eb083f5d8169b14fda15bb360db4d9b758aeeb7400010f10",
+  "namedComparisons": 114,
+  "independentGridRouteSamples": 12,
+  "freshDenverRequests": 2,
+  "maxNamedDistanceDifferenceMeters": 196.39999999990687,
+  "maxGridSampleDistanceDifferenceMeters": 0.599999999627471,
+  "comparisonNote": "Both bounds must pass; this is a cross-API validation tolerance, not pricing rounding. Source values remain unchanged."
+}

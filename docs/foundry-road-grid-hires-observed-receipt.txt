@@ -1,0 +1,51 @@
+## Completed execution receipt
+Additive release fcf-isocost-road-grid-2026-11-23-r2, model isocost-4.3.0. Main now has24,506indexedrecords/ninereadycontrols. New405records split1model/240gridchunks/38destinations/3origins/9marine/114roads. No new types,backing RIDs,SDK,scope,appgrants,permissions or publication/export operations.
+
+## Frozen logical modules preserved
+- producer_r5.py29410bytes SHA2560c650d5aa4590c8db9670a7fbb0ebbd65ebe89912f8336f0c8bcd308109ab311 (includes ONLY separately approved provenance wording correction).
+- serialization_r5.py4253bytes SHA25668edd5537054810b1b2874ce381c097a73f1bcec318eb54f0d710bbd95c35fe5.
+- wrapper_r5.py2782bytes SHA256d51a8a3863ba74db29a4b0671bc56bbd7b89e51d4e4e619b05b1b6c3a40851ae.
+Verified before execution and before merge. Never rewritten. Finalbindingsinstalledasprovided; only allowed output path→createdRID substitution afterward. Tiny datasets/road_grid_hires.py imports frozenwrapper compute; canonical preview/function path is wrapper_r5.py. Discovery-path preview failure resolved by using actual function path,not editing frozen code.
+
+## Input gates
+Both new seeds inspected1row/3Stringcolumns id,releaseId,configJson/no nulls. IndependentSQL verifies full collected UTF8strings;frozenwrapper checks same beforeproducer:
+- routing ri.foundry.main.dataset.3cc554dd-2b3e-4996-943b-fdea6195d31c:6062401bytes, ed2ae01acb343b14a10a7dd73079a95e90754452ef793fff64fa833ca98884ab.
+- matrix ri.foundry.main.dataset.8689597e-186b-4914-ac5b-0b899b8a481e:9763325bytes,c90cd276a06735685eb081cdb118810b4de790dd133d181a2466cc05b855a5b4.
+Originalconfig,normalizedlocations,frozenwarehouseinputRIDs unchanged. Seeds read-only, no truncated-display hashing.
+
+## Commits / successful actual execution
+- Initial frozenactivation7f4fd81057260dd2e8c32ba7d5f7599368440716.
+- Pinnedbindings923cd6dc4ce2871841f4616bf32a9122ef84830e;CI ri.jemma.main.build.00000003-93ba-e56a-af3f-76df09aa97c8 SUCCEEDED.
+- Actualbranchproducerbuild ri.foundry.main.build.b40296a3-9d85-447c-9002-34815a45cfd8 SUCCEEDED;job ri.foundry.main.job.83e24965-eb77-4618-8691-4c940fbf562c.
+- Finalunionimplementation12404587bdeb069d060fe5657767d7dd9a5acfe1;CI ri.jemma.main.build.00000003-93bd-58e3-b34e-e1c2d055bb7e SUCCEEDED.
+- Actualbranchunionbuild ri.foundry.main.build.38157cc1-8bab-401a-93ad-07d50c43adb2 SUCCEEDED;job ri.foundry.main.job.a3aa26a3-62bb-46c1-9911-39fe665073d1.
+- Normal non-force merge/push Maincommit efbba9b15a98590ade945dfe9d403aea7dcc57d4.
+- MainCI ri.jemma.main.build.00000003-93bf-fafd-a54f-41f054888c4b SUCCEEDED (CIjob ri.jemma.main.job.00000003-93bf-fafd-a39d-2010d4d265f3).
+- Mainactualcombinedbuild ri.foundry.main.build.4b6c3762-8a51-4367-bbb7-118bd67907f2 SUCCEEDED BOTHjobs:producer ri.foundry.main.job.d39b2c5b-db2f-4d45-92f6-c8d486245b53 andpureunion ri.foundry.main.job.db6050f4-d567-4798-b00d-76720320268f. Onlynewproducerandunionexecuted,nohistoricproducerjobs.
+
+## Nine pinned output datasets / persisted rowcounts
+cells96000 ri.foundry.main.dataset.2426a461-847d-41f1-b476-ba52442d964a;
+inland_options288000 ri.foundry.main.dataset.f24650ed-78db-440a-ad27-acbc289b68c2;
+destination_options114 ri.foundry.main.dataset.a93c2a43-a01d-44b0-befe-d9a801b2c866;
+origin_options9 ri.foundry.main.dataset.cbb7ffdc-6ec3-4d8e-96c0-8642d0994cd1;
+ocean_routes9 ri.foundry.main.dataset.f989c397-354e-47f2-b92d-a9622fbda9be;
+road_routes114 ri.foundry.main.dataset.fc8618ea-c1bd-4df5-8cae-47fa1a09f690;
+records405 ri.foundry.main.dataset.189899be-9e6f-49f2-8c07-e64cdf65cbf2;
+control1ready ri.foundry.main.dataset.ab0b7a4e-2348-4517-8a7e-ea7826c8e591;
+validation1passed ri.foundry.main.dataset.061302aa-a3b2-4cbb-83b2-577fee909e27.
+
+## Actual raw original-payload hash
+689e47b7bf2f218da321281d5fbf1dbb1836df8d0e37b4d01e3f2bd74af6aa1a
+Independent SQL hashes sortedASCII entityId+LF+ORIGINALpayloadJson+LF on branch AND Main;matches reference and indexedreadycontrol. No outputhash hardcoding;adapter preserves original text.
+
+## Reconciliation
+Actualbuiltproducer validation:allNormalizedAndPayloadValuesReconciled=true,includingall288000normalized/chunk comparisons;adapterallninecollections typed and exact route roundtrips. IndependentSQL on BOTHbranch/Main compared every288000normalizeddistance/statuspairs to frozenmatrix arrays with0distance and0statusmismatches. Independentformula deviations<=5.003e-10 fromrawmetres/1609.344,rate*.9/1.4/1.5,andmiles/480consistent9decimalrounding. Actual persisted96000cells/53946land;288000options:144180routed,17628snap-too-far,30no-route,126162offshore;0unavailablepriceviolations. Strict2kmsnap/null semantics preserved;no copiedcoarsegrid,proxyfallback or interpolatedsource. Drivingdurationdiagnostic,notfreightelapsed orHGVapproval.
+
+AfterIDnormalization,raw payload comparisonfound0changes for38named destinationrecords,3originrecords,9marinepaths and114roadpaths. Their prices/provenance unchanged. Oldwarehousecatalogseed frozen. Newcentersdifferfromcoarsecenters ascontract.
+
+## Historical preservation
+Pure release_unions.py assembly retained. Addednew2declaredinputs, movedpriorroad-gridr1intoFROZENmetadata. Existingbackingoutputsunchanged ri.foundry.main.dataset.b52b3d8b-bd7c-4e7c-82cc-741bb13db62b / ri.foundry.main.dataset.4477bd7b-eebf-4ea2-8ac7-60386a9f9ab7. Canonicalname/typeprojection acceptsnewcontrolcolumnorder(DateTypestillDate),withoutchangingfields/identities/values. Nooutputcycle.
+CapturedMain baselines:records ri.foundry.main.transaction.00000089-5666-27b7-ad61-e413fae4c0cd;controls ri.foundry.main.transaction.00000089-5666-27a8-94f8-22a3fc691409. BOTHbranch/MainbidirectionalEXCEPTALLall4comparisons0differences forall24101priorrecords/eightcontrols. Previousproducers/wrappers/seedsoutputdatasets unchanged,notexecuted. Frozenmodulehashes reverifiedbeforemerge.
+
+## Main index verified
+DefaultOntologyqueriesreturned24506recordswithmatchingdistinctIDs perrelease/ninereadycontrols;newrelease405indexedrecords,exact240chunkcount,controlrevisionisocost-4.3.0 andrawhashabove. Noontology/accessedits required. ActualOSDKexport/consumercomparison/privatepublication areuser'sseparatefinaloperations,notperformedorclaimed.

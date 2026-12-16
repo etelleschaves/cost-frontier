@@ -1,0 +1,12 @@
+{
+  "title": "Natural Earth public-domain geography",
+  "attribution": "Made with Natural Earth",
+  "license": "Public domain",
+  "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "retrievedAt": "2026-11-22",
+  "worldSource": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson",
+  "placesSource": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places_simple.geojson",
+  "worldSha256": "0bfc42c95edcf2c28c3349835cef940f400a14480e1b18b5fe3e4761d27015ea",
+  "rawPlacesSha256": "fd3fa867a320cbd5c5b6bb5bc550afeec2939fb2cef688e508007282a55ac42f",
+  "transform": "World features reduced to name/iso properties; original 110m geometry retained. City centers matched by name and first-level region; representative metro locations only."
+}

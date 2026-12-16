@@ -1,0 +1,23 @@
+{
+  "releaseId": "fcf-isocost-warehouse-routes-2026-11-23-r3",
+  "artifactKind": "public-source-routing-input-not-Foundry-output",
+  "status": "passed",
+  "files": {
+    "routes.json": {
+      "bytes": 6022088,
+      "sha256": "18554939e56aeca1b99ed54d4c8529579604f5291bc12866c57efa5104520754"
+    },
+    "validation.json": {
+      "bytes": 121801,
+      "sha256": "54dbe4a75f54939163b84f0b06721474a7484d0b3d0324fdceabbab8d5369590"
+    },
+    "country-audit.json": {
+      "bytes": 48988,
+      "sha256": "083c03c5db2c067917c1c29bb83f03ff5ba640750053de0e5df996d903bdbbc6"
+    },
+    "input-receipt.json": {
+      "bytes": 2430,
+      "sha256": "68a788308b17b5207ad40b9b1b7f540bccc792cabe7c696e7df2c8245a45c893"
+    }
+  }
+}

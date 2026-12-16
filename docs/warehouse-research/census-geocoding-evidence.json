@@ -1,0 +1,364 @@
+[
+  {
+    "address": "10601 Franklin Avenue, Franklin Park, IL 60131",
+    "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10601+Franklin+Avenue%2C+Franklin+Park%2C+IL+60131&benchmark=Public_AR_Current&format=json",
+    "response": {
+      "result": {
+        "input": {
+          "address": {
+            "address": "10601 Franklin Avenue, Franklin Park, IL 60131"
+          },
+          "benchmark": {
+            "isDefault": true,
+            "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+            "id": "4",
+            "benchmarkName": "Public_AR_Current"
+          }
+        },
+        "addressMatches": [
+          {
+            "tigerLine": {
+              "side": "L",
+              "tigerLineId": "647551073"
+            },
+            "coordinates": {
+              "x": -87.889390234878,
+              "y": 41.93996313945
+            },
+            "addressComponents": {
+              "zip": "60131",
+              "streetName": "FRANKLIN",
+              "preType": "",
+              "city": "FRANKLIN PARK",
+              "preDirection": "",
+              "suffixDirection": "",
+              "fromAddress": "10501",
+              "state": "IL",
+              "suffixType": "AVE",
+              "toAddress": "10799",
+              "suffixQualifier": "",
+              "preQualifier": ""
+            },
+            "matchedAddress": "10601 FRANKLIN AVE, FRANKLIN PARK, IL, 60131"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "address": "2900 S Valley Pkwy, Lewisville, TX 75067",
+    "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2900+S+Valley+Pkwy%2C+Lewisville%2C+TX+75067&benchmark=Public_AR_Current&format=json",
+    "response": {
+      "result": {
+        "input": {
+          "address": {
+            "address": "2900 S Valley Pkwy, Lewisville, TX 75067"
+          },
+          "benchmark": {
+            "isDefault": true,
+            "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+            "id": "4",
+            "benchmarkName": "Public_AR_Current"
+          }
+        },
+        "addressMatches": [
+          {
+            "tigerLine": {
+              "side": "R",
+              "tigerLineId": "640355104"
+            },
+            "coordinates": {
+              "x": -97.015304075231,
+              "y": 32.995092981632
+            },
+            "addressComponents": {
+              "zip": "75067",
+              "streetName": "VALLEY",
+              "preType": "",
+              "city": "LEWISVILLE",
+              "preDirection": "S",
+              "suffixDirection": "",
+              "fromAddress": "2900",
+              "state": "TX",
+              "suffixType": "PKWY",
+              "toAddress": "2998",
+              "suffixQualifier": "",
+              "preQualifier": ""
+            },
+            "matchedAddress": "2900 S VALLEY PKWY, LEWISVILLE, TX, 75067"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "address": "1420 N McKinley Ave, Los Angeles, CA 90059",
+    "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1420+N+McKinley+Ave%2C+Los+Angeles%2C+CA+90059&benchmark=Public_AR_Current&format=json",
+    "response": {
+      "result": {
+        "input": {
+          "address": {
+            "address": "1420 N McKinley Ave, Los Angeles, CA 90059"
+          },
+          "benchmark": {
+            "isDefault": true,
+            "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+            "id": "4",
+            "benchmarkName": "Public_AR_Current"
+          }
+        },
+        "addressMatches": []
+      }
+    }
+  },
+  {
+    "address": "2615 East Third Street, San Bernardino, CA 92408",
+    "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2615+East+Third+Street%2C+San+Bernardino%2C+CA+92408&benchmark=Public_AR_Current&format=json",
+    "response": {
+      "result": {
+        "input": {
+          "address": {
+            "address": "2615 East Third Street, San Bernardino, CA 92408"
+          },
+          "benchmark": {
+            "isDefault": true,
+            "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+            "id": "4",
+            "benchmarkName": "Public_AR_Current"
+          }
+        },
+        "addressMatches": [
+          {
+            "tigerLine": {
+              "side": "R",
+              "tigerLineId": "614814989"
+            },
+            "coordinates": {
+              "x": -117.223505458202,
+              "y": 34.106652020226
+            },
+            "addressComponents": {
+              "zip": "92408",
+              "streetName": "3RD",
+              "preType": "",
+              "city": "SAN BERNARDINO",
+              "preDirection": "",
+              "suffixDirection": "",
+              "fromAddress": "2601",
+              "state": "CA",
+              "suffixType": "ST",
+              "toAddress": "2699",
+              "suffixQualifier": "",
+              "preQualifier": ""
+            },
+            "matchedAddress": "2615 3RD ST, SAN BERNARDINO, CA, 92408"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "address": "3000 Rand Boulevard, Phillipsburg, NJ 08865",
+    "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3000+Rand+Boulevard%2C+Phillipsburg%2C+NJ+08865&benchmark=Public_AR_Current&format=json",
+    "response": {
+      "result": {
+        "input": {
+          "address": {
+            "address": "3000 Rand Boulevard, Phillipsburg, NJ 08865"
+          },
+          "benchmark": {
+            "isDefault": true,
+            "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+            "id": "4",
+            "benchmarkName": "Public_AR_Current"
+          }
+        },
+        "addressMatches": []
+      }
+    }
+  },
+  {
+    "address": "9091 88th Ave, Pleasant Prairie, WI 53158",
+    "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=9091+88th+Ave%2C+Pleasant+Prairie%2C+WI+53158&benchmark=Public_AR_Current&format=json",
+    "response": {
+      "result": {
+        "input": {
+          "address": {
+            "address": "9091 88th Ave, Pleasant Prairie, WI 53158"
+          },
+          "benchmark": {
+            "isDefault": true,
+            "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+            "id": "4",
+            "benchmarkName": "Public_AR_Current"
+          }
+        },
+        "addressMatches": [
+          {
+            "tigerLine": {
+              "side": "L",
+              "tigerLineId": "79798049"
+            },
+            "coordinates": {
+              "x": -87.91323539397,
+              "y": 42.541941024611
+            },
+            "addressComponents": {
+              "zip": "53158",
+              "streetName": "88TH",
+              "preType": "",
+              "city": "PLEASANT PRAIRIE",
+              "preDirection": "",
+              "suffixDirection": "",
+              "fromAddress": "8601",
+              "state": "WI",
+              "suffixType": "AVE",
+              "toAddress": "9311",
+              "suffixQualifier": "",
+              "preQualifier": ""
+            },
+            "matchedAddress": "9091 88TH AVE, PLEASANT PRAIRIE, WI, 53158"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "address": "23111 Perry St, Perris, CA 92570",
+    "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=23111+Perry+St%2C+Perris%2C+CA+92570&benchmark=Public_AR_Current&format=json",
+    "response": {
+      "result": {
+        "input": {
+          "address": {
+            "address": "23111 Perry St, Perris, CA 92570"
+          },
+          "benchmark": {
+            "isDefault": true,
+            "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+            "id": "4",
+            "benchmarkName": "Public_AR_Current"
+          }
+        },
+        "addressMatches": [
+          {
+            "tigerLine": {
+              "side": "R",
+              "tigerLineId": "194873473"
+            },
+            "coordinates": {
+              "x": -117.260982214126,
+              "y": 33.848282396778
+            },
+            "addressComponents": {
+              "zip": "92570",
+              "streetName": "PERRY",
+              "preType": "",
+              "city": "PERRIS",
+              "preDirection": "",
+              "suffixDirection": "",
+              "fromAddress": "23101",
+              "state": "CA",
+              "suffixType": "ST",
+              "toAddress": "23199",
+              "suffixQualifier": "",
+              "preQualifier": ""
+            },
+            "matchedAddress": "23111 PERRY ST, PERRIS, CA, 92570"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "address": "13479 Valley Blvd, Fontana, CA 92335",
+    "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13479+Valley+Blvd%2C+Fontana%2C+CA+92335&benchmark=Public_AR_Current&format=json",
+    "response": {
+      "result": {
+        "input": {
+          "address": {
+            "address": "13479 Valley Blvd, Fontana, CA 92335"
+          },
+          "benchmark": {
+            "isDefault": true,
+            "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+            "id": "4",
+            "benchmarkName": "Public_AR_Current"
+          }
+        },
+        "addressMatches": [
+          {
+            "tigerLine": {
+              "side": "R",
+              "tigerLineId": "657721439"
+            },
+            "coordinates": {
+              "x": -117.508104948352,
+              "y": 34.070010650497
+            },
+            "addressComponents": {
+              "zip": "92335",
+              "streetName": "VALLEY",
+              "preType": "",
+              "city": "FONTANA",
+              "preDirection": "",
+              "suffixDirection": "",
+              "fromAddress": "13401",
+              "state": "CA",
+              "suffixType": "BLVD",
+              "toAddress": "13499",
+              "suffixQualifier": "",
+              "preQualifier": ""
+            },
+            "matchedAddress": "13479 VALLEY BLVD, FONTANA, CA, 92335"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "address": "1420 N McKinley Ave, Compton, CA 90220",
+    "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1420+N+McKinley+Ave%2C+Compton%2C+CA+90220&benchmark=Public_AR_Current&format=json",
+    "response": {
+      "result": {
+        "input": {
+          "address": {
+            "address": "1420 N McKinley Ave, Compton, CA 90220"
+          },
+          "benchmark": {
+            "isDefault": true,
+            "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+            "id": "4",
+            "benchmarkName": "Public_AR_Current"
+          }
+        },
+        "addressMatches": [
+          {
+            "tigerLine": {
+              "side": "L",
+              "tigerLineId": "141680179"
+            },
+            "coordinates": {
+              "x": -118.258619403786,
+              "y": 33.882368708202
+            },
+            "addressComponents": {
+              "zip": "90220",
+              "streetName": "MCKINLEY",
+              "preType": "",
+              "city": "COMPTON",
+              "preDirection": "S",
+              "suffixDirection": "",
+              "fromAddress": "1400",
+              "state": "CA",
+              "suffixType": "AVE",
+              "toAddress": "1498",
+              "suffixQualifier": "",
+              "preQualifier": ""
+            },
+            "matchedAddress": "1420 S MCKINLEY AVE, COMPTON, CA, 90220"
+          }
+        ]
+      }
+    }
+  }
+]

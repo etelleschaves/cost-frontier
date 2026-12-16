@@ -1,0 +1,157 @@
+{
+  "retrievedAt": "2026-11-23T04:27:28Z",
+  "license": "CC BY 4.0",
+  "downloadUrls": [
+    "https://download.geonames.org/export/dump/cities500.zip",
+    "https://download.geonames.org/export/dump/NL.zip",
+    "https://download.geonames.org/export/dump/US.zip"
+  ],
+  "records": [
+    {
+      "id": "6075357",
+      "name": "Mississauga",
+      "lat": 43.5789,
+      "lon": -79.6583,
+      "country": "CA",
+      "admin1": "08"
+    },
+    {
+      "id": "6122085",
+      "name": "Richmond",
+      "lat": 49.17003,
+      "lon": -123.13683,
+      "country": "CA",
+      "admin1": "02"
+    },
+    {
+      "id": "1795565",
+      "name": "Shenzhen",
+      "lat": 22.54554,
+      "lon": 114.0683,
+      "country": "CN",
+      "admin1": "30"
+    },
+    {
+      "id": "1796236",
+      "name": "Shanghai",
+      "lat": 31.22222,
+      "lon": 121.45806,
+      "country": "CN",
+      "admin1": "23"
+    },
+    {
+      "id": "2911298",
+      "name": "Hamburg",
+      "lat": 53.55073,
+      "lon": 9.99302,
+      "country": "DE",
+      "admin1": "04"
+    },
+    {
+      "id": "2646057",
+      "name": "Ipswich",
+      "lat": 52.05917,
+      "lon": 1.15545,
+      "country": "GB",
+      "admin1": "ENG"
+    },
+    {
+      "id": "2654199",
+      "name": "Burtonwood",
+      "lat": 53.42948,
+      "lon": -2.65852,
+      "country": "GB",
+      "admin1": "ENG"
+    },
+    {
+      "id": "1818446",
+      "name": "Tuen Mun",
+      "lat": 22.39175,
+      "lon": 113.97157,
+      "country": "HK",
+      "admin1": "NTM"
+    },
+    {
+      "id": "4889772",
+      "name": "Des Plaines",
+      "lat": 42.03336,
+      "lon": -87.8834,
+      "country": "US",
+      "admin1": "IL"
+    },
+    {
+      "id": "4904102",
+      "name": "Northlake",
+      "lat": 41.91725,
+      "lon": -87.89562,
+      "country": "US",
+      "admin1": "IL"
+    },
+    {
+      "id": "5097529",
+      "name": "Edison",
+      "lat": 40.51872,
+      "lon": -74.4121,
+      "country": "US",
+      "admin1": "NJ"
+    },
+    {
+      "id": "5101879",
+      "name": "North Bergen",
+      "lat": 40.80427,
+      "lon": -74.01208,
+      "country": "US",
+      "admin1": "NJ"
+    },
+    {
+      "id": "5102615",
+      "name": "Phillipsburg",
+      "lat": 40.69371,
+      "lon": -75.19018,
+      "country": "US",
+      "admin1": "NJ"
+    },
+    {
+      "id": "5139287",
+      "name": "Springfield Gardens",
+      "lat": 40.66312,
+      "lon": -73.76221,
+      "country": "US",
+      "admin1": "NY"
+    },
+    {
+      "id": "5368361",
+      "name": "Los Angeles",
+      "lat": 34.05223,
+      "lon": -118.24368,
+      "country": "US",
+      "admin1": "CA"
+    },
+    {
+      "id": "1565022",
+      "name": "Thủ Dầu Một",
+      "lat": 10.9804,
+      "lon": 106.6519,
+      "country": "VN",
+      "admin1": "79"
+    },
+    {
+      "id": "2747869",
+      "name": "Rozenburg",
+      "lat": 52.28167,
+      "lon": 4.7375,
+      "feature": "PPL",
+      "admin1": "07",
+      "country": "NL"
+    },
+    {
+      "id": "4210088",
+      "name": "Moreland",
+      "lat": 33.28679,
+      "lon": -84.76771,
+      "feature": "PPL",
+      "admin1": "GA",
+      "country": "US"
+    }
+  ]
+}

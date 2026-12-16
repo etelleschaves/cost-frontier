@@ -1,0 +1,87 @@
+{
+  "testedPricingSnapshot": "fcf-isocost-warehouse-routes-2026-11-23-r1-osdk-2026-11-23T15-18-27-744Z",
+  "desktop": {
+    "viewport": {
+      "width": 994,
+      "height": 900
+    },
+    "franklinPark": {
+      "Shanghai": {
+        "winner": "Savannah",
+        "roundedTotal": 5487
+      },
+      "Hamburg": {
+        "winner": "New York / New Jersey",
+        "roundedTotal": 4140
+      },
+      "Santos": {
+        "winner": "Savannah",
+        "roundedTotal": 4613
+      }
+    },
+    "highValueShanghai": {
+      "cargoValue": 300000,
+      "winner": "Los Angeles / Long Beach",
+      "roundedTotal": 7608
+    },
+    "deadlineShanghai": {
+      "days": 30,
+      "onlyFeasible": "Los Angeles / Long Beach",
+      "withSevenDayLaDelay": "no feasible gateway"
+    },
+    "hamburgFreightOnly": {
+      "winner": "New York / New Jersey",
+      "roundedTotal": 3754,
+      "budgetChangeDoesNotChangePrice": true
+    },
+    "savedWarehouseScenarioRestored": true,
+    "resetReturnsShanghai": true,
+    "directWarehouseMarkerSelection": true,
+    "uncertainWarehouseStatusRetained": true,
+    "nonUsWarehouseInformational": true,
+    "missingCatalogSearchAndPricingSurvive": true,
+    "catalogRestoredSha": "6edf2198feea8ebaec7009a14f809ce0c5a982c88e23b25a40a989751fec47e0",
+    "consoleErrors": []
+  },
+  "mobile": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "shippingAboveSearch": true,
+    "horizontalOverflow": false,
+    "cardLegendClearancePx": 12,
+    "layerOffPricesUnchanged": true,
+    "layerOffCardLegendClearancePx": 12,
+    "wrappedShanghaiLabelBounds": {
+      "left": 44,
+      "right": 126.0625
+    },
+    "santosOriginSummaryClearancePx": 12.203125,
+    "collapsedSummaryKeepsPriceAndGateway": true,
+    "keyboardReopenFocus": "destination-route",
+    "screenshots": [
+      "docs/qa/routing-mobile-pacific.jpg",
+      "docs/qa/routing-mobile-santos.jpg"
+    ]
+  },
+  "finalR2Smoke": {
+    "snapshotId": "fcf-isocost-warehouse-routes-2026-11-23-r2-osdk-2026-11-23T16-05-48-727Z",
+    "passed": true,
+    "threeOriginPricesMatchPriorVerifiedValues": true,
+    "hamburgVia": "Elbe · North Sea · North of Scotland · North Atlantic · New York Harbor · Newark Bay",
+    "newSnapshotDoesNotLoadR1SavedScenarios": true,
+    "fullPacificPanamaAndRoadRouteVisible": true,
+    "collapsedSummary": "$5,487 via Savannah",
+    "consoleErrors": [],
+    "screenshot": "docs/qa/routing-desktop-r2.jpg"
+  },
+  "tests": {
+    "jsTests": 104,
+    "jsFiles": 10,
+    "passed": true,
+    "at": "2026-11-23T15:55:13Z",
+    "producerPython": 6,
+    "marinePython": 5
+  }
+}

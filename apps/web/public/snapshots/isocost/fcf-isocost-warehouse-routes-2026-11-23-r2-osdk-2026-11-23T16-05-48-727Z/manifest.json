@@ -1,0 +1,33 @@
+{
+  "snapshotId": "fcf-isocost-warehouse-routes-2026-11-23-r2-osdk-2026-11-23T16-05-48-727Z",
+  "provenance": "foundry-osdk-export",
+  "modelVersion": "isocost-4.0.0",
+  "exportedAt": "2026-11-23T16:05:48.727Z",
+  "releaseId": "fcf-isocost-warehouse-routes-2026-11-23-r2",
+  "sourceRevision": "isocost-4.0.0",
+  "sourcePayloadSha256": "badb05e1d60a92763fa5fa6f3be1deb1482bbec188949a6ed4d5f983d64cf083",
+  "sdkPackage": "@fcf-snapshot-exporter/sdk",
+  "sdkVersion": "0.1.0",
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 120,
+    "isocostDestination": 38,
+    "isocostOrigin": 3,
+    "isocostOceanRoute": 9,
+    "isocostRoadRoute": 42
+  },
+  "files": [
+    {
+      "path": "model.json",
+      "bytes": 3246832,
+      "sha256": "125d9a9683c1b68c874bc71a94eeae2b86b84b4ab9d0805f9c408a02d733b6fd",
+      "required": true
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 1390,
+      "sha256": "0f9b2b2bbf3beec34cb7475a400f7038a22c53bca3fc9084cd56ad53b2cf45e4",
+      "required": true
+    }
+  ]
+}

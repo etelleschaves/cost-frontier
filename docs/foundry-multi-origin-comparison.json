@@ -1,0 +1,230 @@
+{
+  "purpose": "Read-only v3 numerical, origin metadata and pricing comparison; not release approval or provenance certification",
+  "actualSnapshotId": "fcf-isocost-multi-origin-2026-11-22-r1-osdk-2026-11-23T04-11-40-839Z",
+  "actualSourcePayloadSha256": "b7aa6440427dff67bbc82992ecf332595cf4e0589dda534a058aaf7cb5a1e69b",
+  "referenceSourcePayloadSha256": "4f09b413e7c186b6683608b6106f1a6258c977c2498ca418f103376baa5cf09a",
+  "hashScope": "Original payload text integrity is validated by the OSDK exporter. The reconstruction below tests whether substituting only actual numeric arrays into unchanged reference metadata, land flags, IDs and canonical payload format accounts for the actual frozen hash.",
+  "numericOnlyHashReconstruction": {
+    "sha256": "b7aa6440427dff67bbc82992ecf332595cf4e0589dda534a058aaf7cb5a1e69b",
+    "matchesActualFrozenSourceHash": true
+  },
+  "expectedExporterChanges": [
+    "sourceSnapshotId replaced by actual export snapshot ID",
+    "dense, origins and export fields added"
+  ],
+  "metadataDifferenceCount": 0,
+  "metadataDifferences": [],
+  "originMetadataDifferenceCount": 0,
+  "originMetadataDifferences": [],
+  "originCount": 25,
+  "chicagoScenarioDiagnostics": {
+    "CNSGH_cargo80000": {
+      "gatewayId": "fcf-2026-11-22-r1:gateway-sav",
+      "freight": 4468.884230615,
+      "transitDays": 36.888220581,
+      "capital": 970.210733089315,
+      "total": 5439.094963704315,
+      "feasible": true,
+      "affordable": true
+    },
+    "CNSGH_cargo300000": {
+      "gatewayId": "fcf-2026-11-22-r1:gateway-la",
+      "freight": 4849.19825332,
+      "transitDays": 28.280551512,
+      "capital": 2789.314669676712,
+      "total": 7638.5129229967115,
+      "feasible": true,
+      "affordable": false
+    },
+    "INMUN_cargo80000": {
+      "gatewayId": "fcf-2026-11-22-r1:gateway-ny",
+      "freight": 4459.634583003,
+      "transitDays": 28.749492476,
+      "capital": 756.1510349852056,
+      "total": 5215.785617988206,
+      "feasible": true,
+      "affordable": true
+    }
+  },
+  "structuralErrorCount": 0,
+  "structuralErrors": [],
+  "land": {
+    "referenceLandCells": 13438,
+    "actualLandCells": 13438,
+    "differentCells": 0,
+    "firstDifferentIndices": []
+  },
+  "numeric": {
+    "tolerance": 1e-08,
+    "differentValues": 32,
+    "aboveToleranceValues": 0,
+    "maxAbsoluteDifference": 2.00003569261753e-09,
+    "groups": {
+      "grid.inlandFreight": {
+        "comparedValues": 72000,
+        "differentValues": 16,
+        "aboveToleranceValues": 0,
+        "maxAbsoluteDifference": 2.00003569261753e-09,
+        "largestExamples": [
+          {
+            "path": "dense.inlandFreight[1][14949]",
+            "reference": 332.012434216,
+            "actual": 332.012434218,
+            "absoluteDifference": 2.00003569261753e-09
+          },
+          {
+            "path": "dense.inlandFreight[1][537]",
+            "reference": 2021.245852023,
+            "actual": 2021.245852021,
+            "absoluteDifference": 1.999978849198669e-09
+          },
+          {
+            "path": "dense.inlandFreight[1][544]",
+            "reference": 2004.108304589,
+            "actual": 2004.108304587,
+            "absoluteDifference": 1.999978849198669e-09
+          },
+          {
+            "path": "dense.inlandFreight[1][3441]",
+            "reference": 3227.998878273,
+            "actual": 3227.998878275,
+            "absoluteDifference": 1.999978849198669e-09
+          },
+          {
+            "path": "dense.inlandFreight[1][11906]",
+            "reference": 1362.457297368,
+            "actual": 1362.457297366,
+            "absoluteDifference": 1.999978849198669e-09
+          }
+        ],
+        "meanAbsoluteDifference": 3.611175556114985e-13
+      },
+      "grid.inlandDays": {
+        "comparedValues": 72000,
+        "differentValues": 0,
+        "aboveToleranceValues": 0,
+        "maxAbsoluteDifference": 0.0,
+        "largestExamples": [],
+        "meanAbsoluteDifference": 0.0
+      },
+      "grid.inlandMiles": {
+        "comparedValues": 72000,
+        "differentValues": 16,
+        "aboveToleranceValues": 0,
+        "maxAbsoluteDifference": 1.0001031114370562e-09,
+        "largestExamples": [
+          {
+            "path": "dense.inlandMiles[1][16516]",
+            "reference": 659.929974641,
+            "actual": 659.929974642,
+            "absoluteDifference": 1.0001031114370562e-09
+          },
+          {
+            "path": "dense.inlandMiles[1][14949]",
+            "reference": 237.151738726,
+            "actual": 237.151738727,
+            "absoluteDifference": 1.000017846308765e-09
+          },
+          {
+            "path": "dense.inlandMiles[0][4176]",
+            "reference": 2947.179702156,
+            "actual": 2947.179702157,
+            "absoluteDifference": 9.999894245993346e-10
+          },
+          {
+            "path": "dense.inlandMiles[0][20085]",
+            "reference": 1350.190239482,
+            "actual": 1350.190239481,
+            "absoluteDifference": 9.999894245993346e-10
+          },
+          {
+            "path": "dense.inlandMiles[0][20139]",
+            "reference": 2417.876678593,
+            "actual": 2417.876678592,
+            "absoluteDifference": 9.999894245993346e-10
+          }
+        ],
+        "meanAbsoluteDifference": 2.2222184586300702e-13
+      },
+      "destinations.inlandFreight": {
+        "comparedValues": 72,
+        "differentValues": 0,
+        "aboveToleranceValues": 0,
+        "maxAbsoluteDifference": 0.0,
+        "largestExamples": [],
+        "meanAbsoluteDifference": 0.0
+      },
+      "destinations.inlandDays": {
+        "comparedValues": 72,
+        "differentValues": 0,
+        "aboveToleranceValues": 0,
+        "maxAbsoluteDifference": 0.0,
+        "largestExamples": [],
+        "meanAbsoluteDifference": 0.0
+      },
+      "destinations.inlandMiles": {
+        "comparedValues": 72,
+        "differentValues": 0,
+        "aboveToleranceValues": 0,
+        "maxAbsoluteDifference": 0.0,
+        "largestExamples": [],
+        "meanAbsoluteDifference": 0.0
+      },
+      "origins.baseFreight": {
+        "comparedValues": 75,
+        "differentValues": 0,
+        "aboveToleranceValues": 0,
+        "maxAbsoluteDifference": 0.0,
+        "largestExamples": [],
+        "meanAbsoluteDifference": 0.0
+      },
+      "origins.baseTransitDays": {
+        "comparedValues": 75,
+        "differentValues": 0,
+        "aboveToleranceValues": 0,
+        "maxAbsoluteDifference": 0.0,
+        "largestExamples": [],
+        "meanAbsoluteDifference": 0.0
+      }
+    }
+  },
+  "interpretation": "Small numeric differences may be compatible with platform math/rounding, but this comparison alone does not establish their cause. No files were changed or promoted.",
+  "artifactVerification": {
+    "manifestFilesAndSizesMatch": true,
+    "selectedMapByteIdenticalToImmutableExport": true,
+    "modelSha256": "373606ea3990c6e70fdc4303f4cc9fb68e8013db95473b9d23a3a7706d22f4b9"
+  },
+  "frontendConsumerVerification": {
+    "module": "apps/web/src/isocost/model.ts",
+    "runtime": "Node with tsx, actual immutable exported model",
+    "methods": [
+      "assertIsocostModel",
+      "evaluateDestination",
+      "evaluateFoundryGridRoute"
+    ],
+    "namedDestination": "Chicago",
+    "economicTotalToleranceUsd": 1e-07,
+    "cases": [
+      {
+        "originCode": "CNSGH",
+        "cargoValue": 80000,
+        "expectedGatewaySuffix": "gateway-sav",
+        "actualTotal": 5439.094963704315
+      },
+      {
+        "originCode": "INMUN",
+        "cargoValue": 80000,
+        "expectedGatewaySuffix": "gateway-ny",
+        "actualTotal": 5215.785617988206
+      },
+      {
+        "originCode": "CNSGH",
+        "cargoValue": 300000,
+        "expectedGatewaySuffix": "gateway-la",
+        "actualTotal": 7638.5129229967115
+      }
+    ],
+    "allNamedFixturesPassed": true,
+    "nearestGridRouteBasePlusInlandAndCapitalPassed": true
+  }
+}

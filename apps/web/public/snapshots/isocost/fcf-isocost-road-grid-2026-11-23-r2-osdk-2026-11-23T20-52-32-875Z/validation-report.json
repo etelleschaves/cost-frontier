@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "snapshotId": "fcf-isocost-road-grid-2026-11-23-r2-osdk-2026-11-23T20-52-32-875Z",
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r2",
+  "exportedAt": "2026-11-23T20:52:32.875Z",
+  "provenance": "foundry-osdk-export",
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 240,
+    "isocostDestination": 38,
+    "isocostOrigin": 3,
+    "isocostOceanRoute": 9,
+    "isocostRoadRoute": 114
+  },
+  "cells": 96000,
+  "landCells": 53946,
+  "gatewayCount": 3,
+  "destinationCount": 38,
+  "warehouseCount": 14,
+  "originCount": 3,
+  "originGatewayOptions": 9,
+  "oceanRoutes": 9,
+  "roadRoutes": 114,
+  "roadGrid": {
+    "completedAt": "2026-11-23T20:15:41.382276Z",
+    "dataVersions": [
+      null
+    ],
+    "gridCellLocation": "mercator-center",
+    "maxSnapDistanceMeters": 2000,
+    "note": "OSRM/OpenStreetMap Table driving-network distance of the fastest route, not shortest-distance optimization or HGV routing. Every400x240 land-cell center was independently requested; none is a replicated or interpolated old-grid distance. Nearest road snap over2000m remains unavailable. No fallback_speed or distance estimates. Cells outside the original contiguous-US land mask are excluded (status offshore includes non-US land). Provider duration retained for audit; modeled freight and days use miles and miles/480. Table has no geometry, so grid paths are not certified domestic-only. Each displayed cell represents its sampled center; exact points within it may differ. Provider data version retained where supplied; null means not supplied.",
+    "profile": "driving",
+    "requestCount": 557,
+    "retrievedAt": "2026-11-23T19:47:51.065625Z",
+    "schemaVersion": "road-grid-source-1",
+    "serviceUrl": "https://router.project-osrm.org/table/v1/driving/",
+    "sourceMatrixSha256": "c90cd276a06735685eb081cdb118810b4de790dd133d181a2466cc05b855a5b4",
+    "sourceResponseDigestSha256": "f8d0ba9d3ec3a50d18d6a5ead37b9410ba76c0713d1418f6ec9dd74ad673ad11",
+    "statusCounts": {
+      "no-route": 30,
+      "offshore": 126162,
+      "routed": 144180,
+      "snap-too-far": 17628
+    }
+  },
+  "sourcePayloadSha256": "689e47b7bf2f218da321281d5fbf1dbb1836df8d0e37b4d01e3f2bd74af6aa1a",
+  "checks": [
+    "Exactly one ready, unchanged release control before and after full extraction",
+    "Complete release-filtered OSDK traversal with exact counts and no unexpected/duplicate records",
+    "SHA-256 of original payload text sorted by ASCII entity ID matches frozen control",
+    "Version, release, fixed grid, gateway ordering, factorization and destination references",
+    "Every row/cell and destination present; completed road statuses and nullable raw metres reconcile to computed inland values without proxy fallback",
+    "Exactly three ordered public-source origins,38destinations,nine ocean routes and114road routes with reconciled city/warehouse charges"
+  ],
+  "errors": [],
+  "warnings": []
+}

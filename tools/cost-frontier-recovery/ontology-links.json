@@ -1,0 +1,8 @@
+[
+  { "from": "Order", "foreignKey": "customerId", "to": "Customer", "targetKey": "customerId", "forwardApiName": "customer", "reverseApiName": "orders" },
+  { "from": "Order", "foreignKey": "assignedServiceId", "to": "ScheduledService", "targetKey": "serviceId", "forwardApiName": "assignedService", "reverseApiName": "assignedOrders" },
+  { "from": "Disruption", "foreignKey": "extractedServiceId", "to": "ScheduledService", "targetKey": "serviceId", "forwardApiName": "affectedSailing", "reverseApiName": "reportedDisruptions" },
+  { "from": "ScheduledService", "foreignKey": "sourceDisruptionId", "to": "Disruption", "targetKey": "disruptionId", "forwardApiName": "sourceDisruption", "reverseApiName": "sourcedServices" },
+  { "from": "RecoveryDecision", "foreignKey": "disruptionId", "to": "Disruption", "targetKey": "disruptionId", "forwardApiName": "disruption", "reverseApiName": "recoveryDecisions" },
+  { "from": "AuditEvent", "foreignKey": "decisionId", "to": "RecoveryDecision", "targetKey": "decisionId", "forwardApiName": "recoveryDecision", "reverseApiName": "auditEvents" }
+]

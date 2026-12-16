@@ -1,0 +1,36 @@
+{
+  "snapshotId": "seeded-local-20261122-v1",
+  "releaseId": "fcf-2026-11-22-r1",
+  "schemaVersion": "1.0.0",
+  "modelVersion": "1.0.0",
+  "engineVersion": "1.0.0",
+  "sourceAsOfDate": "2026-10-31",
+  "exportedAt": "2026-11-22T00:00:00.000Z",
+  "provenance": "seeded-development",
+  "seed": 20261122,
+  "currency": "USD",
+  "equipment": "40ft-dry",
+  "forecastMonths": [
+    "2026-12",
+    "2027-01",
+    "2027-02"
+  ],
+  "leadInMonths": [
+    "2026-11"
+  ],
+  "historyMonths": [
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "sourceDescription": "Reproducible local development seed. Public-domain Natural Earth city coordinates; fictional operating assumptions. NOT exported from Foundry. Fixed generation timestamp is a reproducibility marker."
+}

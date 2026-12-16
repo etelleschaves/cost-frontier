@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "snapshotId": "fcf-isocost-2026-11-22-r1-osdk-2026-11-23T03-13-23-459Z",
+  "releaseId": "fcf-isocost-2026-11-22-r1",
+  "exportedAt": "2026-11-23T03:13:23.459Z",
+  "provenance": "foundry-osdk-export",
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 120,
+    "isocostDestination": 24
+  },
+  "cells": 24000,
+  "landCells": 13438,
+  "gatewayCount": 3,
+  "destinationCount": 24,
+  "sourcePayloadSha256": "71205e7343f8493b724e284254a000c9c789d8be45c479d23763f72c81600c2e",
+  "checks": [
+    "Exactly one ready, unchanged release control before and after full extraction",
+    "Complete release-filtered OSDK traversal with exact counts and no unexpected/duplicate records",
+    "SHA-256 of original payload text sorted by ASCII entity ID matches frozen control",
+    "Version, release, grid bounds/resolution, gateway ordering and destination references",
+    "Every row/cell and destination present; finite nonnegative freight, transit and inland miles"
+  ],
+  "errors": [],
+  "warnings": []
+}

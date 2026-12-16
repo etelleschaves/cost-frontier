@@ -1,0 +1,105 @@
+{
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r1",
+  "version": "isocost-4.2.0",
+  "folder": "ri.compass.main.folder.9cd71e17-4442-4bae-9dd4-d62013f3f191",
+  "globalBranch": "ri.branch..branch.8c0b5e81-ca0c-487b-bac3-754faff2499b",
+  "ontologyBranch": "ri.ontology.main.branch.efa371d8-bf0f-4685-87a7-3948ad7a38da",
+  "repositoryBranch": "ai-fde/redacted/fcf-isocost-road-grid-2026-11-23-r1-n27dfb",
+  "baselineMasterCommit": "3b79a46c7073014478bb24b22020c2f84f835018",
+  "baselineRecords": "ri.foundry.main.transaction.00000089-4b6f-0577-98de-f30ec3b5c25c",
+  "baselineControls": "ri.foundry.main.transaction.00000089-4b6f-0568-a866-329d1842e8af",
+  "routingSeedRid": "ri.foundry.main.dataset.91fe1b97-3edf-4e77-8459-8a8a1f80dbaa",
+  "matrixSeedRid": "ri.foundry.main.dataset.632ab34e-8922-4cab-87c2-b6f20dc62c50",
+  "producerBytes": 25401,
+  "producerSha256": "93a2d10ca0b54a2dc8b8c53d204f9cdd39aa63ee6001ec6a96908403b79beb73",
+  "inputIntegrity": {
+    "routing": {
+      "rows": 1,
+      "configJsonBytes": 6062401,
+      "configJsonSha256": "bcdde5f91b10f88291864dd2ec732160ce6fe90afe53d0cb838b1bb529b05261"
+    },
+    "matrix": {
+      "rows": 1,
+      "configJsonBytes": 2439930,
+      "configJsonSha256": "12620bd756d712a0f57dc23dfcff53e6c2b2ea7f66661c73991a6d7ce58f77f7"
+    }
+  },
+  "branchProducerCommit": "a26aa8745d9c6a6d902d4879d813abe9930fd5c2",
+  "branchProducerCi": "ri.jemma.main.build.00000003-9397-d6b3-b583-bf4e89ad3300",
+  "branchProducerCiStatus": "succeeded",
+  "outputs": {
+    "cells": "ri.foundry.main.dataset.d1a0b20f-8402-4907-9354-e8782a82ce09",
+    "inlandOptions": "ri.foundry.main.dataset.ddcfcd04-3425-47a7-ab29-6eb1ace335f0",
+    "destinationOptions": "ri.foundry.main.dataset.b1f91d85-79aa-4b06-bb97-7235220c70ac",
+    "originOptions": "ri.foundry.main.dataset.6a94bcf3-4614-4766-a101-2f9c0b564f20",
+    "oceanRoutes": "ri.foundry.main.dataset.aefa4066-d129-4b27-92d5-078ff87d377b",
+    "roadRoutes": "ri.foundry.main.dataset.102469c5-9dd9-4c1b-950d-c329c269ea59",
+    "records": "ri.foundry.main.dataset.f79c7cfd-523a-4a5f-b2f9-603f40908f84",
+    "control": "ri.foundry.main.dataset.63f1fcab-b338-4e2d-b604-b9c6eb0e81a5",
+    "validation": "ri.foundry.main.dataset.04491d0b-1ef8-4375-a4d1-043b043ccb98"
+  },
+  "branchProducerBuild": "ri.foundry.main.build.0c1e2dcf-b4d3-42b2-9c65-38b2cebfcf94",
+  "branchProducerBuildStatus": "succeeded",
+  "unionAssembly": "Separate transform reads materialized historical releases and appends r4; same two union output RIDs; historical v2 wrapper retains its six original output RIDs.",
+  "actualSourceHash": "e581dc84d0e7a3f5bc1052b826e57e07822e61847886d45e47e0daa6bddae127",
+  "branchAudit": {
+    "records": 285,
+    "uniqueRecordIds": 285,
+    "cells": 24000,
+    "landCells": 13438,
+    "statusCounts": {
+      "routed": 35973,
+      "snap-too-far": 4332,
+      "no-route": 9,
+      "offshore": 31686
+    },
+    "unavailablePriceViolations": 0,
+    "allFourHistoricalPreservationDifferences": 0,
+    "validation": "passed"
+  },
+  "masterCommit": "de80e796ddf61a02d0d97fec59089bc46d567331",
+  "masterCiStatus": "succeeded",
+  "masterBuildStatus": "succeeded",
+  "masterAudit": {
+    "r4Records": 285,
+    "uniqueIds": 285,
+    "allFourHistoricalPreservationDifferences": 0,
+    "all72000NormalizedAndChunkValuesReconciled": true,
+    "sourceMatrixSha256": "12620bd756d712a0f57dc23dfcff53e6c2b2ea7f66661c73991a6d7ce58f77f7",
+    "sourcePayloadSha256": "e581dc84d0e7a3f5bc1052b826e57e07822e61847886d45e47e0daa6bddae127",
+    "unavailablePriceViolations": 0,
+    "statusCounts": {
+      "routed": 35973,
+      "snap-too-far": 4332,
+      "no-route": 9,
+      "offshore": 31686
+    },
+    "validation": "passed"
+  },
+  "ontologyIndexed": {
+    "records": 24101,
+    "controls": 8,
+    "r4Records": 285,
+    "r4ControlStatus": "ready",
+    "r4Revision": "isocost-4.2.0",
+    "checkedVia": "Main ontology SQL grouped by release and entity type"
+  },
+  "snapshotId": "fcf-isocost-road-grid-2026-11-23-r1-osdk-2026-11-23T18-53-07-898Z",
+  "exportedAt": "2026-11-23T18:53:07.898Z",
+  "actualExportStatus": "passed",
+  "finalBranchCommit": "64440b00e05a8fe22f1e354dd5080e87ca8f3fb9",
+  "finalBranchCi": "ri.jemma.main.build.00000003-939d-38fa-b0d2-61fe4e9775b8",
+  "finalBranchCiStatus": "succeeded",
+  "finalBranchBuild": "ri.foundry.main.build.2ec398ed-5ad4-4516-90f3-6d02d3664af6",
+  "finalBranchBuildStatus": "succeeded",
+  "masterCi": "ri.jemma.main.build.00000003-939f-4aaa-b219-ab86f9ef4dfe",
+  "masterBuild": "ri.foundry.main.build.572f88f7-b2ad-4e5b-bb69-558bfd30c0b2",
+  "masterJobs": [
+    "ri.foundry.main.job.05164de5-39ad-4be8-b2b8-6aa0d6d12f25",
+    "ri.foundry.main.job.37f2fede-0371-4010-9eb0-69faa5494b42"
+  ],
+  "selectedSha256": "c77ffce16a92c0216c3073e62dc9d5c28cf5a4a68af992d4e704f17de0e1532c",
+  "selectedBytes": 10550847,
+  "comparisonReceipt": "foundry-road-grid-comparison.json",
+  "comparisonStatus": "passed"
+}

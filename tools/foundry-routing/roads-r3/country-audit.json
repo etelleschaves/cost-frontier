@@ -1,0 +1,826 @@
+{
+  "status": "passed",
+  "source": "Natural Earth admin0countries1:10m5.1.1",
+  "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+  "license": "public-domain",
+  "archiveSha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+  "auditedResponseCount": 114,
+  "auditedDisplayCount": 114,
+  "unresolvedDisplayForeignCrossingCount": 0,
+  "displayIssues": [],
+  "unresolvedForeignCrossingCount": 0,
+  "generalizedBoundaryFalsePositiveRouteCount": 5,
+  "authoritativeUSBoundarySource": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
+  "authoritativeUSBoundaryFile": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_state_500k.zip",
+  "authoritativeUSBoundarySha256": "9cbfe171dad1555e11770c981d8f4db9e687a65c86f5bdae684eeb487e2e9b80",
+  "method": "Full provider polylines intersected with Natural Earth Canada/Mexico polygons in EPSG:3857. Every candidate is cross-checked against the union of 2025U.S.Census500kcontiguous-state boundaries. A candidate is resolved only if its entire geometry is covered by the CensusUS polygon, with zero buffer tolerance; otherwise it remains unresolved. No geometry is clipped or modified.",
+  "issues": [],
+  "resolvedGeneralizedBoundaryCases": [
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-80.226052,25.789557?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "e8fd36c98dc046e9d5b542d8ec3fc0f0efc0349003d491e5be96a7e7c5e3d205",
+      "fullVertexCount": 22395,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 3051.476,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2419.966,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-97.015304075231,32.995092981632?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "d33c2c4843226f3447f3d5515f549fbbdd296bcf763fa13664f14c581213db22",
+      "fullVertexCount": 13635,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 3051.476,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2419.966,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-96.794687,32.771958?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "024fdb822d71d415265c1fc706953aec4f8db29bb5d3671de769b89de83ba8ec",
+      "fullVertexCount": 13610,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 3051.476,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2419.966,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-112.067365,33.448322?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "e292703387c8f5c60bd68112ec34fdd1a52bc2ba6d7aa28f9820aaecea0b903e",
+      "fullVertexCount": 20878,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 2920.341,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2333.186,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-95.348436,29.741273?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "c8716bcb9ceba87901663582df3e813dc9868b5c825fb7e215860660422e1909",
+      "fullVertexCount": 13317,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 3051.476,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2419.966,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-77.011364,38.901495?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "e8924f9bc346978c6d015be8d4e49bdb4e51dbaa7fae3f1372c641e2161ba61d",
+      "fullVertexCount": 4220,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-86.781931,36.17192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "a7a03ef481f415d5c21625df657a8603a0854e94187221c05f3276330c835adb",
+      "fullVertexCount": 19312,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.889390234878,41.93996313945?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "ed2e8af487a09575bbd98689daf8d8a950def7e411bd5ef625508d49ca0591c4",
+      "fullVertexCount": 21066,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-94.60604,39.109034?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "205ce59e0870fbf423a75f75659f01840d5e2e9d96640cd0f7d7f493d1680836",
+      "fullVertexCount": 17520,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.8834,42.03336?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "daeaa4d905a0455cba15da9e916ea07ba94acda313fc2c8f591dadfa0caecc3e",
+      "fullVertexCount": 21225,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-73.76221,40.66312?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "27e22658b2939a259c94b0c5d6886638d5f92ce0e474eb655d48cfc571adc1a9",
+      "fullVertexCount": 1478,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-117.260982214126,33.848282396778?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "00742c1044e5b24a6576b9c4e5cce5b91173df9dfb6d28dbfe81b8f778e074c5",
+      "fullVertexCount": 33858,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.89562,41.91725?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "7466f03dfe7bf0db2a9f8727b78fe498450fe32f38c3dfad8e5ed01c75352520",
+      "fullVertexCount": 16237,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-121.471984,38.576967?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "af7a48874c927a821ba176be41dfd14c9ae20532ebb627ed518594023e85e2aa",
+      "fullVertexCount": 32169,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-118.24368,34.05223?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "1101aeca764af25b460c7989e9bbbb56a2512711fb13318f0edd4181f33ac79c",
+      "fullVertexCount": 722,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.889390234878,41.93996313945?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "ae5954f65a4c8592d5696a48e47844f99a210e06eb31bc8af03971a09c533057",
+      "fullVertexCount": 12792,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-93.253732,44.981925?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "1a1dddd6b7eab47ca9c1b0fb905ff9bcb4152ff60d66cae52ea6767962a80633",
+      "fullVertexCount": 17816,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-118.231986,34.049219?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "f3a9417d62349e1f0e6558aad9e54cc8d7307d69004bd5386d35e7150a12d5dc",
+      "fullVertexCount": 701,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-95.348436,29.741273?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "b95f00e82687d2442eda45d56a76e02bae91fb2fbd0b28c629d3e57c675fabb9",
+      "fullVertexCount": 21962,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-80.226052,25.789557?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "e8fd36c98dc046e9d5b542d8ec3fc0f0efc0349003d491e5be96a7e7c5e3d205",
+      "fullVertexCount": 22395,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 3051.476,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2419.966,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-93.253732,44.981925?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "0a594329e030ed6d7e79f2b214582d02b0f50b92fadae8df00438bebbf03ff08",
+      "fullVertexCount": 16177,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-118.231986,34.049219?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "fe0941ecd29c45a8a81c6af96365e037a1d00eccc6f7960d6fb0689de63167d7",
+      "fullVertexCount": 24422,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-71.07196,42.331906?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "c15bc4e4a1c73c1911a0f0b1dddbe49f23c3204ce252686356a817f3ef4c4eed",
+      "fullVertexCount": 39881,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-75.19018,40.69371?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "aec43a7426c23b6f5d86b96eb15e41eabb278f4c16e1851d646bdddb8f91ec0b",
+      "fullVertexCount": 30722,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-86.171994,39.751934?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "d714653605a64a65035aff410d557f6aa33489a10cfaf7fd42bdc0632e960c4e",
+      "fullVertexCount": 20947,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-97.015304075231,32.995092981632?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "d33c2c4843226f3447f3d5515f549fbbdd296bcf763fa13664f14c581213db22",
+      "fullVertexCount": 13635,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 3051.476,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2419.966,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-111.931998,40.776962?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "3b252451bbee994d9f860075163bc1c5bbf85b49d1b8afb48b3b9fa1cc9e9daf",
+      "fullVertexCount": 6597,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-82.991956,39.98192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "23395b3fc3175ab728c368a37ee3bafe672a6b9af05e95ffe9fa354e90418f09",
+      "fullVertexCount": 9486,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-96.794687,32.771958?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "024fdb822d71d415265c1fc706953aec4f8db29bb5d3671de769b89de83ba8ec",
+      "fullVertexCount": 13610,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 3051.476,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2419.966,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-118.24368,34.05223?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "3b49462bbe1e6d2e136d9d90c1c992b9d6d7a5493b2c9887ff4d61d35e856c70",
+      "fullVertexCount": 24428,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-71.07196,42.331906?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "3bdade9f03510e521f8e4b7b9a80ae68cf2fa512c4897c6f95d3bd512ea30ce2",
+      "fullVertexCount": 8040,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-112.067365,33.448322?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "e292703387c8f5c60bd68112ec34fdd1a52bc2ba6d7aa28f9820aaecea0b903e",
+      "fullVertexCount": 20878,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 2920.341,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2333.186,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.89562,41.91725?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "0454b71730c64724c9ac2273c78c5226279055cfe8bc34dd29eb4746a1f54150",
+      "fullVertexCount": 12757,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.635237,41.847961?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "57d4d4ee4e2e3bd4790bb1efd6942ddeacb5f09d14e550b9429ae059da580322",
+      "fullVertexCount": 21403,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-84.76771,33.28679?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "4b0989bb227275d73cc0b1db368696a168b00ac64dafa0132768a02c3c06ed0e",
+      "fullVertexCount": 3073,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.89562,41.91725?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "1c5ebd4efe24bbb324e35781125daa3a2828f2dede7419107aa972b8245c53da",
+      "fullVertexCount": 21066,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-83.051334,42.333558?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "87da8d686e4cef6bd2ef78d600eb44d3505bab1ae6269d013b8bacaf933f9907",
+      "fullVertexCount": 14698,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-122.315322,47.600423?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "4a59be4b5df4d315b6c66b0ab099f604bfe20b96edce94a7bee3344be7c05b31",
+      "fullVertexCount": 14625,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-73.995718,40.721562?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "a8dacf9036a13acc22ba9c87d31da633d3fb6d097e432aeab9287d34e991e714",
+      "fullVertexCount": 34287,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-84.367642,33.739457?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "384117a864c63a4461dfe25621449a1ced6a70e43202609c00f27ad19cf164d8",
+      "fullVertexCount": 14202,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-86.781931,36.17192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "00818cd480d88a13079c7c73ffd1f50f65629a8d83461a87b237da4abfd4e9dd",
+      "fullVertexCount": 14527,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.635237,41.847961?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "4d29bdb3ec80f0399e9874bf50677b48330e673d5527d062c1f92e9e5468e640",
+      "fullVertexCount": 12312,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.8834,42.03336?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "f77f56824d0e86f5502d00f1e6d2d39523bcc1ba3ad88ceeb8f91b0e2db2fd0e",
+      "fullVertexCount": 16910,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-90.028777,35.144701?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "39dca2d71ebee105445b7f32fb7750a5362d636892b118bbfb0bd72bfd3af668",
+      "fullVertexCount": 17379,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-112.067365,33.448322?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "f951fe0ef1f10e0232ce803e2930a618625bf334223bbb0d0cf40f9f3eea78cc",
+      "fullVertexCount": 31709,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-122.315322,47.600423?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "51056af606888b33f57e27bb977fa6d8346a38a9de7442dcaa6eb4cad83eb8a4",
+      "fullVertexCount": 32029,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-96.794687,32.771958?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "2d0b4105507150a52a94d7b023cd8c5cad989ff0b467a098cb09cba6904a6a3d",
+      "fullVertexCount": 20626,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-82.991956,39.98192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "74be38a406571e114b0ec09174ae230f60c16fd777be9a2820ad8b9a5cdc6cc7",
+      "fullVertexCount": 22729,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-111.931998,40.776962?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "3e18e947ff52ee9d4ec65b190f221700a84b1cfbdb90c6f2ed901a1f5cbea5c3",
+      "fullVertexCount": 22029,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-84.76771,33.28679?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "b6e1cf1c951ffcc2ff3123066b75ca0d7dbe7c22962c172fadada226497fbc2a",
+      "fullVertexCount": 22685,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.8834,42.03336?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "909143628221d38131ac1775efa8553a587a9f87e43ffedf1f9d878ff5bcb5fc",
+      "fullVertexCount": 13115,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-118.24368,34.05223?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "3d492ed1f921cabcc0850146dff286a682ca2275ac7b7a6e4187f46b9e22a885",
+      "fullVertexCount": 34379,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-117.508104948352,34.070010650497?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "0e9d6cc78089f4d85f3abf080ae4c29e94870feaf1e89b2d52deab490b58b32f",
+      "fullVertexCount": 33698,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-117.508104948352,34.070010650497?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "f30efb5d6822c088e5921818492ed4199a704f861ebde901737f3b2a97db689e",
+      "fullVertexCount": 1172,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-80.831984,35.20694?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "2408ef90cac82de8b4faf66dc50ccb047d7164f1f412df3040687986f9901929",
+      "fullVertexCount": 25215,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-83.051334,42.333558?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "fa781d378dc7e5d79f4e9452dd777ffee4688d853ddd538995d3afc2e0ac431e",
+      "fullVertexCount": 10378,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-84.76771,33.28679?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "0fe7525056f515ecb4e75cd243c9aacc50dc07276ae9a7c780cfe76cf9981bc8",
+      "fullVertexCount": 14911,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-77.011364,38.901495?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "24a94dfd2217c3381f10012e1bf99fb2bc1c931a6a245e661313b9a4215b8057",
+      "fullVertexCount": 30662,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-81.109995,32.021106?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "cdd9cd097a49a8b37c1e37b7d6cbf8ece239279ce75809312d0f0ba91e27c1b4",
+      "fullVertexCount": 24590,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-74.01208,40.80427?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "f2f164e7981c92dc3737a8511fa82419537e1bb047bdef4b8dac0ee766b60c73",
+      "fullVertexCount": 34193,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-73.76221,40.66312?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "87b21139f6aa87115b9c8c35b77ceddd4386320b5780a439224c2a5ab91eba26",
+      "fullVertexCount": 35341,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-95.348436,29.741273?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "afec46f68a67c57b93b259fe4ee7d1a68922470002fec4a4aabb18a36cb5fbc4",
+      "fullVertexCount": 10200,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-73.76221,40.66312?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "50d261d906db29af3ae25e0f2b488472b9ddc554280e308ab9825fcc139bbd99",
+      "fullVertexCount": 12659,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-81.109995,32.021106?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "067d1eb59ae6e88c421c134b24625e77f760fc62c2c4ddf751a90e8bca782700",
+      "fullVertexCount": 295,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-118.231986,34.049219?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "8904221be0ffb1ab06e1c9428b88bc11f449b81ea3093a03731da6672a167ad5",
+      "fullVertexCount": 34373,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-82.991956,39.98192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "9edfa8f3fb577ced977cdd1dd4c1a3663107e82ec344a7df1003ef46623b8355",
+      "fullVertexCount": 11162,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-122.681936,45.52197?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "ff86cdb288ae1142f197870bc6b1ec0682c864e58c9c42f45fbd6578e11947e2",
+      "fullVertexCount": 32101,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-83.051334,42.333558?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "cbf6c038797812627f0cb674bbf91e170c86bf96a6dffb9aa5e2a05af7a57352",
+      "fullVertexCount": 24727,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-84.367642,33.739457?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "0193b250a94298aa41b129f43092d9513cd40844de2469aff00312c7012dec8c",
+      "fullVertexCount": 2360,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-112.067365,33.448322?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "5ab9e5107a3e663b0d2b56d8cbd5e017f98797a3ec253c09e1748a9b990f62ee",
+      "fullVertexCount": 3891,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-117.223505458202,34.106652020226?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "324c2dfbe746777a0518a5b8b72abaf1a740562bfc05991d9e3dc5ef9fbb8659",
+      "fullVertexCount": 23767,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-122.681936,45.52197?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "a927b50b201568d5a8e6ce4e8b804642c9d6896cc4a4f34bebc9e4320fa62970",
+      "fullVertexCount": 29781,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-80.831984,35.20694?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "231a0b2b97843fbada2b579ad8f304ff5c7f44b6774c91b31aba922f16e4dc87",
+      "fullVertexCount": 11052,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-117.223505458202,34.106652020226?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "ffe95644f78856764c149772857ab51bd6d7daa3a674a0b7e8ed1bdd3968544e",
+      "fullVertexCount": 1531,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-71.07196,42.331906?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "9bdd10abdccfd32c79a83fa6171bde1234da2f101576a97031cefa627980dcaf",
+      "fullVertexCount": 19070,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-104.985962,39.741134?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "aa9e16440ebe28cc184d4c3fd45342ffee1f9a30111f281efc20242d4b75d668",
+      "fullVertexCount": 21184,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-117.508104948352,34.070010650497?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "61e1fc3b88d169bbd3d7210830d6d12cebe9d6f1408687c018be81a3305514bc",
+      "fullVertexCount": 23747,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-95.348436,29.741273?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "c8716bcb9ceba87901663582df3e813dc9868b5c825fb7e215860660422e1909",
+      "fullVertexCount": 13317,
+      "crossings": [
+        {
+          "country": "Mexico",
+          "intersectionProjectedMeters": 3051.476,
+          "beyond200mNaturalEarthBoundaryProjectedMeters": 2419.966,
+          "outsideAuthoritativeCensusUSProjectedMeters": 0.0,
+          "coveredByCensusUS": true,
+          "classification": "generalized-country-boundary-error"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-111.931998,40.776962?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "6b765817cca5eacf39b9391702875771c9c02c5fc5e98dc7837a31331ec3b909",
+      "fullVertexCount": 24349,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-73.995718,40.721562?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "b049c159d0668cac251f43cebf29bd425ad343ec70ac2def314e1221f0c31e2d",
+      "fullVertexCount": 11927,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-75.19018,40.69371?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "345341b72d6b3ff0394f8fd2d98f2281d1676c13a35d4736abd092079d6ff66b",
+      "fullVertexCount": 1746,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.91323539397,42.541941024611?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "b1113e2691732a86613c9e3472172062c7063250ca0166bc08a1b8af598eb6e2",
+      "fullVertexCount": 21816,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-104.985962,39.741134?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "65984c4460cc55e4b3842cc0eca2a7dc6104bdf849672f5f024501f1d9c4d8b0",
+      "fullVertexCount": 12526,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-80.831984,35.20694?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "6386f160291ca8178a2e8537e50859d9a1fee26327cef850c3812c8587950c5f",
+      "fullVertexCount": 2857,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.635237,41.847961?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "9cc3332b170f9c3046a621b08945c0439a877c3a57dbe3b4ba5c793b5b49da87",
+      "fullVertexCount": 16107,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-80.226052,25.789557?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "5486f8eae0bfc4d7107f80388afa841373d81fc3e5bf3948e353ca023abc519c",
+      "fullVertexCount": 3658,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-93.253732,44.981925?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "86e2d005fe4d2074f4e0d03fc7954a8c57af838be8ab86f4e20d82ffd0ca92c1",
+      "fullVertexCount": 17730,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-86.171994,39.751934?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "d9e77521ee3e40e6cf79aaa16a0ac9336e6b2df788ed06a617dce041271d3294",
+      "fullVertexCount": 13950,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-96.794687,32.771958?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "36f233e3988508a7eb10e40f0e04e1cd722c207de56dab2ec07dae89acb8a491",
+      "fullVertexCount": 11097,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-97.015304075231,32.995092981632?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "a66e7a15842e95e36a98e6ebaef6c120d44e6b5031db14dcff7c81f59b3b12ae",
+      "fullVertexCount": 11550,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-74.4121,40.51872?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "8561a63f70fba2a8b7618da323f10158ef012bbb46569e2d68a79172244dee9b",
+      "fullVertexCount": 31651,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-90.028777,35.144701?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "14f234b6ac47606afb52f31254139e75421dfd164970a723ac1649d9ef5c40da",
+      "fullVertexCount": 16482,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-74.01208,40.80427?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "a221c7a296ac80001a3c4f30bcf6f24560596a2aa483ea974a2365c9a0466c51",
+      "fullVertexCount": 12076,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-97.015304075231,32.995092981632?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "5cd808960036744538578cc55fc586af48b1d5cfaaec42feac1e234351638b8a",
+      "fullVertexCount": 21206,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-84.367642,33.739457?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "48a8685e1c5ada07ae481892bb579e30a44e0885d2562c8aa8a9ec45745d805e",
+      "fullVertexCount": 22339,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-117.260982214126,33.848282396778?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "c4422621cef8035c49b05068bbb5069a716c853d3f9729f192db38944d4785b4",
+      "fullVertexCount": 23907,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-74.01208,40.80427?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "d4ab9ddae14e4be2a70b0101c19bb64df00ac932ee321e100b24e88ff1c1231c",
+      "fullVertexCount": 603,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-73.995718,40.721562?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "868eda97b4128cd04ab955c99e75600fe978d1c888602d471faa40d6c0731fca",
+      "fullVertexCount": 601,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-75.19018,40.69371?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "acf03dfa21794a447c772f3ac3582b908bd153f28b81bd36107c0748da0f1b15",
+      "fullVertexCount": 11814,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-117.260982214126,33.848282396778?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "1b3f52417868fd5c35b65cf929ca380f8b109da61d9a6beef5a7d2ce8d5f1c46",
+      "fullVertexCount": 1450,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-121.471984,38.576967?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "a5b65fe514d4a6cfb9eacf6ddbe945cd189cc7b121a569ff6798b9f2b59b6b78",
+      "fullVertexCount": 4048,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-74.4121,40.51872?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "258b9fb8a13a6c353428bed0a2cabc99ed74f8c9ebf2147e22da04a4ea18aef9",
+      "fullVertexCount": 752,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.91323539397,42.541941024611?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "05a81de053aa4e78155219b8b8fb42446c1dc569a36584c9bc522bd880e5f2f4",
+      "fullVertexCount": 13625,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-121.471984,38.576967?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "11e1e8154c809cd071dea440b000336fdb8a8839c7eba18b42da13d093e6cce4",
+      "fullVertexCount": 27744,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-104.985962,39.741134?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "884061ba7296c2aa816d26824089d3cc1e1f759eb94fec3971e2d824d0d5005a",
+      "fullVertexCount": 18335,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-86.171994,39.751934?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "6e51d1e8f99fcfeb520693b67911975d20a7aafcffe659dee0326ff915e205c6",
+      "fullVertexCount": 11431,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-122.681936,45.52197?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "f72d1d29f0058b33f9f2920810ddf5d8e29a18ee92269070754968223238101a",
+      "fullVertexCount": 12607,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.889390234878,41.93996313945?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "ef0c3d118f91358e4d11e7f24cf0123bf8fd84b3b4b28f574618d08b4d8193f7",
+      "fullVertexCount": 16222,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-81.109995,32.021106?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "b062e23b63ba86b8834a761689e955108d6ab66d64f8e962a8dca5ad36312763",
+      "fullVertexCount": 11920,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.91323539397,42.541941024611?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "1a2b9ccf628fbfd5fba35c8c9c25987f624ba1549821f52c1bed9cbc399659ca",
+      "fullVertexCount": 17420,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-117.223505458202,34.106652020226?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "3c768af2f8fd016b9e2e442fd87ab07170eca6ac7e1bb8625ca7e8cfc44a2494",
+      "fullVertexCount": 33718,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-86.781931,36.17192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "ed72a1ef9da312f40dfe4700a08df4d9dabc9ad81b6f265d0d3a6a78313d2f99",
+      "fullVertexCount": 5698,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-94.60604,39.109034?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "cb15e6b802c0aa3bc362f48a80cf6b8884ffacc9b9d3a734f68dbc19303a1a66",
+      "fullVertexCount": 12928,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-80.226052,25.789557?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "62f727413dc2ba44bd06ae3719a589f50346afeaff6f1f085a364340a34644d5",
+      "fullVertexCount": 14877,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-94.60604,39.109034?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "95c0f2464b2e05708ba40e85ac2ec50f9e5b25be330366fe3de0b6899ecccef0",
+      "fullVertexCount": 17374,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-77.011364,38.901495?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "d9a8f288bf6ec5070ebeebf5ddfbeb7e29aa5ec13a3992cebf87eb952a09b366",
+      "fullVertexCount": 7466,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-122.315322,47.600423?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "1ae46ac18ba3a0231fcdbb3920781d8bb62349ebf696253cd8cdc545e5e47895",
+      "fullVertexCount": 36696,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-90.028777,35.144701?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "849e6812c804b592f3392057e473220e16f7c527072d51e6e7bebc32733e9a06",
+      "fullVertexCount": 7281,
+      "crossings": []
+    },
+    {
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-74.4121,40.51872?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "sourceResponseSha256": "4758da978a0823c9c9c65da4cdf9b78c988e2e8096c5cbd44d7328881fcefdad",
+      "fullVertexCount": 11227,
+      "crossings": []
+    }
+  ]
+}

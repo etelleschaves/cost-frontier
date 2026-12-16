@@ -1,0 +1,33 @@
+{
+  "snapshotId": "fcf-isocost-road-grid-2026-11-23-r2-osdk-2026-11-23T20-52-32-875Z",
+  "provenance": "foundry-osdk-export",
+  "modelVersion": "isocost-4.3.0",
+  "exportedAt": "2026-11-23T20:52:32.875Z",
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r2",
+  "sourceRevision": "isocost-4.3.0",
+  "sourcePayloadSha256": "689e47b7bf2f218da321281d5fbf1dbb1836df8d0e37b4d01e3f2bd74af6aa1a",
+  "sdkPackage": "@fcf-snapshot-exporter/sdk",
+  "sdkVersion": "0.1.0",
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 240,
+    "isocostDestination": 38,
+    "isocostOrigin": 3,
+    "isocostOceanRoute": 9,
+    "isocostRoadRoute": 114
+  },
+  "files": [
+    {
+      "path": "model.json",
+      "bytes": 23950603,
+      "sha256": "27671cfa2288fb6e56c860c3b691fd431afed69b3ea18b275931db791e215626",
+      "required": true
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 2932,
+      "sha256": "a2eeffe9a415d56789ff02ada6dff3ff8fb7a42019b1543fa26eb23ffeb84abd",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "artifactKind": "frozen-public-inputs-and-local-reference-not-Foundry-execution",
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r2",
+  "version": "isocost-4.3.0",
+  "frozenAt": "2026-11-23T20:18:22.462899Z",
+  "logic": {
+    "artifactKind": "frozen-transform-logic-not-Foundry-execution",
+    "releaseId": "fcf-isocost-road-grid-2026-11-23-r2",
+    "version": "isocost-4.3.0",
+    "checkedAt": "2026-11-23T19:58:22.489488Z",
+    "localValidation": "11 deterministic producer/normalization/schema tests passed with synthetic unit inputs; actual acquired matrix still pending",
+    "logic": {
+      "producer_r5.py": {
+        "bytes": 29410,
+        "sha256": "0c650d5aa4590c8db9670a7fbb0ebbd65ebe89912f8336f0c8bcd308109ab311",
+        "gzipBytes": 8752,
+        "base64Characters": 11672,
+        "transportPath": "tools/foundry-road-grid-hires/transfer/producer_r5.py.gz.b64"
+      },
+      "serialization_r5.py": {
+        "bytes": 4253,
+        "sha256": "68edd5537054810b1b2874ce381c097a73f1bcec318eb54f0d710bbd95c35fe5",
+        "gzipBytes": 1610,
+        "base64Characters": 2148,
+        "transportPath": "tools/foundry-road-grid-hires/transfer/serialization_r5.py.gz.b64"
+      },
+      "wrapper_r5.py": {
+        "bytes": 2782,
+        "sha256": "d51a8a3863ba74db29a4b0671bc56bbd7b89e51d4e4e619b05b1b6c3a40851ae",
+        "gzipBytes": 1230,
+        "base64Characters": 1640,
+        "transportPath": "tools/foundry-road-grid-hires/transfer/wrapper_r5.py.gz.b64"
+      }
+    },
+    "bindings": "bindings_r5.py is deliberately separate; new input RIDs and source-string digests remain pending and block execution.",
+    "bundle": {
+      "path": "tools/foundry-road-grid-hires/transfer/logic.tar.gz.b64",
+      "gzipBytes": 10917,
+      "gzipSha256": "776d213204260b3cce9eaa7e560a8a448ccad2294bd6878ad0c432130e906a64",
+      "base64Characters": 14556,
+      "files": [
+        "producer_r5.py",
+        "serialization_r5.py",
+        "wrapper_r5.py"
+      ]
+    },
+    "supersededProducer": {
+      "bytes": 29355,
+      "sha256": "433a653693c72038a42f9a50beb41eda7a2d94fb284dc6ac75ed6ed39739c430",
+      "reason": "Clarified total grid centers versus land centers actually requested; no formula or source-contract change."
+    },
+    "wordingCorrection": {
+      "oldLiteral": "grid prices use completed OSRM Table driving distances at 96,000 sampled Mercator cell centers on the approved400x240grid.",
+      "newLiteral": "The approved400x240grid has96,000 Mercator cell centers; included land centers use completed OSRM Table driving distances, while excluded offshore centers have null road inputs."
+    }
+  },
+  "bindings": {
+    "path": "tools/foundry-road-grid-hires/bindings_r5.py",
+    "bytes": 1011,
+    "sha256": "efbd39f7876f0596fcc6405c7d0353bdd83c149deefae785afbd333b7cc675a3"
+  },
+  "seeds": {
+    "artifactKind": "public-reference-inputs-not-Foundry-export",
+    "releaseId": "fcf-isocost-road-grid-2026-11-23-r2",
+    "routing": {
+      "configJsonBytes": 6062401,
+      "configJsonSha256": "ed2ae01acb343b14a10a7dd73079a95e90754452ef793fff64fa833ca98884ab",
+      "files": {
+        "json": {
+          "bytes": 6062402,
+          "sha256": "d0befb625f1fccd063d98df76500f5778e978fe1f142ad38706d5706198f3831"
+        },
+        "csv": {
+          "bytes": 6074105,
+          "sha256": "926f1dd3df050789cd08f91372b5a198dbc51e784a42acbc7495a9406121260c"
+        },
+        "parquet": {
+          "bytes": 3428244,
+          "sha256": "72fc283c04355e64a96139082623a8e0a8e75ff5f2c692adde13701df5ee8d96"
+        }
+      }
+    },
+    "matrix": {
+      "configJsonBytes": 9763325,
+      "configJsonSha256": "c90cd276a06735685eb081cdb118810b4de790dd133d181a2466cc05b855a5b4",
+      "files": {
+        "json": {
+          "bytes": 9763326,
+          "sha256": "7c65244f7c85b293d7ebe2493625f4cfbfd6a62c230d007387e445794c19816e"
+        },
+        "csv": {
+          "bytes": 10339513,
+          "sha256": "47373560cdffe5da05689d85ed1a19d87e20d7b5cdc2bef4f1d85b4babbf91f1"
+        },
+        "parquet": {
+          "bytes": 3603819,
+          "sha256": "308130fd0dd7947e6d7e1183f36c8b449dfb03b25fa589a0871e5bcd79631bfe"
+        }
+      }
+    }
+  },
+  "reference": {
+    "status": "passed",
+    "sourcePayloadSha256": "689e47b7bf2f218da321281d5fbf1dbb1836df8d0e37b4d01e3f2bd74af6aa1a",
+    "counts": {
+      "isocostDestination": 38,
+      "isocostGridChunk": 240,
+      "isocostModel": 1,
+      "isocostOceanRoute": 9,
+      "isocostOrigin": 3,
+      "isocostRoadRoute": 114
+    },
+    "allNineSchemasValidated": true,
+    "rowCounts": {
+      "cells": 96000,
+      "control": 1,
+      "destination_options": 114,
+      "inland_options": 288000,
+      "ocean_routes": 9,
+      "origin_options": 9,
+      "records": 405,
+      "road_routes": 114,
+      "validation": 1
+    },
+    "largestPayload": {
+      "bytes": 128349,
+      "entityType": "isocostRoadRoute",
+      "entityId": "fcf-isocost-road-grid-2026-11-23-r2:road:city:market-seattle:ny"
+    },
+    "totalPayloadBytes": 24003481
+  },
+  "publication": "Local reference only; actual Foundry build/index/OSDK acceptance and website publication remain separate."
+}

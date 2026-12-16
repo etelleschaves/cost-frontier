@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "maritime-ports-1.0.0",
+  "retrievedAt": "2026-11-23T14:20:24Z",
+  "origins": [
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:origin:CNSGH",
+      "name": "Shanghai",
+      "country": "China",
+      "sourceCode": "CNSGH",
+      "aliases": [
+        "CNSHG",
+        "CNSHA",
+        "CNYAN",
+        "CNYSA"
+      ],
+      "latitude": 31.258596,
+      "longitude": 121.839752,
+      "sourceUrl": "https://support.portal.flexport.com/hc/en-us/articles/17384703380119-List-of-Origin-Countries-Currently-Supported-for-Importing-to-US-by-Flexport",
+      "coverageNote": "Illustrative origin port selected for this demonstration; this record does not confirm a current Flexport service or carrier sailing. Approximate Yangtze estuary marine-network reference; not an inland city or a specific terminal berth. Source code is retained as published, not certified as canonical UN/LOCODE.",
+      "coordinateSourceUrl": "https://github.com/genthalili/searoute-py",
+      "seaAccess": [
+        121.839752,
+        31.258596
+      ],
+      "coordinateNote": "Approximate Yangtze estuary marine-network reference; not an inland city or a specific terminal berth. Source code is retained as published, not certified as canonical UN/LOCODE.",
+      "locationPrecision": "approximate-port-approach"
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:origin:DEHAM",
+      "name": "Hamburg",
+      "country": "Germany",
+      "sourceCode": "DEHAM",
+      "aliases": [],
+      "latitude": 53.545112,
+      "longitude": 9.927252,
+      "sourceUrl": "https://www.hamburg-port-authority.de/fileadmin/user_upload/HPA_PIG_2023.pdf",
+      "coverageNote": "Illustrative origin port selected for this demonstration; this record does not confirm a current Flexport service or carrier sailing. Approximate Elbe waterway marine-network reference beside the Hamburg port area; route follows the Elbe to the North Sea. Not a specific terminal berth.",
+      "coordinateSourceUrl": "https://github.com/genthalili/searoute-py",
+      "seaAccess": [
+        9.927252,
+        53.545112
+      ],
+      "coordinateNote": "Approximate Elbe waterway marine-network reference beside the Hamburg port area; route follows the Elbe to the North Sea. Not a specific terminal berth.",
+      "locationPrecision": "approximate-port-approach"
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:origin:BRSSZ",
+      "name": "Santos",
+      "country": "Brazil",
+      "sourceCode": "BRSSZ",
+      "aliases": [],
+      "latitude": -24.009166667,
+      "longitude": -46.336666667,
+      "sourceUrl": "https://www.portodesantos.com.br/wp-content/uploads/REPS_160415-1.pdf",
+      "coverageNote": "Illustrative origin port selected for this demonstration; this record does not confirm a current Flexport service or carrier sailing. Published pilot boarding reference 24 degrees 00.55 minutes S, 46 degrees 20.20 minutes W at the Santos estuary approach; not a specific terminal berth.",
+      "coordinateSourceUrl": "https://www.granel.com.br/wp-content/uploads/2020/12/PIB-GAL-000100-12-12-2020.pdf",
+      "seaAccess": [
+        -46.336666667,
+        -24.009166667
+      ],
+      "coordinateNote": "Published pilot boarding reference 24 degrees 00.55 minutes S, 46 degrees 20.20 minutes W at the Santos estuary approach; not a specific terminal berth.",
+      "locationPrecision": "approximate-port-approach"
+    }
+  ],
+  "gateways": [
+    {
+      "baseDays": 24,
+      "baseFreight": 3000,
+      "id": "fcf-2026-11-22-r1:gateway-la",
+      "latitude": 33.703898,
+      "longitude": -118.194489,
+      "name": "Los Angeles / Long Beach",
+      "perMile": 0.9,
+      "seaAccess": [
+        -118.194489,
+        33.703898
+      ],
+      "roadAccess": [
+        -118.25725,
+        33.73282
+      ],
+      "portSourceUrl": "https://homeport.uscg.mil/Lists/Content/Attachments/61020/LA-LB%20MTS%20Recovery%20Plan%202020.pdf",
+      "coordinateSourceUrl": "https://github.com/genthalili/searoute-py",
+      "coordinateNote": "Marine-network point at the Los Angeles/Long Beach outer harbor. Road origin is the USCG-published Fenix Marine Services/POLA berths 302-305 facility reference, not a verified truck gate.",
+      "locationPrecision": "approximate-port-approach",
+      "roadCoordinateSourceUrl": "https://homeport.uscg.mil/Lists/Content/Attachments/61020/LA-LB%20MTS%20Recovery%20Plan%202020.pdf"
+    },
+    {
+      "baseDays": 35,
+      "baseFreight": 3200,
+      "id": "fcf-2026-11-22-r1:gateway-sav",
+      "latitude": 32.03311,
+      "longitude": -80.835342,
+      "name": "Savannah",
+      "perMile": 1.4,
+      "seaAccess": [
+        -80.835342,
+        32.03311
+      ],
+      "roadAccess": [
+        -81.149797926411,
+        32.120960958979
+      ],
+      "portSourceUrl": "https://gaports.com/facilities/port-of-savannah/garden-city-terminal/garden-city-terminal-address-driving-directions/",
+      "coordinateSourceUrl": "https://github.com/genthalili/searoute-py",
+      "coordinateNote": "Marine-network point at the Savannah River sea approach; the detailed upstream river transit is omitted. Road origin is the Census address-range geocode for the official 2 Main Street Garden City Terminal administration/terminal-complex reference, not a verified truck gate.",
+      "locationPrecision": "approximate-port-approach",
+      "roadCoordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2+Main+Street%2C+Garden+City%2C+GA+31408&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "baseDays": 33,
+      "baseFreight": 3450,
+      "id": "fcf-2026-11-22-r1:gateway-ny",
+      "latitude": 40.686410833,
+      "longitude": -74.13326,
+      "name": "New York / New Jersey",
+      "perMile": 1.5,
+      "seaAccess": [
+        -74.13326,
+        40.686410833
+      ],
+      "roadAccess": [
+        -74.162584717128,
+        40.685698045091
+      ],
+      "portSourceUrl": "https://www.panynj.gov/content/dam/port-authority/pdfs/professional-services/Addendum3_6000000157.pdf",
+      "coordinateSourceUrl": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01372024.pdf",
+      "coordinateNote": "USCG-published Newark Bay channel reference. Road origin is the Census address-range geocode for the official Elizabeth Marine Terminal 1210 Corbin Street address, not a verified truck gate.",
+      "locationPrecision": "approximate-port-approach",
+      "roadCoordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1210+Corbin+Street%2C+Elizabeth%2C+NJ+07201&benchmark=Public_AR_Current&format=json"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "folder": "ri.compass.main.folder.b0b0ed5b-9be0-4b2f-8089-258e2cf8592c",
+  "globalBranch": "ri.branch..branch.5fafef4c-79f8-4dab-8baa-70fc4b460104",
+  "producerSha": "d3fe12f8c9b74e71a91b249131cc819b9c4bfa300eadfd983ec960f3c74669f7",
+  "seedSha": "0be0f7540dbd04ecd358d6e73660b008bba3512a8665972be8c6929c602d8c20",
+  "expectedHash": "13479ca695a4d09a15784ce433bb9c74890cd895cb87877aa8266021312f0b7e",
+  "seed": "ri.foundry.main.dataset.2c7d4e85-84c5-4155-8791-39ee2ea137f1",
+  "repositoryBranch": "ai-fde/redacted/fcf-isocost-warehouse-routes-2026-11-23-r1-Y6ULfb",
+  "ontologyBranch": "ri.ontology.main.branch.85aeae21-bcba-416a-92b7-5d003a926b8c",
+  "originalConfig": "ri.foundry.main.dataset.d3747661-4ddd-4a70-ace5-0b5061881c98",
+  "locations": "ri.foundry.main.dataset.b64252bc-b4bc-4882-aa05-c75d2302e27b",
+  "baselineRecords": "ri.foundry.main.transaction.00000089-0464-10c0-b524-ef41404d5290",
+  "baselineControls": "ri.foundry.main.transaction.00000089-0464-1204-83cf-4a35787cbaa5",
+  "initialProducerCommit": "e837d7c5f4eb4979ccdfc774c6801689fca72297",
+  "initialProducerBuild": "ri.foundry.main.build.f85764e7-8db6-49b0-8dfc-8a6c244a23f3",
+  "actualSourceHash": "dbd5f8db204ae06bca1781d49de77178357e3b31c47c094d2e86ca2ad034178c",
+  "outputs": {
+    "records": "ri.foundry.main.dataset.6bab7b9a-d4d4-412f-b287-44141535084b",
+    "control": "ri.foundry.main.dataset.efbfb166-b538-479e-a424-51b4c7db007f",
+    "validation": "ri.foundry.main.dataset.1590fdf4-9aaa-4e47-88ff-21632b445fd1",
+    "destinationOptions": "ri.foundry.main.dataset.ba3e5692-c0db-4e83-a81b-e8eb3095eb79",
+    "originOptions": "ri.foundry.main.dataset.37676d8f-9b9a-469e-a021-98e5624b4363",
+    "oceanRoutes": "ri.foundry.main.dataset.d3db7e79-5938-40b8-92cf-b6d60282116a",
+    "roadRoutes": "ri.foundry.main.dataset.71d17577-6683-4a7d-9867-dde91e281b7a"
+  },
+  "integrationCommit": "1e23e5b70232af118cd750e0a0b3f629bf2def50",
+  "integrationCi": "ri.jemma.main.build.00000003-935b-d9c3-8825-895fcc590f8a",
+  "integrationBuild": "ri.foundry.main.build.64a02997-5b25-4d69-9ca3-2067b52105c7",
+  "integrationBuildStatus": "succeeded",
+  "branchAudit": {
+    "persistedHash": "dbd5f8db204ae06bca1781d49de77178357e3b31c47c094d2e86ca2ad034178c",
+    "records": 213,
+    "controls": 5,
+    "preservationDifferences": {
+      "recordsBaselineMinusRetained": 0,
+      "recordsRetainedMinusBaseline": 0,
+      "controlsBaselineMinusRetained": 0,
+      "controlsRetainedMinusBaseline": 0
+    },
+    "roadOptions": 42,
+    "maxMilesError": 4.902176442556083e-10,
+    "maxDaysError": 4.984623061532467e-10,
+    "maxChargeError": 4.934008757118136e-10
+  },
+  "masterCommit": "30101d1d9c578cb0aad93d193c0ad90b5d411189",
+  "masterCi": "ri.jemma.main.build.00000003-935f-3f3a-b27d-32114f786357",
+  "masterCiStatus": "succeeded",
+  "masterBuild": "ri.foundry.main.build.b0f60146-0651-4c1b-9ee0-e4426ee4b93b",
+  "masterBuildStatus": "succeeded",
+  "masterAudit": {
+    "records": 23318,
+    "retainedRecords": 23105,
+    "retainedControls": 4,
+    "allFourPreservationDifferences": 0,
+    "sourceHash": "dbd5f8db204ae06bca1781d49de77178357e3b31c47c094d2e86ca2ad034178c",
+    "destinationOptions": 114,
+    "warehouseOptions": 42,
+    "cityOptions": 72
+  },
+  "ontologyIndexed": {
+    "records": 23318,
+    "controls": 5,
+    "v4Records": 213,
+    "checkedVia": "Main ontology SQL grouped by release"
+  },
+  "snapshotId": "fcf-isocost-warehouse-routes-2026-11-23-r1-osdk-2026-11-23T15-18-27-744Z",
+  "exportedAt": "2026-11-23T15:18:27.744Z",
+  "selectedSha256": "7c0009a7af958af99f59622e46a2950ff892acf880e802df42e4a2f7c7581264",
+  "selectedBytes": 3246878,
+  "actualExportStatus": "passed"
+}

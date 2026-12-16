@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "snapshotId": "fcf-isocost-multi-origin-2026-11-22-r1-osdk-2026-11-23T04-11-40-839Z",
+  "releaseId": "fcf-isocost-multi-origin-2026-11-22-r1",
+  "exportedAt": "2026-11-23T04:11:40.839Z",
+  "provenance": "foundry-osdk-export",
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 120,
+    "isocostDestination": 24,
+    "isocostOrigin": 25
+  },
+  "cells": 24000,
+  "landCells": 13438,
+  "gatewayCount": 3,
+  "destinationCount": 24,
+  "originCount": 25,
+  "originGatewayOptions": 75,
+  "sourcePayloadSha256": "b7aa6440427dff67bbc82992ecf332595cf4e0589dda534a058aaf7cb5a1e69b",
+  "checks": [
+    "Exactly one ready, unchanged release control before and after full extraction",
+    "Complete release-filtered OSDK traversal with exact counts and no unexpected/duplicate records",
+    "SHA-256 of original payload text sorted by ASCII entity ID matches frozen control",
+    "Version, release, fixed grid, gateway ordering, factorization and destination references",
+    "Every row/cell and destination present; finite nonnegative inland freight, days and miles",
+    "Exactly 25 ordered public-source origins with 75 gateway base options and matching default origin alias"
+  ],
+  "errors": [],
+  "warnings": []
+}

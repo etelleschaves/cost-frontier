@@ -1,0 +1,30 @@
+{
+  "snapshotId": "fcf-warehouses-2026-11-22-r1-osdk-2026-11-23T04-55-04-728Z",
+  "schemaVersion": "warehouses-1.0.0",
+  "provenance": "foundry-osdk-export",
+  "asOfDate": "2026-11-22",
+  "exportedAt": "2026-11-23T04:55:04.728Z",
+  "releaseId": "fcf-warehouses-2026-11-22-r1",
+  "sourceRevision": "warehouses-1.0.0",
+  "sourcePayloadSha256": "fe282054ff9650fc8fbaf9e385d3de1d68f4305975f8166604c3cdd34da36af3",
+  "sdkPackage": "@fcf-snapshot-exporter/sdk",
+  "sdkVersion": "0.1.0",
+  "counts": {
+    "warehouseCatalog": 1,
+    "warehouseFacility": 25
+  },
+  "files": [
+    {
+      "path": "catalog.json",
+      "bytes": 32853,
+      "sha256": "6edf2198feea8ebaec7009a14f809ce0c5a982c88e23b25a40a989751fec47e0",
+      "required": true
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 1194,
+      "sha256": "2582db1bf30c94ad6094a12eff2f71f655afba2636a082bcbfdef7b708d51a20",
+      "required": true
+    }
+  ]
+}

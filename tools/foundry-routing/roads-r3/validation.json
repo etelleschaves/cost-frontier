@@ -1,0 +1,2648 @@
+{
+  "status": "passed",
+  "releaseId": "fcf-isocost-warehouse-routes-2026-11-23-r3",
+  "count": 114,
+  "cityRoutes": 72,
+  "warehouseRoutes": 42,
+  "sourceOverview": "full",
+  "displaySimplification": "RDP EPSG:3857 20m",
+  "fullSourceVertexCount": 1927024,
+  "displayVertexCount": 251369,
+  "sourceResponseBytes": 44568210,
+  "maxDeviationMeters": 19.999865776,
+  "maxEndpointSnapMeters": 91.14087564,
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL; routing by OSRM",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "apiDocumentation": "https://project-osrm.org/docs/v5.24.0/api/#route-service",
+  "usagePolicy": "https://routing.openstreetmap.de/about.html",
+  "sourceRouteSha256": "18554939e56aeca1b99ed54d4c8529579604f5291bc12866c57efa5104520754",
+  "receipts": [
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-atlanta:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-84.367642,33.739457?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:31.631373Z",
+      "sourceResponseSha256": "48a8685e1c5ada07ae481892bb579e30a44e0885d2562c8aa8a9ec45745d805e",
+      "sourceResponseBytes": 519133,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-atlanta-3a72e294b56a8814.response.json.gz",
+      "sourceGeometrySha256": "98c3e86ae647819033db291b6d757c6ced9ed8dbbc994a6e71595675101aac32",
+      "sourceVertexCount": 22339,
+      "displayVertexCount": 2993,
+      "maxDeviationMeters": 19.980623187,
+      "snapDistancesMeters": [
+        15.29377362,
+        21.13398519
+      ],
+      "bounds": [
+        -118.25911,
+        33.519785,
+        -84.367399,
+        35.536895
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-boston:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-71.07196,42.331906?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:34.484836Z",
+      "sourceResponseSha256": "c15bc4e4a1c73c1911a0f0b1dddbe49f23c3204ce252686356a817f3ef4c4eed",
+      "sourceResponseBytes": 923269,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-boston-13b2bc6124b4c4bf.response.json.gz",
+      "sourceGeometrySha256": "f565bb6560ccffc92df19163c844a40edd6e3acd9b0e0d14b4b9405ee21fbb1d",
+      "sourceVertexCount": 39881,
+      "displayVertexCount": 5387,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        3.197477944
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -71.071702,
+        42.358271
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-charlotte:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-80.831984,35.20694?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:37.603112Z",
+      "sourceResponseSha256": "2408ef90cac82de8b4faf66dc50ccb047d7164f1f412df3040687986f9901929",
+      "sourceResponseBytes": 584709,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-charlotte-a0c97955bb09a163.response.json.gz",
+      "sourceGeometrySha256": "71e9608a6b1436c04940536bb4f110fb6e2c03739f3cbbe2a46de0c2269046c7",
+      "sourceVertexCount": 25215,
+      "displayVertexCount": 3668,
+      "maxDeviationMeters": 19.980623187,
+      "snapDistancesMeters": [
+        15.29377362,
+        32.75532882
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -80.831592,
+        36.194159
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-chicago:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.635237,41.847961?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:40.235775Z",
+      "sourceResponseSha256": "57d4d4ee4e2e3bd4790bb1efd6942ddeacb5f09d14e550b9429ae059da580322",
+      "sourceResponseBytes": 502432,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-chicago-eb7802d24a58acdf.response.json.gz",
+      "sourceGeometrySha256": "f587196c6b8bef4fbd066d17afa7081380ad6abc48d6fdda505e87e5133ae8ef",
+      "sourceVertexCount": 21403,
+      "displayVertexCount": 3247,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        11.87101414
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -87.618032,
+        41.905429
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-columbus:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-82.991956,39.98192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:42.810593Z",
+      "sourceResponseSha256": "74be38a406571e114b0ec09174ae230f60c16fd777be9a2820ad8b9a5cdc6cc7",
+      "sourceResponseBytes": 528585,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-columbus-1441b1beed5425f3.response.json.gz",
+      "sourceGeometrySha256": "89e01e982aeabb813d3fd0780be99b382fa7437aebe3ad7367de64c74d974ada",
+      "sourceVertexCount": 22729,
+      "displayVertexCount": 2757,
+      "maxDeviationMeters": 19.966100007,
+      "snapDistancesMeters": [
+        15.29377362,
+        2.000439528
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -82.991957,
+        39.982403
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-dallas:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-96.794687,32.771958?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:45.275029Z",
+      "sourceResponseSha256": "024fdb822d71d415265c1fc706953aec4f8db29bb5d3671de769b89de83ba8ec",
+      "sourceResponseBytes": 321730,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-dallas-7edb2936366e1d1b.response.json.gz",
+      "sourceGeometrySha256": "40bf3d9819058a53b3c3f8dda767238159891598cf00209e8e959896cbc0bbcc",
+      "sourceVertexCount": 13610,
+      "displayVertexCount": 1388,
+      "maxDeviationMeters": 19.98291529,
+      "snapDistancesMeters": [
+        15.29377362,
+        32.92178647
+      ],
+      "bounds": [
+        -118.25911,
+        31.035571,
+        -96.794014,
+        33.992065
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-denver:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-104.985962,39.741134?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:47.542695Z",
+      "sourceResponseSha256": "65984c4460cc55e4b3842cc0eca2a7dc6104bdf849672f5f024501f1d9c4d8b0",
+      "sourceResponseBytes": 298243,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-denver-d9db760ca4c2b6af.response.json.gz",
+      "sourceGeometrySha256": "055994437dd49c7429c1fbde7493227ba91d2be777f81c03eb3ba994777e2258",
+      "sourceVertexCount": 12526,
+      "displayVertexCount": 2198,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        9.853301447
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -104.985609,
+        39.766425
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-detroit:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-83.051334,42.333558?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:49.928132Z",
+      "sourceResponseSha256": "cbf6c038797812627f0cb674bbf91e170c86bf96a6dffb9aa5e2a05af7a57352",
+      "sourceResponseBytes": 578144,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-detroit-ed4bab8ac6b0565a.response.json.gz",
+      "sourceGeometrySha256": "4b91efabe688f9bed015eec2c8db96f03efa9f00759c44a2d920191e1804a81c",
+      "sourceVertexCount": 24727,
+      "displayVertexCount": 3666,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        10.88047523
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -83.051202,
+        42.391189
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-houston:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-95.348436,29.741273?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:52.442058Z",
+      "sourceResponseSha256": "c8716bcb9ceba87901663582df3e813dc9868b5c825fb7e215860660422e1909",
+      "sourceResponseBytes": 313957,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-houston-05306251327a94c4.response.json.gz",
+      "sourceGeometrySha256": "9c78b6fc246d6206e8bdbbfea98a1a3b693a22332507245e7b564846acd3f645",
+      "sourceVertexCount": 13317,
+      "displayVertexCount": 1504,
+      "maxDeviationMeters": 19.972403838,
+      "snapDistancesMeters": [
+        15.29377362,
+        79.5143669
+      ],
+      "bounds": [
+        -118.25911,
+        29.464921,
+        -95.347545,
+        33.992065
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-indianapolis:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-86.171994,39.751934?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:54.805000Z",
+      "sourceResponseSha256": "d714653605a64a65035aff410d557f6aa33489a10cfaf7fd42bdc0632e960c4e",
+      "sourceResponseBytes": 487966,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-indianapolis-ac51a4e34f115c73.response.json.gz",
+      "sourceGeometrySha256": "6064bc4a003fe06b23c08b43d0d0eb1ae8f004adedefe61c05b9e0eac3cb52c1",
+      "sourceVertexCount": 20947,
+      "displayVertexCount": 2557,
+      "maxDeviationMeters": 19.966100007,
+      "snapDistancesMeters": [
+        15.29377362,
+        0.7772121827
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -86.171994,
+        39.752248
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-kansas-city:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-94.60604,39.109034?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:57.364809Z",
+      "sourceResponseSha256": "205ce59e0870fbf423a75f75659f01840d5e2e9d96640cd0f7d7f493d1680836",
+      "sourceResponseBytes": 414211,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-kansas-city-421ebff7edd3971a.response.json.gz",
+      "sourceGeometrySha256": "d206ca7c0df80e30422a5673742367874d7a96372a0650d814a51ad16b7e3ecb",
+      "sourceVertexCount": 17520,
+      "displayVertexCount": 2763,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        47.32466743
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -94.605822,
+        39.78639
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-los-angeles:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-118.231986,34.049219?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:17:59.307534Z",
+      "sourceResponseSha256": "f3a9417d62349e1f0e6558aad9e54cc8d7307d69004bd5386d35e7150a12d5dc",
+      "sourceResponseBytes": 17074,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-los-angeles-3de9a9123049d26e.response.json.gz",
+      "sourceGeometrySha256": "b60991a752713bcdad33683dc97285d81c872250f731e3c235220ee6dacb7c1e",
+      "sourceVertexCount": 701,
+      "displayVertexCount": 106,
+      "maxDeviationMeters": 17.873657461,
+      "snapDistancesMeters": [
+        15.29377362,
+        7.85341174
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -118.167335,
+        34.049324
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-memphis:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-90.028777,35.144701?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:01.313629Z",
+      "sourceResponseSha256": "39dca2d71ebee105445b7f32fb7750a5362d636892b118bbfb0bd72bfd3af668",
+      "sourceResponseBytes": 406221,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-memphis-342986678c38922c.response.json.gz",
+      "sourceGeometrySha256": "bd41edfc56dc7a7b26a1a36c8cf791cb94b907cd0d425d96ecf8f2afae0c5586",
+      "sourceVertexCount": 17379,
+      "displayVertexCount": 2366,
+      "maxDeviationMeters": 19.980623187,
+      "snapDistancesMeters": [
+        15.29377362,
+        34.20645939
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -90.028069,
+        35.536893
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-miami:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-80.226052,25.789557?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:04.356893Z",
+      "sourceResponseSha256": "e8fd36c98dc046e9d5b542d8ec3fc0f0efc0349003d491e5be96a7e7c5e3d205",
+      "sourceResponseBytes": 520835,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-miami-46a629a2adfb7ee5.response.json.gz",
+      "sourceGeometrySha256": "d23f1cbdb232546d15f2b99bda96f071cd455fb47a69fe4831cd71a184c60c39",
+      "sourceVertexCount": 22395,
+      "displayVertexCount": 2615,
+      "maxDeviationMeters": 19.972403838,
+      "snapDistancesMeters": [
+        15.29377362,
+        2.107295254
+      ],
+      "bounds": [
+        -118.25911,
+        25.789576,
+        -80.128982,
+        33.992065
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-minneapolis:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-93.253732,44.981925?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:06.946938Z",
+      "sourceResponseSha256": "1a1dddd6b7eab47ca9c1b0fb905ff9bcb4152ff60d66cae52ea6767962a80633",
+      "sourceResponseBytes": 419538,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-minneapolis-c8a8b4ec275e7500.response.json.gz",
+      "sourceGeometrySha256": "96e6acef0635654073e1c790654af292c0a8117b063aa4b2aac1475ba2b21a28",
+      "sourceVertexCount": 17816,
+      "displayVertexCount": 2855,
+      "maxDeviationMeters": 19.978697219,
+      "snapDistancesMeters": [
+        15.29377362,
+        91.14087564
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -93.253592,
+        44.986982
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-nashville:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-86.781931,36.17192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:09.366730Z",
+      "sourceResponseSha256": "a7a03ef481f415d5c21625df657a8603a0854e94187221c05f3276330c835adb",
+      "sourceResponseBytes": 450271,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-nashville-f6c76ceefaf6aded.response.json.gz",
+      "sourceGeometrySha256": "8751f7168c4772011813ba729f5d0e0d49f8537b6c3a3fb94625dd74f8c0fc34",
+      "sourceVertexCount": 19312,
+      "displayVertexCount": 2630,
+      "maxDeviationMeters": 19.980623187,
+      "snapDistancesMeters": [
+        15.29377362,
+        31.532639
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -86.781769,
+        36.175043
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-new-york:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-73.995718,40.721562?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:11.960703Z",
+      "sourceResponseSha256": "a8dacf9036a13acc22ba9c87d31da633d3fb6d097e432aeab9287d34e991e714",
+      "sourceResponseBytes": 795889,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-new-york-db264d5187b8edc4.response.json.gz",
+      "sourceGeometrySha256": "9e61f5ac20b32b26c4d288683dfb1a4fb4821aec5ff8c5e93417108de1f45a91",
+      "sourceVertexCount": 34287,
+      "displayVertexCount": 4894,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        16.29801773
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -73.995626,
+        41.756693
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-phoenix:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-112.067365,33.448322?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:14.822620Z",
+      "sourceResponseSha256": "5ab9e5107a3e663b0d2b56d8cbd5e017f98797a3ec253c09e1748a9b990f62ee",
+      "sourceResponseBytes": 92955,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-phoenix-5b52f7c9b967b62b.response.json.gz",
+      "sourceGeometrySha256": "c79e41ed354acfde3bd932ca7ad2558eb2efa268517a04d024ac3a2cab91b640",
+      "sourceVertexCount": 3891,
+      "displayVertexCount": 444,
+      "maxDeviationMeters": 19.972403838,
+      "snapDistancesMeters": [
+        15.29377362,
+        9.540249196
+      ],
+      "bounds": [
+        -118.25911,
+        33.426877,
+        -112.065106,
+        33.992065
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-portland:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-122.681936,45.52197?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:16.898516Z",
+      "sourceResponseSha256": "f72d1d29f0058b33f9f2920810ddf5d8e29a18ee92269070754968223238101a",
+      "sourceResponseBytes": 300139,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-portland-19fb77210b002e31.response.json.gz",
+      "sourceGeometrySha256": "5c8b1283ed836b0c1ab161c79ee6a301325d528c10c0a1ed91dfac9b4525e948",
+      "sourceVertexCount": 12607,
+      "displayVertexCount": 1628,
+      "maxDeviationMeters": 19.994249904,
+      "snapDistancesMeters": [
+        15.29377362,
+        12.98304859
+      ],
+      "bounds": [
+        -123.393594,
+        33.73259,
+        -118.226638,
+        45.521868
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-sacramento:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-121.471984,38.576967?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:19.240383Z",
+      "sourceResponseSha256": "a5b65fe514d4a6cfb9eacf6ddbe945cd189cc7b121a569ff6798b9f2b59b6b78",
+      "sourceResponseBytes": 96662,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-sacramento-b4919ccd664ce0f4.response.json.gz",
+      "sourceGeometrySha256": "9e80ada0bd055aede35f5f01ef5d22c90a44ae6f53792458e652fd8778e1e51a",
+      "sourceVertexCount": 4048,
+      "displayVertexCount": 429,
+      "maxDeviationMeters": 19.972426373,
+      "snapDistancesMeters": [
+        15.29377362,
+        5.440059853
+      ],
+      "bounds": [
+        -121.522074,
+        33.73259,
+        -118.226638,
+        38.577109
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-salt-lake-city:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-111.931998,40.776962?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:21.223577Z",
+      "sourceResponseSha256": "3b252451bbee994d9f860075163bc1c5bbf85b49d1b8afb48b3b9fa1cc9e9daf",
+      "sourceResponseBytes": 157288,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-salt-lake-city-3372a34c705169a2.response.json.gz",
+      "sourceGeometrySha256": "8a95a56100adb0e3b3f3c966717821b378c49e23d688bba95e2c24a37639d381",
+      "sourceVertexCount": 6597,
+      "displayVertexCount": 996,
+      "maxDeviationMeters": 19.911595069,
+      "snapDistancesMeters": [
+        15.29377362,
+        63.74863422
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -111.64638,
+        40.782454
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-savannah:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-81.109995,32.021106?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:23.610623Z",
+      "sourceResponseSha256": "cdd9cd097a49a8b37c1e37b7d6cbf8ece239279ce75809312d0f0ba91e27c1b4",
+      "sourceResponseBytes": 570446,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-savannah-8cfdc8d45ff6547e.response.json.gz",
+      "sourceGeometrySha256": "f93eb7f9c97b0d8f684cb9fb194e0976fecedd6d6f241214edd87c115132151b",
+      "sourceVertexCount": 24590,
+      "displayVertexCount": 3272,
+      "maxDeviationMeters": 19.980623187,
+      "snapDistancesMeters": [
+        15.29377362,
+        6.173253202
+      ],
+      "bounds": [
+        -118.25911,
+        32.0208,
+        -81.106001,
+        35.536893
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-seattle:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-122.315322,47.600423?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:26.141595Z",
+      "sourceResponseSha256": "4a59be4b5df4d315b6c66b0ab099f604bfe20b96edce94a7bee3344be7c05b31",
+      "sourceResponseBytes": 348159,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-seattle-37b0909d8c1aad70.response.json.gz",
+      "sourceGeometrySha256": "09b6633cb5e9426590d93b362565732854cd37fc0db146ae23ae108d4cac2110",
+      "sourceVertexCount": 14625,
+      "displayVertexCount": 1948,
+      "maxDeviationMeters": 19.994249904,
+      "snapDistancesMeters": [
+        15.29377362,
+        41.91707818
+      ],
+      "bounds": [
+        -123.393534,
+        33.73259,
+        -118.226638,
+        47.600046
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-washington-dc:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-77.011364,38.901495?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:28.981485Z",
+      "sourceResponseSha256": "24a94dfd2217c3381f10012e1bf99fb2bc1c931a6a245e661313b9a4215b8057",
+      "sourceResponseBytes": 708823,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-city-market-washington-dc-93a3e52d4868b079.response.json.gz",
+      "sourceGeometrySha256": "a784b69059a89908594cc71b1e772ca2ff31fd835b5022a7a005018ced4503b7",
+      "sourceVertexCount": 30662,
+      "displayVertexCount": 3951,
+      "maxDeviationMeters": 19.980623187,
+      "snapDistancesMeters": [
+        15.29377362,
+        9.972544877
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -77.011473,
+        39.014814
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:atlanta-moreland:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-84.76771,33.28679?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:31.737579Z",
+      "sourceResponseSha256": "b6e1cf1c951ffcc2ff3123066b75ca0d7dbe7c22962c172fadada226497fbc2a",
+      "sourceResponseBytes": 527030,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-atlanta-moreland-3ba5a5e9446f0cbf.response.json.gz",
+      "sourceGeometrySha256": "52847eb0a0aa5a4d41866606ade312b1bc4f2e4ba844618d194e976d0de07f99",
+      "sourceVertexCount": 22685,
+      "displayVertexCount": 2975,
+      "maxDeviationMeters": 19.980623187,
+      "snapDistancesMeters": [
+        15.29377362,
+        2.287532666
+      ],
+      "bounds": [
+        -118.25911,
+        33.28677,
+        -84.767704,
+        35.536893
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:chicago-franklin-park:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.889390234878,41.93996313945?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:34.295701Z",
+      "sourceResponseSha256": "ed2e8af487a09575bbd98689daf8d8a950def7e411bd5ef625508d49ca0591c4",
+      "sourceResponseBytes": 494747,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-chicago-franklin-park-132b5108b2fc83e3.response.json.gz",
+      "sourceGeometrySha256": "459c8178af0cde8e43f8581e64cb1a6d99facb88823c9cf7218c205dc2f659d7",
+      "sourceVertexCount": 21066,
+      "displayVertexCount": 3211,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        7.779009094
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -87.889393,
+        41.947619
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:dallas-lewisville:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-97.015304075231,32.995092981632?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:36.767466Z",
+      "sourceResponseSha256": "d33c2c4843226f3447f3d5515f549fbbdd296bcf763fa13664f14c581213db22",
+      "sourceResponseBytes": 322302,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-dallas-lewisville-e41c048074524d73.response.json.gz",
+      "sourceGeometrySha256": "aea3117aa2ef644c19e0d756ad9e907ad14b1d852f21604ab4f2d802599f6442",
+      "sourceVertexCount": 13635,
+      "displayVertexCount": 1417,
+      "maxDeviationMeters": 19.98291529,
+      "snapDistancesMeters": [
+        15.29377362,
+        0.7151074203
+      ],
+      "bounds": [
+        -118.25911,
+        31.035571,
+        -97.003674,
+        33.992065
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:los-angeles-mckinley:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-118.24368,34.05223?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:38.618179Z",
+      "sourceResponseSha256": "1101aeca764af25b460c7989e9bbbb56a2512711fb13318f0edd4181f33ac79c",
+      "sourceResponseBytes": 17562,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-los-angeles-mckinley-3383b246512bb603.response.json.gz",
+      "sourceGeometrySha256": "a536e122b4bb077edf1605a686561fa4dfe85a4d9add4fb19523b9e4599100eb",
+      "sourceVertexCount": 722,
+      "displayVertexCount": 111,
+      "maxDeviationMeters": 17.873657461,
+      "snapDistancesMeters": [
+        15.29377362,
+        15.87358126
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -118.167335,
+        34.057313
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:san-bernardino:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-117.223505458202,34.106652020226?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:40.250528Z",
+      "sourceResponseSha256": "ffe95644f78856764c149772857ab51bd6d7daa3a674a0b7e8ed1bdd3968544e",
+      "sourceResponseBytes": 36823,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-san-bernardino-792f536859ee4d7c.response.json.gz",
+      "sourceGeometrySha256": "c270e63f50429cc9cadf4e405b791329b008a0088878ac413ce6018e23d7c11c",
+      "sourceVertexCount": 1531,
+      "displayVertexCount": 176,
+      "maxDeviationMeters": 19.883525378,
+      "snapDistancesMeters": [
+        15.29377362,
+        5.660164688
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -117.223503,
+        34.106791
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:new-jersey-phillipsburg:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-75.19018,40.69371?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:42.434553Z",
+      "sourceResponseSha256": "aec43a7426c23b6f5d86b96eb15e41eabb278f4c16e1851d646bdddb8f91ec0b",
+      "sourceResponseBytes": 710658,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-new-jersey-phillipsburg-5c801a209e59b9ca.response.json.gz",
+      "sourceGeometrySha256": "f6e77b09e7b1eee7c74d37f76d53cdb11aabb496d6a2c6a49e9945f56a3efdcf",
+      "sourceVertexCount": 30722,
+      "displayVertexCount": 3815,
+      "maxDeviationMeters": 19.999816468,
+      "snapDistancesMeters": [
+        15.29377362,
+        28.14200662
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -75.190381,
+        40.693912
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:pleasant-prairie:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.91323539397,42.541941024611?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:45.140447Z",
+      "sourceResponseSha256": "b1113e2691732a86613c9e3472172062c7063250ca0166bc08a1b8af598eb6e2",
+      "sourceResponseBytes": 511851,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-pleasant-prairie-78d117833130327e.response.json.gz",
+      "sourceGeometrySha256": "abe4df3db042820535f9919d40198e976994d7a284b85bdf3976edddd7d75f86",
+      "sourceVertexCount": 21816,
+      "displayVertexCount": 3286,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        7.560111938
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -87.912064,
+        42.54194
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:chicago-des-plaines:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.8834,42.03336?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:47.680966Z",
+      "sourceResponseSha256": "daeaa4d905a0455cba15da9e916ea07ba94acda313fc2c8f591dadfa0caecc3e",
+      "sourceResponseBytes": 498388,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-chicago-des-plaines-609d1aac8f21bf69.response.json.gz",
+      "sourceGeometrySha256": "953c4fbb0a335c422eec1badfa74c6cc0305293c99d9615637f4ce0014b62599",
+      "sourceVertexCount": 21225,
+      "displayVertexCount": 3235,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        9.898046458
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -87.865494,
+        42.033531
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:chicago-northlake-sortation:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-87.89562,41.91725?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:50.198339Z",
+      "sourceResponseSha256": "1c5ebd4efe24bbb324e35781125daa3a2828f2dede7419107aa972b8245c53da",
+      "sourceResponseBytes": 494767,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-chicago-northlake-sortation-dad62866e3ab6620.response.json.gz",
+      "sourceGeometrySha256": "fa5dc433c3707d75ff97b44e3a8aa82b77166e21c1a2581ef3bb4cd8d2a14769",
+      "sourceVertexCount": 21066,
+      "displayVertexCount": 3211,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        46.77367089
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -87.895607,
+        41.916829
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:perris-replenishment:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-117.260982214126,33.848282396778?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:52.230971Z",
+      "sourceResponseSha256": "1b3f52417868fd5c35b65cf929ca380f8b109da61d9a6beef5a7d2ce8d5f1c46",
+      "sourceResponseBytes": 34907,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-perris-replenishment-d375f83254354964.response.json.gz",
+      "sourceGeometrySha256": "3f299a06aa4d012adf53866bbe9f860904f5e548fa683ab050780df362530c23",
+      "sourceVertexCount": 1450,
+      "displayVertexCount": 174,
+      "maxDeviationMeters": 19.812737544,
+      "snapDistancesMeters": [
+        15.29377362,
+        1.002556241
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -117.260983,
+        33.899545
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:fontana-custom-goods:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-117.508104948352,34.070010650497?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:53.874087Z",
+      "sourceResponseSha256": "f30efb5d6822c088e5921818492ed4199a704f861ebde901737f3b2a97db689e",
+      "sourceResponseBytes": 28300,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-fontana-custom-goods-cd570ebbadf2b716.response.json.gz",
+      "sourceGeometrySha256": "881427c05d463644e7706c1313e20a08317c9d0fae09341730845ac80b9af2de",
+      "sourceVertexCount": 1172,
+      "displayVertexCount": 148,
+      "maxDeviationMeters": 19.410793482,
+      "snapDistancesMeters": [
+        15.29377362,
+        3.118184624
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -117.508102,
+        34.087306
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:springfield-gardens-amazon-prep:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-73.76221,40.66312?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:56.081246Z",
+      "sourceResponseSha256": "87b21139f6aa87115b9c8c35b77ceddd4386320b5780a439224c2a5ab91eba26",
+      "sourceResponseBytes": 819863,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-springfield-gardens-amazon-prep-58570a052bac47d3.response.json.gz",
+      "sourceGeometrySha256": "e4ae258f7b3c4feabeab89edad0a83db506826793fe22e91771713b176e8eba6",
+      "sourceVertexCount": 35341,
+      "displayVertexCount": 4938,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        14.92932459
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -73.744858,
+        41.756696
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:north-bergen-amazon-prep:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-74.01208,40.80427?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:18:58.957019Z",
+      "sourceResponseSha256": "f2f164e7981c92dc3737a8511fa82419537e1bb047bdef4b8dac0ee766b60c73",
+      "sourceResponseBytes": 793719,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-north-bergen-amazon-prep-27294312912c6d94.response.json.gz",
+      "sourceGeometrySha256": "c3d6b58503135d867e173ce0294fde6d36159ac3f04628334352559d10ed84c7",
+      "sourceVertexCount": 34193,
+      "displayVertexCount": 4871,
+      "maxDeviationMeters": 19.995693468,
+      "snapDistancesMeters": [
+        15.29377362,
+        30.39243554
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -74.012269,
+        41.756693
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:edison-amazon-prep:la",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-118.25725,33.73282;-74.4121,40.51872?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:01.857598Z",
+      "sourceResponseSha256": "8561a63f70fba2a8b7618da323f10158ef012bbb46569e2d68a79172244dee9b",
+      "sourceResponseBytes": 731827,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/la-warehouse-edison-amazon-prep-5575dbfd91d59134.response.json.gz",
+      "sourceGeometrySha256": "4475c6c8ee4920c576214f78dd84fe80069841832ce9bf549f0985263f1de8ec",
+      "sourceVertexCount": 31651,
+      "displayVertexCount": 3953,
+      "maxDeviationMeters": 19.999816468,
+      "snapDistancesMeters": [
+        15.29377362,
+        34.33518963
+      ],
+      "bounds": [
+        -118.25911,
+        33.73259,
+        -74.398669,
+        40.518758
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-atlanta:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-84.367642,33.739457?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:04.691405Z",
+      "sourceResponseSha256": "0193b250a94298aa41b129f43092d9513cd40844de2469aff00312c7012dec8c",
+      "sourceResponseBytes": 54163,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-atlanta-b579c7d98db67d65.response.json.gz",
+      "sourceGeometrySha256": "2da20a1351e52ee4a82598a78adc54fc9848fcb0ca6b1a534761ff00720b98dc",
+      "sourceVertexCount": 2360,
+      "displayVertexCount": 288,
+      "maxDeviationMeters": 19.906841206,
+      "snapDistancesMeters": [
+        5.295676815,
+        21.13398519
+      ],
+      "bounds": [
+        -84.36858,
+        32.067746,
+        -81.142089,
+        33.73946
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-boston:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-71.07196,42.331906?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:06.762186Z",
+      "sourceResponseSha256": "9bdd10abdccfd32c79a83fa6171bde1234da2f101576a97031cefa627980dcaf",
+      "sourceResponseBytes": 434710,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-boston-67790df59ec9ea4a.response.json.gz",
+      "sourceGeometrySha256": "86ea2cd69e2d83f6059cca227c1aa0613297941cc82bcb727e69decadaf00b4e",
+      "sourceVertexCount": 19070,
+      "displayVertexCount": 1848,
+      "maxDeviationMeters": 19.964966463,
+      "snapDistancesMeters": [
+        5.295676815,
+        3.197477944
+      ],
+      "bounds": [
+        -81.19416,
+        32.120948,
+        -71.071702,
+        42.358271
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-charlotte:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-80.831984,35.20694?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:08.912824Z",
+      "sourceResponseSha256": "6386f160291ca8178a2e8537e50859d9a1fee26327cef850c3812c8587950c5f",
+      "sourceResponseBytes": 65506,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-charlotte-65711fde71208e83.response.json.gz",
+      "sourceGeometrySha256": "32bfee5af1342db0c31f16cbaee5d133db71e3dfef417a566d33bfd37c7a6c69",
+      "sourceVertexCount": 2857,
+      "displayVertexCount": 359,
+      "maxDeviationMeters": 19.933519302,
+      "snapDistancesMeters": [
+        5.295676815,
+        32.75532882
+      ],
+      "bounds": [
+        -81.19416,
+        32.120948,
+        -80.545319,
+        35.224892
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-chicago:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.635237,41.847961?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:11.054088Z",
+      "sourceResponseSha256": "9cc3332b170f9c3046a621b08945c0439a877c3a57dbe3b4ba5c793b5b49da87",
+      "sourceResponseBytes": 367332,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-chicago-9e6860202009cab6.response.json.gz",
+      "sourceGeometrySha256": "0dd978f49718fd0a8afa58f78c15a5ffea520db3efb0b63b0c628542ab3cdf46",
+      "sourceVertexCount": 16107,
+      "displayVertexCount": 1845,
+      "maxDeviationMeters": 19.999114787,
+      "snapDistancesMeters": [
+        5.295676815,
+        11.87101414
+      ],
+      "bounds": [
+        -87.635177,
+        32.120948,
+        -80.545348,
+        41.848483
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-columbus:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-82.991956,39.98192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:13.455927Z",
+      "sourceResponseSha256": "9edfa8f3fb577ced977cdd1dd4c1a3663107e82ec344a7df1003ef46623b8355",
+      "sourceResponseBytes": 254701,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-columbus-ab0d841d091cfe9c.response.json.gz",
+      "sourceGeometrySha256": "688a3b54c23571162624bb617a92e82a702258d65e1b5355ce24cddf7376b63f",
+      "sourceVertexCount": 11162,
+      "displayVertexCount": 1659,
+      "maxDeviationMeters": 19.984453743,
+      "snapDistancesMeters": [
+        5.295676815,
+        2.000439528
+      ],
+      "bounds": [
+        -82.991957,
+        32.120948,
+        -80.545319,
+        39.981902
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-dallas:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-96.794687,32.771958?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:15.777487Z",
+      "sourceResponseSha256": "36f233e3988508a7eb10e40f0e04e1cd722c207de56dab2ec07dae89acb8a491",
+      "sourceResponseBytes": 253168,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-dallas-a65df8138759bd30.response.json.gz",
+      "sourceGeometrySha256": "4312fb2771ac9b22eda8a06fd9719cb0adffa440b2f7645c04ecc133902888e2",
+      "sourceVertexCount": 11097,
+      "displayVertexCount": 1227,
+      "maxDeviationMeters": 19.993279026,
+      "snapDistancesMeters": [
+        5.295676815,
+        32.92178647
+      ],
+      "bounds": [
+        -96.794761,
+        32.067746,
+        -81.142089,
+        32.799724
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-denver:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-104.985962,39.741134?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:18.211897Z",
+      "sourceResponseSha256": "884061ba7296c2aa816d26824089d3cc1e1f759eb94fec3971e2d824d0d5005a",
+      "sourceResponseBytes": 420654,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-denver-f617c2e884fbf69e.response.json.gz",
+      "sourceGeometrySha256": "fdb4ad1cd145cf662f49198915804c4cdd9f65cbf07e41a97b74383c9fab6da3",
+      "sourceVertexCount": 18335,
+      "displayVertexCount": 2108,
+      "maxDeviationMeters": 19.995420973,
+      "snapDistancesMeters": [
+        5.295676815,
+        9.853301447
+      ],
+      "bounds": [
+        -104.995423,
+        32.067746,
+        -81.142089,
+        39.78077
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-detroit:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-83.051334,42.333558?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:20.658473Z",
+      "sourceResponseSha256": "87da8d686e4cef6bd2ef78d600eb44d3505bab1ae6269d013b8bacaf933f9907",
+      "sourceResponseBytes": 335264,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-detroit-1db0209ffa6fbd42.response.json.gz",
+      "sourceGeometrySha256": "dc553f2fc7f8e54d81563402ecfae6599507911a651efe2588d2e6b2f71a6904",
+      "sourceVertexCount": 14698,
+      "displayVertexCount": 2012,
+      "maxDeviationMeters": 19.984453743,
+      "snapDistancesMeters": [
+        5.295676815,
+        10.88047523
+      ],
+      "bounds": [
+        -83.51574,
+        32.120948,
+        -80.545319,
+        42.336371
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-houston:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-95.348436,29.741273?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:22.982436Z",
+      "sourceResponseSha256": "afec46f68a67c57b93b259fe4ee7d1a68922470002fec4a4aabb18a36cb5fbc4",
+      "sourceResponseBytes": 232669,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-houston-9bc81394ad9f85ed.response.json.gz",
+      "sourceGeometrySha256": "8cdf114b4ac1d12965311488b4945382d0353b50404f30519401e74cf0dd1699",
+      "sourceVertexCount": 10200,
+      "displayVertexCount": 1080,
+      "maxDeviationMeters": 19.891815354,
+      "snapDistancesMeters": [
+        5.295676815,
+        79.5143669
+      ],
+      "bounds": [
+        -95.34891,
+        29.739295,
+        -81.142089,
+        32.6436
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-indianapolis:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-86.171994,39.751934?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:25.291059Z",
+      "sourceResponseSha256": "d9e77521ee3e40e6cf79aaa16a0ac9336e6b2df788ed06a617dce041271d3294",
+      "sourceResponseBytes": 318176,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-indianapolis-b943554aafaad03a.response.json.gz",
+      "sourceGeometrySha256": "190e71527bca07bcd226091cc8eaafa6dc8f698cfaeafad6b39b07f1dd89b55f",
+      "sourceVertexCount": 13950,
+      "displayVertexCount": 1586,
+      "maxDeviationMeters": 19.999114787,
+      "snapDistancesMeters": [
+        5.295676815,
+        0.7772121827
+      ],
+      "bounds": [
+        -86.171994,
+        32.120948,
+        -80.545348,
+        39.752426
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-kansas-city:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-94.60604,39.109034?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:27.581652Z",
+      "sourceResponseSha256": "cb15e6b802c0aa3bc362f48a80cf6b8884ffacc9b9d3a734f68dbc19303a1a66",
+      "sourceResponseBytes": 294786,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-kansas-city-e13c31a2fd5892c7.response.json.gz",
+      "sourceGeometrySha256": "4be60a1d9654c07d2d910ec82ebc5a960e8045a0b4977b1a664de4affe97bc72",
+      "sourceVertexCount": 12928,
+      "displayVertexCount": 1542,
+      "maxDeviationMeters": 19.983316699,
+      "snapDistancesMeters": [
+        5.295676815,
+        47.32466743
+      ],
+      "bounds": [
+        -94.605822,
+        32.067746,
+        -81.142089,
+        39.109801
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-los-angeles:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-118.231986,34.049219?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:29.961305Z",
+      "sourceResponseSha256": "fe0941ecd29c45a8a81c6af96365e037a1d00eccc6f7960d6fb0689de63167d7",
+      "sourceResponseBytes": 566582,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-los-angeles-dce0574dde761420.response.json.gz",
+      "sourceGeometrySha256": "695c7cd099ddbdae44ce2996bf54bc2e5dd1ebe2849fd1298024c190664da1b4",
+      "sourceVertexCount": 24422,
+      "displayVertexCount": 3229,
+      "maxDeviationMeters": 19.946195263,
+      "snapDistancesMeters": [
+        5.295676815,
+        7.85341174
+      ],
+      "bounds": [
+        -118.232424,
+        32.067746,
+        -81.142089,
+        35.5386
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-memphis:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-90.028777,35.144701?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:32.415566Z",
+      "sourceResponseSha256": "849e6812c804b592f3392057e473220e16f7c527072d51e6e7bebc32733e9a06",
+      "sourceResponseBytes": 166192,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-memphis-e42364145f7416f2.response.json.gz",
+      "sourceGeometrySha256": "5f8bb0d43f34c74da1386b8ce93830a1eaa049459cc64f75da7a939f572f0cef",
+      "sourceVertexCount": 7281,
+      "displayVertexCount": 911,
+      "maxDeviationMeters": 19.891815354,
+      "snapDistancesMeters": [
+        5.295676815,
+        34.20645939
+      ],
+      "bounds": [
+        -90.028731,
+        32.067746,
+        -81.142089,
+        35.145007
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-miami:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-80.226052,25.789557?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:34.773292Z",
+      "sourceResponseSha256": "5486f8eae0bfc4d7107f80388afa841373d81fc3e5bf3948e353ca023abc519c",
+      "sourceResponseBytes": 83755,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-miami-21036fef19881dee.response.json.gz",
+      "sourceGeometrySha256": "f5ee5e8d2e1eb88b4e63ca772a130c478d2f6a229f7828bb11242676d814b7ec",
+      "sourceVertexCount": 3658,
+      "displayVertexCount": 439,
+      "maxDeviationMeters": 19.955770447,
+      "snapDistancesMeters": [
+        5.295676815,
+        2.107295254
+      ],
+      "bounds": [
+        -81.686619,
+        25.789576,
+        -80.128922,
+        32.120948
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-minneapolis:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-93.253732,44.981925?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:36.820896Z",
+      "sourceResponseSha256": "0a594329e030ed6d7e79f2b214582d02b0f50b92fadae8df00438bebbf03ff08",
+      "sourceResponseBytes": 368804,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-minneapolis-400b9322ed45930f.response.json.gz",
+      "sourceGeometrySha256": "b9e0d0213e4f6455842e9f44bf741716fa7d3dc257fd2769ddf72f4e27fce4c1",
+      "sourceVertexCount": 16177,
+      "displayVertexCount": 2041,
+      "maxDeviationMeters": 19.991192998,
+      "snapDistancesMeters": [
+        5.295676815,
+        91.14087564
+      ],
+      "bounds": [
+        -93.254334,
+        32.067746,
+        -81.142089,
+        44.986668
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-nashville:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-86.781931,36.17192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:38.985820Z",
+      "sourceResponseSha256": "ed72a1ef9da312f40dfe4700a08df4d9dabc9ad81b6f265d0d3a6a78313d2f99",
+      "sourceResponseBytes": 130173,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-nashville-5249bf9d0b50f96d.response.json.gz",
+      "sourceGeometrySha256": "69dd69f89cd0fb547ee297e1c625bd180225c9a2ba0abef605df1c2b5bcf4a83",
+      "sourceVertexCount": 5698,
+      "displayVertexCount": 779,
+      "maxDeviationMeters": 19.891815354,
+      "snapDistancesMeters": [
+        5.295676815,
+        31.532639
+      ],
+      "bounds": [
+        -86.781769,
+        32.067746,
+        -81.142089,
+        36.172974
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-new-york:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-73.995718,40.721562?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:41.211387Z",
+      "sourceResponseSha256": "b049c159d0668cac251f43cebf29bd425ad343ec70ac2def314e1221f0c31e2d",
+      "sourceResponseBytes": 272086,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-new-york-18abc2939ac72cbe.response.json.gz",
+      "sourceGeometrySha256": "022c7f506ebb0ee2b43bafd39dcffe82be988ff02b0ba91bd144ddea59b1e4fd",
+      "sourceVertexCount": 11927,
+      "displayVertexCount": 1318,
+      "maxDeviationMeters": 19.964966463,
+      "snapDistancesMeters": [
+        5.295676815,
+        16.29801773
+      ],
+      "bounds": [
+        -81.19416,
+        32.120948,
+        -73.995626,
+        40.739238
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-phoenix:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-112.067365,33.448322?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:43.769553Z",
+      "sourceResponseSha256": "e292703387c8f5c60bd68112ec34fdd1a52bc2ba6d7aa28f9820aaecea0b903e",
+      "sourceResponseBytes": 483611,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-phoenix-21fe43d8aa287742.response.json.gz",
+      "sourceGeometrySha256": "bae713873badd2cbc2708b05d4872604bc27d271de0289e3d1e0d4dc097f415b",
+      "sourceVertexCount": 20878,
+      "displayVertexCount": 2151,
+      "maxDeviationMeters": 19.993279026,
+      "snapDistancesMeters": [
+        5.295676815,
+        9.540249196
+      ],
+      "bounds": [
+        -112.067363,
+        31.035808,
+        -81.142089,
+        33.448236
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-portland:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-122.681936,45.52197?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:46.468677Z",
+      "sourceResponseSha256": "a927b50b201568d5a8e6ce4e8b804642c9d6896cc4a4f34bebc9e4320fa62970",
+      "sourceResponseBytes": 691958,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-portland-93b7224aa9257700.response.json.gz",
+      "sourceGeometrySha256": "0012ee53c843bd2428d61b91a40e56f2001e84e5256585d7595fc56fbfb2fb6b",
+      "sourceVertexCount": 29781,
+      "displayVertexCount": 4156,
+      "maxDeviationMeters": 19.999372417,
+      "snapDistancesMeters": [
+        5.295676815,
+        12.98304859
+      ],
+      "bounds": [
+        -122.682179,
+        32.067746,
+        -81.142089,
+        45.840703
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-sacramento:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-121.471984,38.576967?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:49.372221Z",
+      "sourceResponseSha256": "11e1e8154c809cd071dea440b000336fdb8a8839c7eba18b42da13d093e6cce4",
+      "sourceResponseBytes": 645561,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-sacramento-165309d359f4a646.response.json.gz",
+      "sourceGeometrySha256": "c98292e95769869a8c4aa569043a9e73a500a62198938204b7683d1fe2f34f5f",
+      "sourceVertexCount": 27744,
+      "displayVertexCount": 3677,
+      "maxDeviationMeters": 19.981883207,
+      "snapDistancesMeters": [
+        5.295676815,
+        5.440059853
+      ],
+      "bounds": [
+        -121.474234,
+        32.067746,
+        -81.142089,
+        38.577109
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-salt-lake-city:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-111.931998,40.776962?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:52.170222Z",
+      "sourceResponseSha256": "3e18e947ff52ee9d4ec65b190f221700a84b1cfbdb90c6f2ed901a1f5cbea5c3",
+      "sourceResponseBytes": 507657,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-salt-lake-city-e4a9085b442d7bfc.response.json.gz",
+      "sourceGeometrySha256": "de1ee3bb2ca5aef71cc3ab0dcd194308e4cd2cc437aa9c218c68d9ebef2b29fc",
+      "sourceVertexCount": 22029,
+      "displayVertexCount": 2975,
+      "maxDeviationMeters": 19.999372417,
+      "snapDistancesMeters": [
+        5.295676815,
+        63.74863422
+      ],
+      "bounds": [
+        -111.932483,
+        32.067746,
+        -81.142089,
+        41.789523
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-savannah:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-81.109995,32.021106?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:54.112563Z",
+      "sourceResponseSha256": "067d1eb59ae6e88c421c134b24625e77f760fc62c2c4ddf751a90e8bca782700",
+      "sourceResponseBytes": 7125,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-savannah-c7497df55ab7fbd4.response.json.gz",
+      "sourceGeometrySha256": "e08bdb14f3a3ef9986a725c86c701b50fd160ceaa54fbe94ad5660ee3f23f103",
+      "sourceVertexCount": 295,
+      "displayVertexCount": 26,
+      "maxDeviationMeters": 19.51478016,
+      "snapDistancesMeters": [
+        5.295676815,
+        6.173253202
+      ],
+      "bounds": [
+        -81.149852,
+        32.0208,
+        -81.106001,
+        32.120948
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-seattle:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-122.315322,47.600423?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:56.422001Z",
+      "sourceResponseSha256": "51056af606888b33f57e27bb977fa6d8346a38a9de7442dcaa6eb4cad83eb8a4",
+      "sourceResponseBytes": 744478,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-seattle-6db43ff0b35a2b9a.response.json.gz",
+      "sourceGeometrySha256": "6bdc1da6ac2b9900d95567633e98d6145a2e40f2577451f79a8c2616eb8fa13c",
+      "sourceVertexCount": 32029,
+      "displayVertexCount": 4728,
+      "maxDeviationMeters": 19.995284355,
+      "snapDistancesMeters": [
+        5.295676815,
+        41.91707818
+      ],
+      "bounds": [
+        -122.315326,
+        32.067746,
+        -81.142089,
+        47.714278
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-washington-dc:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-77.011364,38.901495?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:19:59.030725Z",
+      "sourceResponseSha256": "d9a8f288bf6ec5070ebeebf5ddfbeb7e29aa5ec13a3992cebf87eb952a09b366",
+      "sourceResponseBytes": 170462,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-city-market-washington-dc-dced9c4fbabeb125.response.json.gz",
+      "sourceGeometrySha256": "800d900fd9b1391257d5a9c0374367ec12d52371af1d14d8d8e58fbeaed8e521",
+      "sourceVertexCount": 7466,
+      "displayVertexCount": 922,
+      "maxDeviationMeters": 19.964966463,
+      "snapDistancesMeters": [
+        5.295676815,
+        9.972544877
+      ],
+      "bounds": [
+        -81.19416,
+        32.120948,
+        -77.011479,
+        38.901495
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:atlanta-moreland:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-84.76771,33.28679?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:00.913892Z",
+      "sourceResponseSha256": "4b0989bb227275d73cc0b1db368696a168b00ac64dafa0132768a02c3c06ed0e",
+      "sourceResponseBytes": 70414,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-atlanta-moreland-6e6f1c6cfbc97be7.response.json.gz",
+      "sourceGeometrySha256": "7685fcb9e8755769cafcf68da1ea39b5e2230a382802ab891cc3f1b319dc1595",
+      "sourceVertexCount": 3073,
+      "displayVertexCount": 319,
+      "maxDeviationMeters": 19.891815354,
+      "snapDistancesMeters": [
+        5.295676815,
+        2.287532666
+      ],
+      "bounds": [
+        -84.780837,
+        32.067746,
+        -81.142089,
+        33.341499
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:chicago-franklin-park:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.889390234878,41.93996313945?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:03.049589Z",
+      "sourceResponseSha256": "ef0c3d118f91358e4d11e7f24cf0123bf8fd84b3b4b28f574618d08b4d8193f7",
+      "sourceResponseBytes": 369947,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-chicago-franklin-park-7c55d4360c1f0faa.response.json.gz",
+      "sourceGeometrySha256": "831ba7a423b5cdb57af7de3a665a07a0c76f30a97021b9305b70d76311453362",
+      "sourceVertexCount": 16222,
+      "displayVertexCount": 1879,
+      "maxDeviationMeters": 19.999114787,
+      "snapDistancesMeters": [
+        5.295676815,
+        7.779009094
+      ],
+      "bounds": [
+        -87.919875,
+        32.120948,
+        -80.545348,
+        41.947579
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:dallas-lewisville:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-97.015304075231,32.995092981632?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:05.394078Z",
+      "sourceResponseSha256": "a66e7a15842e95e36a98e6ebaef6c120d44e6b5031db14dcff7c81f59b3b12ae",
+      "sourceResponseBytes": 263500,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-dallas-lewisville-154c1a22ded60469.response.json.gz",
+      "sourceGeometrySha256": "d884a4ab657a501fae43b22aeaa7eb4b7230af368af9b2657e0535bd8fbbb38b",
+      "sourceVertexCount": 11550,
+      "displayVertexCount": 1270,
+      "maxDeviationMeters": 19.993279026,
+      "snapDistancesMeters": [
+        5.295676815,
+        0.7151074203
+      ],
+      "bounds": [
+        -97.01531,
+        32.067746,
+        -81.142089,
+        32.999522
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:los-angeles-mckinley:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-118.24368,34.05223?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:07.805821Z",
+      "sourceResponseSha256": "3b49462bbe1e6d2e136d9d90c1c992b9d6d7a5493b2c9887ff4d61d35e856c70",
+      "sourceResponseBytes": 566713,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-los-angeles-mckinley-349ceee7db31cb88.response.json.gz",
+      "sourceGeometrySha256": "815224025c3987e703d1c62496427decc29138d4d688f442b2347b45f84e6d7e",
+      "sourceVertexCount": 24428,
+      "displayVertexCount": 3228,
+      "maxDeviationMeters": 19.946195263,
+      "snapDistancesMeters": [
+        5.295676815,
+        15.87358126
+      ],
+      "bounds": [
+        -118.244473,
+        32.067746,
+        -81.142089,
+        35.5386
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:san-bernardino:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-117.223505458202,34.106652020226?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:10.458784Z",
+      "sourceResponseSha256": "324c2dfbe746777a0518a5b8b72abaf1a740562bfc05991d9e3dc5ef9fbb8659",
+      "sourceResponseBytes": 551001,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-san-bernardino-9ece165078a014c1.response.json.gz",
+      "sourceGeometrySha256": "d39a66ef3b013744bd43c32a7e3c93131d694c3a1eb92447449e4144a12a5401",
+      "sourceVertexCount": 23767,
+      "displayVertexCount": 3137,
+      "maxDeviationMeters": 19.946195263,
+      "snapDistancesMeters": [
+        5.295676815,
+        5.660164688
+      ],
+      "bounds": [
+        -117.482453,
+        32.067746,
+        -81.142089,
+        35.5386
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:new-jersey-phillipsburg:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-75.19018,40.69371?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:12.975851Z",
+      "sourceResponseSha256": "acf03dfa21794a447c772f3ac3582b908bd153f28b81bd36107c0748da0f1b15",
+      "sourceResponseBytes": 269462,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-new-jersey-phillipsburg-70fd4ff14d350478.response.json.gz",
+      "sourceGeometrySha256": "230dc7203611343b5143783be40b88b35e680b2484fd366e82173cccbe06a2ed",
+      "sourceVertexCount": 11814,
+      "displayVertexCount": 1414,
+      "maxDeviationMeters": 19.966679198,
+      "snapDistancesMeters": [
+        5.295676815,
+        28.14200662
+      ],
+      "bounds": [
+        -81.19416,
+        32.120948,
+        -75.190381,
+        40.693912
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:pleasant-prairie:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.91323539397,42.541941024611?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:15.291984Z",
+      "sourceResponseSha256": "1a2b9ccf628fbfd5fba35c8c9c25987f624ba1549821f52c1bed9cbc399659ca",
+      "sourceResponseBytes": 397230,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-pleasant-prairie-7212496a65d15008.response.json.gz",
+      "sourceGeometrySha256": "07db94a19389da2c13bbafa929c5f1f3225b138309811346f184d2dfe65e6990",
+      "sourceVertexCount": 17420,
+      "displayVertexCount": 1977,
+      "maxDeviationMeters": 19.999114787,
+      "snapDistancesMeters": [
+        5.295676815,
+        7.560111938
+      ],
+      "bounds": [
+        -87.951596,
+        32.120948,
+        -80.545348,
+        42.54194
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:chicago-des-plaines:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.8834,42.03336?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:17.779324Z",
+      "sourceResponseSha256": "f77f56824d0e86f5502d00f1e6d2d39523bcc1ba3ad88ceeb8f91b0e2db2fd0e",
+      "sourceResponseBytes": 385656,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-chicago-des-plaines-2703f5ec6d756d49.response.json.gz",
+      "sourceGeometrySha256": "b1f3e58a981a103e58712f55b1bb260fe0d9e7316963cc14f90c7e2857d8c1db",
+      "sourceVertexCount": 16910,
+      "displayVertexCount": 1896,
+      "maxDeviationMeters": 19.999114787,
+      "snapDistancesMeters": [
+        5.295676815,
+        9.898046458
+      ],
+      "bounds": [
+        -87.883406,
+        32.120948,
+        -80.545348,
+        42.033531
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:chicago-northlake-sortation:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-87.89562,41.91725?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:20.213429Z",
+      "sourceResponseSha256": "7466f03dfe7bf0db2a9f8727b78fe498450fe32f38c3dfad8e5ed01c75352520",
+      "sourceResponseBytes": 370299,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-chicago-northlake-sortation-75f35e2da2c760c2.response.json.gz",
+      "sourceGeometrySha256": "150bfc9613dbc1bb2b12ef186d7116ada8bada7f91f05a804ecde53c56efe7bf",
+      "sourceVertexCount": 16237,
+      "displayVertexCount": 1882,
+      "maxDeviationMeters": 19.999114787,
+      "snapDistancesMeters": [
+        5.295676815,
+        46.77367089
+      ],
+      "bounds": [
+        -87.921587,
+        32.120948,
+        -80.545348,
+        41.916829
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:perris-replenishment:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-117.260982214126,33.848282396778?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:22.766480Z",
+      "sourceResponseSha256": "c4422621cef8035c49b05068bbb5069a716c853d3f9729f192db38944d4785b4",
+      "sourceResponseBytes": 554310,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-perris-replenishment-e21b1a9890bd77f2.response.json.gz",
+      "sourceGeometrySha256": "00044db8c11b543f307804777419831bbe7dc101e4c2653da03d563ff4e2cb58",
+      "sourceVertexCount": 23907,
+      "displayVertexCount": 3195,
+      "maxDeviationMeters": 19.979630867,
+      "snapDistancesMeters": [
+        5.295676815,
+        1.002556241
+      ],
+      "bounds": [
+        -117.482453,
+        32.067746,
+        -81.142089,
+        35.5386
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:fontana-custom-goods:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-117.508104948352,34.070010650497?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:25.365991Z",
+      "sourceResponseSha256": "61e1fc3b88d169bbd3d7210830d6d12cebe9d6f1408687c018be81a3305514bc",
+      "sourceResponseBytes": 550549,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-fontana-custom-goods-6c6ee595092aa223.response.json.gz",
+      "sourceGeometrySha256": "e8228f2675ece980d249ca811f789ccc2b977957a6b4dd3d1de8fe260d6228a9",
+      "sourceVertexCount": 23747,
+      "displayVertexCount": 3146,
+      "maxDeviationMeters": 19.946195263,
+      "snapDistancesMeters": [
+        5.295676815,
+        3.118184624
+      ],
+      "bounds": [
+        -117.524195,
+        32.067746,
+        -81.142089,
+        35.5386
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:springfield-gardens-amazon-prep:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-73.76221,40.66312?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:28.002216Z",
+      "sourceResponseSha256": "50d261d906db29af3ae25e0f2b488472b9ddc554280e308ab9825fcc139bbd99",
+      "sourceResponseBytes": 288750,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-springfield-gardens-amazon-prep-9f69c418243ef00f.response.json.gz",
+      "sourceGeometrySha256": "a463c5a484a18a818049d3040e7a2170a3d1c13e44f95dab04227888cf5a34cd",
+      "sourceVertexCount": 12659,
+      "displayVertexCount": 1395,
+      "maxDeviationMeters": 19.964966463,
+      "snapDistancesMeters": [
+        5.295676815,
+        14.92932459
+      ],
+      "bounds": [
+        -81.19416,
+        32.120948,
+        -73.761739,
+        40.667418
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:north-bergen-amazon-prep:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-74.01208,40.80427?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:30.218233Z",
+      "sourceResponseSha256": "a221c7a296ac80001a3c4f30bcf6f24560596a2aa483ea974a2365c9a0466c51",
+      "sourceResponseBytes": 275453,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-north-bergen-amazon-prep-e8bbfb9158cf03f1.response.json.gz",
+      "sourceGeometrySha256": "72d18904fd524762046a699368df56ba45f38c298cf9fc72b790e323a80e54ba",
+      "sourceVertexCount": 12076,
+      "displayVertexCount": 1321,
+      "maxDeviationMeters": 19.964966463,
+      "snapDistancesMeters": [
+        5.295676815,
+        30.39243554
+      ],
+      "bounds": [
+        -81.19416,
+        32.120948,
+        -74.012269,
+        40.806151
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:edison-amazon-prep:sav",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-81.149797926411,32.120960958979;-74.4121,40.51872?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:32.537018Z",
+      "sourceResponseSha256": "4758da978a0823c9c9c65da4cdf9b78c988e2e8096c5cbd44d7328881fcefdad",
+      "sourceResponseBytes": 256133,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/sav-warehouse-edison-amazon-prep-609f6f6bdcf65cf2.response.json.gz",
+      "sourceGeometrySha256": "42e10b24415f05add1b39911f089a2b5266b41f60e843f47329ca2182683da91",
+      "sourceVertexCount": 11227,
+      "displayVertexCount": 1275,
+      "maxDeviationMeters": 19.964966463,
+      "snapDistancesMeters": [
+        5.295676815,
+        34.33518963
+      ],
+      "bounds": [
+        -81.19416,
+        32.120948,
+        -74.398669,
+        40.518758
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-atlanta:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-84.367642,33.739457?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:34.912851Z",
+      "sourceResponseSha256": "384117a864c63a4461dfe25621449a1ced6a70e43202609c00f27ad19cf164d8",
+      "sourceResponseBytes": 323836,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-atlanta-187de617d4819ea8.response.json.gz",
+      "sourceGeometrySha256": "c702ea189e1f41b565382d635618af1944b44e86bc7a1be1f1466c6eec0419cd",
+      "sourceVertexCount": 14202,
+      "displayVertexCount": 1539,
+      "maxDeviationMeters": 19.98618212,
+      "snapDistancesMeters": [
+        6.133124811,
+        21.13398519
+      ],
+      "bounds": [
+        -84.393689,
+        33.73946,
+        -74.157758,
+        40.685724
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-boston:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-71.07196,42.331906?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:37.162277Z",
+      "sourceResponseSha256": "3bdade9f03510e521f8e4b7b9a80ae68cf2fa512c4897c6f95d3bd512ea30ce2",
+      "sourceResponseBytes": 183499,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-boston-51ea87855d73e9ef.response.json.gz",
+      "sourceGeometrySha256": "24dae46c2fbc0ffa41aa45872e6e58f96d6a2f920b2e30083889eefacac73ab3",
+      "sourceVertexCount": 8040,
+      "displayVertexCount": 585,
+      "maxDeviationMeters": 19.870000347,
+      "snapDistancesMeters": [
+        6.133124811,
+        3.197477944
+      ],
+      "bounds": [
+        -74.165991,
+        40.685724,
+        -71.071702,
+        42.358271
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-charlotte:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-80.831984,35.20694?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:39.436050Z",
+      "sourceResponseSha256": "231a0b2b97843fbada2b579ad8f304ff5c7f44b6774c91b31aba922f16e4dc87",
+      "sourceResponseBytes": 252063,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-charlotte-b9fd453c39cacdcc.response.json.gz",
+      "sourceGeometrySha256": "f9f1d26e34ba47d641dfb6612d0ee01bb4fd08ef8718b0494f178e8fef7b6a04",
+      "sourceVertexCount": 11052,
+      "displayVertexCount": 1156,
+      "maxDeviationMeters": 19.98618212,
+      "snapDistancesMeters": [
+        6.133124811,
+        32.75532882
+      ],
+      "bounds": [
+        -80.832121,
+        35.206589,
+        -74.157758,
+        40.685724
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-chicago:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.635237,41.847961?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:41.675832Z",
+      "sourceResponseSha256": "4d29bdb3ec80f0399e9874bf50677b48330e673d5527d062c1f92e9e5468e640",
+      "sourceResponseBytes": 280900,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-chicago-6c44a40e207aee56.response.json.gz",
+      "sourceGeometrySha256": "70963785620eade9a5b1bbe5f5f60d97d6dd56132c98cd5bb47b20a7286b4619",
+      "sourceVertexCount": 12312,
+      "displayVertexCount": 1677,
+      "maxDeviationMeters": 19.958322328,
+      "snapDistancesMeters": [
+        6.133124811,
+        11.87101414
+      ],
+      "bounds": [
+        -87.635177,
+        40.685724,
+        -74.147024,
+        41.848483
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-columbus:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-82.991956,39.98192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:44.037889Z",
+      "sourceResponseSha256": "23395b3fc3175ab728c368a37ee3bafe672a6b9af05e95ffe9fa354e90418f09",
+      "sourceResponseBytes": 216375,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-columbus-2641dd0ccb3aa861.response.json.gz",
+      "sourceGeometrySha256": "c12fee038e1420790300f606281aa2935adccf0d949169ab42dd7bb38734f41b",
+      "sourceVertexCount": 9486,
+      "displayVertexCount": 1266,
+      "maxDeviationMeters": 19.926626824,
+      "snapDistancesMeters": [
+        6.133124811,
+        2.000439528
+      ],
+      "bounds": [
+        -82.991957,
+        39.931339,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-dallas:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-96.794687,32.771958?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:46.426848Z",
+      "sourceResponseSha256": "2d0b4105507150a52a94d7b023cd8c5cad989ff0b467a098cb09cba6904a6a3d",
+      "sourceResponseBytes": 470227,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-dallas-8cb0965d0946b2ab.response.json.gz",
+      "sourceGeometrySha256": "c79331c6d82adbf60d4f9d6ff6444d6e9930dfca69556c5139435982069e0af6",
+      "sourceVertexCount": 20626,
+      "displayVertexCount": 2513,
+      "maxDeviationMeters": 19.97603275,
+      "snapDistancesMeters": [
+        6.133124811,
+        32.92178647
+      ],
+      "bounds": [
+        -96.794761,
+        32.772149,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-denver:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-104.985962,39.741134?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:49.076326Z",
+      "sourceResponseSha256": "aa9e16440ebe28cc184d4c3fd45342ffee1f9a30111f281efc20242d4b75d668",
+      "sourceResponseBytes": 485475,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-denver-a1082b5491732658.response.json.gz",
+      "sourceGeometrySha256": "626778323a0b396083009210c6c537250ce86b7a98c59db3d1be829a65923d9d",
+      "sourceVertexCount": 21184,
+      "displayVertexCount": 2679,
+      "maxDeviationMeters": 19.967507505,
+      "snapDistancesMeters": [
+        6.133124811,
+        9.853301447
+      ],
+      "bounds": [
+        -104.995428,
+        39.740119,
+        -74.147024,
+        41.756919
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-detroit:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-83.051334,42.333558?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:51.482201Z",
+      "sourceResponseSha256": "fa781d378dc7e5d79f4e9452dd777ffee4688d853ddd538995d3afc2e0ac431e",
+      "sourceResponseBytes": 236851,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-detroit-9e0ad58c73bfacfa.response.json.gz",
+      "sourceGeometrySha256": "482c43534aecf74f2ce06677933525c0300e9a3ae2cf352d2c9c2e1ad4e7ffbf",
+      "sourceVertexCount": 10378,
+      "displayVertexCount": 1390,
+      "maxDeviationMeters": 19.982524964,
+      "snapDistancesMeters": [
+        6.133124811,
+        10.88047523
+      ],
+      "bounds": [
+        -83.51575,
+        40.685724,
+        -74.147024,
+        42.336371
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-houston:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-95.348436,29.741273?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:53.855793Z",
+      "sourceResponseSha256": "b95f00e82687d2442eda45d56a76e02bae91fb2fbd0b28c629d3e57c675fabb9",
+      "sourceResponseBytes": 500637,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-houston-85029b934442df9c.response.json.gz",
+      "sourceGeometrySha256": "c4861c2864ca1efb6a074905e5c62ecadd7946ebd4debf1744aef0b587076d9e",
+      "sourceVertexCount": 21962,
+      "displayVertexCount": 2503,
+      "maxDeviationMeters": 19.959371789,
+      "snapDistancesMeters": [
+        6.133124811,
+        79.5143669
+      ],
+      "bounds": [
+        -95.34891,
+        29.739295,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-indianapolis:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-86.171994,39.751934?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:56.301684Z",
+      "sourceResponseSha256": "6e51d1e8f99fcfeb520693b67911975d20a7aafcffe659dee0326ff915e205c6",
+      "sourceResponseBytes": 260662,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-indianapolis-009352e8d0ef4c34.response.json.gz",
+      "sourceGeometrySha256": "bb8c2ed9b15d5797c15165d1890cff95dfff48be50f423a7bbd660a12d48496f",
+      "sourceVertexCount": 11431,
+      "displayVertexCount": 1467,
+      "maxDeviationMeters": 19.933852876,
+      "snapDistancesMeters": [
+        6.133124811,
+        0.7772121827
+      ],
+      "bounds": [
+        -86.171994,
+        39.75154,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-kansas-city:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-94.60604,39.109034?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:20:58.614369Z",
+      "sourceResponseSha256": "95c0f2464b2e05708ba40e85ac2ec50f9e5b25be330366fe3de0b6899ecccef0",
+      "sourceResponseBytes": 396007,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-kansas-city-5727f05f28343c4c.response.json.gz",
+      "sourceGeometrySha256": "f09e56cd5729d5c517ae9eca8adac4261f4a67d254cf68335979196c7d0c5f08",
+      "sourceVertexCount": 17374,
+      "displayVertexCount": 2059,
+      "maxDeviationMeters": 19.983316699,
+      "snapDistancesMeters": [
+        6.133124811,
+        47.32466743
+      ],
+      "bounds": [
+        -94.605822,
+        38.750365,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-los-angeles:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-118.231986,34.049219?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:01.182763Z",
+      "sourceResponseSha256": "8904221be0ffb1ab06e1c9428b88bc11f449b81ea3093a03731da6672a167ad5",
+      "sourceResponseBytes": 799085,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-los-angeles-ea3f5effea35f613.response.json.gz",
+      "sourceGeometrySha256": "82e4f63d98f65a21a7f03b7135f9f9b170e49f36ae0d5c7947f53785ed10c2a5",
+      "sourceVertexCount": 34373,
+      "displayVertexCount": 4792,
+      "maxDeviationMeters": 19.995979078,
+      "snapDistancesMeters": [
+        6.133124811,
+        7.85341174
+      ],
+      "bounds": [
+        -118.232424,
+        34.04916,
+        -74.147024,
+        41.756919
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-memphis:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-90.028777,35.144701?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:03.946352Z",
+      "sourceResponseSha256": "14f234b6ac47606afb52f31254139e75421dfd164970a723ac1649d9ef5c40da",
+      "sourceResponseBytes": 375812,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-memphis-b11ab506caa82864.response.json.gz",
+      "sourceGeometrySha256": "9f0869f67c76cf482e55853fff7c0019c9e00618fa336bf23612f36afdbf9778",
+      "sourceVertexCount": 16482,
+      "displayVertexCount": 2002,
+      "maxDeviationMeters": 19.97603275,
+      "snapDistancesMeters": [
+        6.133124811,
+        34.20645939
+      ],
+      "bounds": [
+        -90.03004,
+        35.140796,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-miami:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-80.226052,25.789557?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:06.326303Z",
+      "sourceResponseSha256": "62f727413dc2ba44bd06ae3719a589f50346afeaff6f1f085a364340a34644d5",
+      "sourceResponseBytes": 339244,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-miami-82e27ce194824c26.response.json.gz",
+      "sourceGeometrySha256": "f954393cb2a4263ea28743aedca65f940b6f856d4aa4753ae9dfcaedf8466282",
+      "sourceVertexCount": 14877,
+      "displayVertexCount": 1693,
+      "maxDeviationMeters": 19.98618212,
+      "snapDistancesMeters": [
+        6.133124811,
+        2.107295254
+      ],
+      "bounds": [
+        -81.686619,
+        25.789576,
+        -74.157758,
+        40.685724
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-minneapolis:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-93.253732,44.981925?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:08.755368Z",
+      "sourceResponseSha256": "86e2d005fe4d2074f4e0d03fc7954a8c57af838be8ab86f4e20d82ffd0ca92c1",
+      "sourceResponseBytes": 404341,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-minneapolis-10b90bff8167ab19.response.json.gz",
+      "sourceGeometrySha256": "a720ba217ad3584a76112192238f34dfbec2042574e2daed4837420f10b3a7ab",
+      "sourceVertexCount": 17730,
+      "displayVertexCount": 2319,
+      "maxDeviationMeters": 19.991192998,
+      "snapDistancesMeters": [
+        6.133124811,
+        91.14087564
+      ],
+      "bounds": [
+        -93.254334,
+        40.685724,
+        -74.147024,
+        44.986668
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-nashville:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-86.781931,36.17192?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:11.165793Z",
+      "sourceResponseSha256": "00818cd480d88a13079c7c73ffd1f50f65629a8d83461a87b237da4abfd4e9dd",
+      "sourceResponseBytes": 331279,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-nashville-86ab993fa4a7bda3.response.json.gz",
+      "sourceGeometrySha256": "2e7f7480492c230f451cc45beadd5df7d18482faa8b009bc35d57e7a72cd248a",
+      "sourceVertexCount": 14527,
+      "displayVertexCount": 1737,
+      "maxDeviationMeters": 19.990200142,
+      "snapDistancesMeters": [
+        6.133124811,
+        31.532639
+      ],
+      "bounds": [
+        -86.781769,
+        35.860384,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-new-york:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-73.995718,40.721562?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:13.126302Z",
+      "sourceResponseSha256": "868eda97b4128cd04ab955c99e75600fe978d1c888602d471faa40d6c0731fca",
+      "sourceResponseBytes": 14119,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-new-york-6f3c5c4ade5ebf42.response.json.gz",
+      "sourceGeometrySha256": "1673aa023aec3546da969c7c1cfb956d271012c646069ba55f5f3845385aebd5",
+      "sourceVertexCount": 601,
+      "displayVertexCount": 44,
+      "maxDeviationMeters": 18.555125988,
+      "snapDistancesMeters": [
+        6.133124811,
+        16.29801773
+      ],
+      "bounds": [
+        -74.162649,
+        40.685724,
+        -73.995626,
+        40.739225
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-phoenix:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-112.067365,33.448322?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:15.290943Z",
+      "sourceResponseSha256": "f951fe0ef1f10e0232ce803e2930a618625bf334223bbb0d0cf40f9f3eea78cc",
+      "sourceResponseBytes": 732356,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-phoenix-716a082964611101.response.json.gz",
+      "sourceGeometrySha256": "806850950a19fa8cd00893d7e40db14833e5825ce53b662072d59b4de8437e66",
+      "sourceVertexCount": 31709,
+      "displayVertexCount": 3762,
+      "maxDeviationMeters": 19.999655886,
+      "snapDistancesMeters": [
+        6.133124811,
+        9.540249196
+      ],
+      "bounds": [
+        -112.067363,
+        33.433602,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-portland:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-122.681936,45.52197?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:18.191973Z",
+      "sourceResponseSha256": "ff86cdb288ae1142f197870bc6b1ec0682c864e58c9c42f45fbd6578e11947e2",
+      "sourceResponseBytes": 744984,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-portland-ffe1d801df9483e6.response.json.gz",
+      "sourceGeometrySha256": "599ba15eb1b012705b3437f5a2b984e17a754f3b3be63669c51c8f8b6008d074",
+      "sourceVertexCount": 32101,
+      "displayVertexCount": 4642,
+      "maxDeviationMeters": 19.999372417,
+      "snapDistancesMeters": [
+        6.133124811,
+        12.98304859
+      ],
+      "bounds": [
+        -122.682179,
+        40.669417,
+        -74.147024,
+        45.840703
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-sacramento:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-121.471984,38.576967?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:21.154575Z",
+      "sourceResponseSha256": "af7a48874c927a821ba176be41dfd14c9ae20532ebb627ed518594023e85e2aa",
+      "sourceResponseBytes": 746706,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-sacramento-fc52bbe7a5e87dfe.response.json.gz",
+      "sourceGeometrySha256": "72ddbeacb7f17b207b36c3938eb7add76350e347cd8836bb3dbf7274891599d4",
+      "sourceVertexCount": 32169,
+      "displayVertexCount": 4454,
+      "maxDeviationMeters": 19.999372417,
+      "snapDistancesMeters": [
+        6.133124811,
+        5.440059853
+      ],
+      "bounds": [
+        -121.472298,
+        38.577016,
+        -74.147024,
+        41.789523
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-salt-lake-city:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-111.931998,40.776962?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:24.560387Z",
+      "sourceResponseSha256": "6b765817cca5eacf39b9391702875771c9c02c5fc5e98dc7837a31331ec3b909",
+      "sourceResponseBytes": 560683,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-salt-lake-city-81d5ce3f0b8ca1ed.response.json.gz",
+      "sourceGeometrySha256": "5177899936801868a7dcbb53dd12c69a95410acf82630fa40c7e80a37acd5035",
+      "sourceVertexCount": 24349,
+      "displayVertexCount": 3461,
+      "maxDeviationMeters": 19.999372417,
+      "snapDistancesMeters": [
+        6.133124811,
+        63.74863422
+      ],
+      "bounds": [
+        -111.932483,
+        40.669417,
+        -74.147024,
+        41.789523
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-savannah:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-81.109995,32.021106?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:27.063943Z",
+      "sourceResponseSha256": "b062e23b63ba86b8834a761689e955108d6ab66d64f8e962a8dca5ad36312763",
+      "sourceResponseBytes": 271894,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-savannah-ddd891d6e04ae901.response.json.gz",
+      "sourceGeometrySha256": "d766efa2f80a9b33841f67df9551d29517d578bf899ec498eb1b2774174e5099",
+      "sourceVertexCount": 11920,
+      "displayVertexCount": 1304,
+      "maxDeviationMeters": 19.98618212,
+      "snapDistancesMeters": [
+        6.133124811,
+        6.173253202
+      ],
+      "bounds": [
+        -81.11526,
+        32.0208,
+        -74.157758,
+        40.685724
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-seattle:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-122.315322,47.600423?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:29.573986Z",
+      "sourceResponseSha256": "1ae46ac18ba3a0231fcdbb3920781d8bb62349ebf696253cd8cdc545e5e47895",
+      "sourceResponseBytes": 851260,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-seattle-749dac1daec26a52.response.json.gz",
+      "sourceGeometrySha256": "c63e326d6c4077d5e692a51feb96594139310c490e14df570d709a9cea6803ef",
+      "sourceVertexCount": 36696,
+      "displayVertexCount": 5440,
+      "maxDeviationMeters": 19.999865776,
+      "snapDistancesMeters": [
+        6.133124811,
+        41.91707818
+      ],
+      "bounds": [
+        -122.315326,
+        40.685724,
+        -74.147024,
+        47.714278
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:city:market-washington-dc:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-77.011364,38.901495?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:32.230646Z",
+      "sourceResponseSha256": "e8924f9bc346978c6d015be8d4e49bdb4e51dbaa7fae3f1372c641e2161ba61d",
+      "sourceResponseBytes": 96481,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-city-market-washington-dc-0048245b72ffd200.response.json.gz",
+      "sourceGeometrySha256": "da7a31bcf061e21fffa887c59a70e6cdd6ab554f397646655c1b12d4d2b72a28",
+      "sourceVertexCount": 4220,
+      "displayVertexCount": 380,
+      "maxDeviationMeters": 19.632977126,
+      "snapDistancesMeters": [
+        6.133124811,
+        9.972544877
+      ],
+      "bounds": [
+        -77.012166,
+        38.901241,
+        -74.157758,
+        40.685724
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:atlanta-moreland:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-84.76771,33.28679?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:34.315390Z",
+      "sourceResponseSha256": "0fe7525056f515ecb4e75cd243c9aacc50dc07276ae9a7c780cfe76cf9981bc8",
+      "sourceResponseBytes": 340049,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-atlanta-moreland-75ae8ef23d81a722.response.json.gz",
+      "sourceGeometrySha256": "1aa005e2268b8bc37f4be267419d87ffb8ad8852f56080fda023fc28ba50f96e",
+      "sourceVertexCount": 14911,
+      "displayVertexCount": 1623,
+      "maxDeviationMeters": 19.98618212,
+      "snapDistancesMeters": [
+        6.133124811,
+        2.287532666
+      ],
+      "bounds": [
+        -84.778298,
+        33.28677,
+        -74.157758,
+        40.685724
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:chicago-franklin-park:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.889390234878,41.93996313945?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:36.619492Z",
+      "sourceResponseSha256": "ae5954f65a4c8592d5696a48e47844f99a210e06eb31bc8af03971a09c533057",
+      "sourceResponseBytes": 291852,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-chicago-franklin-park-96cc0219a60f577c.response.json.gz",
+      "sourceGeometrySha256": "d43c2b52f663807192daa3cf72c155a1723a6df6f8d0a423727261390eb5f8a3",
+      "sourceVertexCount": 12792,
+      "displayVertexCount": 1705,
+      "maxDeviationMeters": 19.958322328,
+      "snapDistancesMeters": [
+        6.133124811,
+        7.779009094
+      ],
+      "bounds": [
+        -87.889393,
+        40.685724,
+        -74.147024,
+        41.940613
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:dallas-lewisville:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-97.015304075231,32.995092981632?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:39.048334Z",
+      "sourceResponseSha256": "5cd808960036744538578cc55fc586af48b1d5cfaaec42feac1e234351638b8a",
+      "sourceResponseBytes": 483492,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-dallas-lewisville-8760f70902912885.response.json.gz",
+      "sourceGeometrySha256": "6904f5c0cd62baee82f24b9d5e1bce542fd937ea7d0483db6e4578eb45276cc4",
+      "sourceVertexCount": 21206,
+      "displayVertexCount": 2550,
+      "maxDeviationMeters": 19.97603275,
+      "snapDistancesMeters": [
+        6.133124811,
+        0.7151074203
+      ],
+      "bounds": [
+        -97.01531,
+        32.985906,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:los-angeles-mckinley:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-118.24368,34.05223?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:41.719396Z",
+      "sourceResponseSha256": "3d492ed1f921cabcc0850146dff286a682ca2275ac7b7a6e4187f46b9e22a885",
+      "sourceResponseBytes": 799216,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-los-angeles-mckinley-b3a8ca4bbdf0e46a.response.json.gz",
+      "sourceGeometrySha256": "2214c6a84ec67cbc62e9552673f01b70dcd5afe48ef29695f9ed32b5b9c1feb2",
+      "sourceVertexCount": 34379,
+      "displayVertexCount": 4791,
+      "maxDeviationMeters": 19.995979078,
+      "snapDistancesMeters": [
+        6.133124811,
+        15.87358126
+      ],
+      "bounds": [
+        -118.244473,
+        34.05234,
+        -74.147024,
+        41.756919
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:san-bernardino:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-117.223505458202,34.106652020226?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:44.636069Z",
+      "sourceResponseSha256": "3c768af2f8fd016b9e2e442fd87ab07170eca6ac7e1bb8625ca7e8cfc44a2494",
+      "sourceResponseBytes": 783504,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-san-bernardino-2e780a6faa547c2b.response.json.gz",
+      "sourceGeometrySha256": "991b0c081f3a6c1ddec41a18a67a8e4d9ada34f6329784752b88d1d6a0635e1e",
+      "sourceVertexCount": 33718,
+      "displayVertexCount": 4702,
+      "maxDeviationMeters": 19.995979078,
+      "snapDistancesMeters": [
+        6.133124811,
+        5.660164688
+      ],
+      "bounds": [
+        -117.482453,
+        34.106703,
+        -74.147024,
+        41.756919
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:new-jersey-phillipsburg:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-75.19018,40.69371?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:47.123492Z",
+      "sourceResponseSha256": "345341b72d6b3ff0394f8fd2d98f2281d1676c13a35d4736abd092079d6ff66b",
+      "sourceResponseBytes": 40178,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-new-jersey-phillipsburg-d1b6beff1a3058d2.response.json.gz",
+      "sourceGeometrySha256": "7d1ee43bace1499d101528f047ea62dc79a9bc29cf4f90ab1200e52f8d754495",
+      "sourceVertexCount": 1746,
+      "displayVertexCount": 181,
+      "maxDeviationMeters": 19.843399285,
+      "snapDistancesMeters": [
+        6.133124811,
+        28.14200662
+      ],
+      "bounds": [
+        -75.19263,
+        40.631443,
+        -74.147029,
+        40.716654
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:pleasant-prairie:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.91323539397,42.541941024611?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:50.001378Z",
+      "sourceResponseSha256": "05a81de053aa4e78155219b8b8fb42446c1dc569a36584c9bc522bd880e5f2f4",
+      "sourceResponseBytes": 310806,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-pleasant-prairie-b2c61f219e6ba77b.response.json.gz",
+      "sourceGeometrySha256": "cba03cad4bc62806183c28afead61c6a77cc364640539bb89f35ca9735a8df64",
+      "sourceVertexCount": 13625,
+      "displayVertexCount": 1810,
+      "maxDeviationMeters": 19.958322328,
+      "snapDistancesMeters": [
+        6.133124811,
+        7.560111938
+      ],
+      "bounds": [
+        -87.951596,
+        40.685724,
+        -74.147024,
+        42.54194
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:chicago-des-plaines:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.8834,42.03336?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:52.303219Z",
+      "sourceResponseSha256": "909143628221d38131ac1775efa8553a587a9f87e43ffedf1f9d878ff5bcb5fc",
+      "sourceResponseBytes": 299228,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-chicago-des-plaines-a9232a75cf8c206e.response.json.gz",
+      "sourceGeometrySha256": "ccc81159d5859c5bb278fa638a5906154adffb97e091f06d7c0a0e254d6cb5a9",
+      "sourceVertexCount": 13115,
+      "displayVertexCount": 1727,
+      "maxDeviationMeters": 19.958322328,
+      "snapDistancesMeters": [
+        6.133124811,
+        9.898046458
+      ],
+      "bounds": [
+        -87.883406,
+        40.685724,
+        -74.147024,
+        42.033531
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:chicago-northlake-sortation:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-87.89562,41.91725?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:54.634458Z",
+      "sourceResponseSha256": "0454b71730c64724c9ac2273c78c5226279055cfe8bc34dd29eb4746a1f54150",
+      "sourceResponseBytes": 291056,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-chicago-northlake-sortation-4bee6d7b1d01d648.response.json.gz",
+      "sourceGeometrySha256": "b79958580eddb041ad3afc2861faf64b7ccf94c8d4af0c2f507c13efa04631f1",
+      "sourceVertexCount": 12757,
+      "displayVertexCount": 1708,
+      "maxDeviationMeters": 19.958322328,
+      "snapDistancesMeters": [
+        6.133124811,
+        46.77367089
+      ],
+      "bounds": [
+        -87.895607,
+        40.685724,
+        -74.147024,
+        41.916858
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:perris-replenishment:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-117.260982214126,33.848282396778?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:21:57.067000Z",
+      "sourceResponseSha256": "00742c1044e5b24a6576b9c4e5cce5b91173df9dfb6d28dbfe81b8f778e074c5",
+      "sourceResponseBytes": 786821,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-perris-replenishment-b04b72fa4adb554d.response.json.gz",
+      "sourceGeometrySha256": "bbccd2248cd9c9742cf3170bf84e2253a5c97556f5000743a298f4d1773a5455",
+      "sourceVertexCount": 33858,
+      "displayVertexCount": 4759,
+      "maxDeviationMeters": 19.995979078,
+      "snapDistancesMeters": [
+        6.133124811,
+        1.002556241
+      ],
+      "bounds": [
+        -117.482453,
+        33.848258,
+        -74.147024,
+        41.756919
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:fontana-custom-goods:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-117.508104948352,34.070010650497?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:22:00.348707Z",
+      "sourceResponseSha256": "0e9d6cc78089f4d85f3abf080ae4c29e94870feaf1e89b2d52deab490b58b32f",
+      "sourceResponseBytes": 783052,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-fontana-custom-goods-dbacb2c09c676228.response.json.gz",
+      "sourceGeometrySha256": "36c6f60e55f4895a65321242de08763f4b3428da3538094aa6af56f4043740f8",
+      "sourceVertexCount": 33698,
+      "displayVertexCount": 4712,
+      "maxDeviationMeters": 19.979470384,
+      "snapDistancesMeters": [
+        6.133124811,
+        3.118184624
+      ],
+      "bounds": [
+        -117.524195,
+        34.069983,
+        -74.147024,
+        41.756919
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:springfield-gardens-amazon-prep:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-73.76221,40.66312?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:22:02.817843Z",
+      "sourceResponseSha256": "27e22658b2939a259c94b0c5d6886638d5f92ce0e474eb655d48cfc571adc1a9",
+      "sourceResponseBytes": 34063,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-springfield-gardens-amazon-prep-db4dafe6f0b3040c.response.json.gz",
+      "sourceGeometrySha256": "d9b9b7971824a47fa0ada87236749de86f3b556cdedcc2462e5b91a4e49155b3",
+      "sourceVertexCount": 1478,
+      "displayVertexCount": 99,
+      "maxDeviationMeters": 19.18021255,
+      "snapDistancesMeters": [
+        6.133124811,
+        14.92932459
+      ],
+      "bounds": [
+        -74.162649,
+        40.662992,
+        -73.762264,
+        40.739237
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:north-bergen-amazon-prep:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-74.01208,40.80427?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:22:04.528676Z",
+      "sourceResponseSha256": "d4ab9ddae14e4be2a70b0101c19bb64df00ac932ee321e100b24e88ff1c1231c",
+      "sourceResponseBytes": 14159,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-north-bergen-amazon-prep-4d04ab8cb390ce21.response.json.gz",
+      "sourceGeometrySha256": "ee37fc022d1b3a6890d574120d3b415636574f4e95d0ea77f4f3a11f1fa4e01e",
+      "sourceVertexCount": 603,
+      "displayVertexCount": 39,
+      "maxDeviationMeters": 18.981210685,
+      "snapDistancesMeters": [
+        6.133124811,
+        30.39243554
+      ],
+      "bounds": [
+        -74.162649,
+        40.685724,
+        -74.012269,
+        40.806151
+      ],
+      "intermediateRequestedCoordinates": []
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r3:road:edison-amazon-prep:ny",
+      "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-74.4121,40.51872?overview=full&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+      "retrievedAt": "2026-11-23T16:22:06.184203Z",
+      "sourceResponseSha256": "258b9fb8a13a6c353428bed0a2cabc99ed74f8c9ebf2147e22da04a4ea18aef9",
+      "sourceResponseBytes": 17545,
+      "rawResponseCache": "/private/tmp/fcf-osrm-roads-r3-full/ny-warehouse-edison-amazon-prep-f22be68a1601b77b.response.json.gz",
+      "sourceGeometrySha256": "dac210c864983199306c23d3829ce3032edf164a0305ca6f98e81eac9d8ba2d8",
+      "sourceVertexCount": 752,
+      "displayVertexCount": 76,
+      "maxDeviationMeters": 19.090749813,
+      "snapDistancesMeters": [
+        6.133124811,
+        34.33518963
+      ],
+      "bounds": [
+        -74.411858,
+        40.505448,
+        -74.157758,
+        40.685724
+      ],
+      "intermediateRequestedCoordinates": []
+    }
+  ],
+  "countryAuditFile": "country-audit.json",
+  "countryAuditSha256": "083c03c5db2c067917c1c29bb83f03ff5ba640750053de0e5df996d903bdbbc6",
+  "acceptanceTestsPassed": 7,
+  "routeArtifactBytes": 6022088,
+  "sourceResponseCacheCompressedBytes": 13684901
+}

@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "snapshotId": "fcf-isocost-road-grid-2026-11-23-r1-osdk-2026-11-23T18-53-07-898Z",
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r1",
+  "exportedAt": "2026-11-23T18:53:07.898Z",
+  "provenance": "foundry-osdk-export",
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 120,
+    "isocostDestination": 38,
+    "isocostOrigin": 3,
+    "isocostOceanRoute": 9,
+    "isocostRoadRoute": 114
+  },
+  "cells": 24000,
+  "landCells": 13438,
+  "gatewayCount": 3,
+  "destinationCount": 38,
+  "warehouseCount": 14,
+  "originCount": 3,
+  "originGatewayOptions": 9,
+  "oceanRoutes": 9,
+  "roadRoutes": 114,
+  "roadGrid": {
+    "completedAt": "2026-11-23T17:57:43.728333Z",
+    "dataVersions": [
+      null
+    ],
+    "gridCellLocation": "mercator-center",
+    "maxSnapDistanceMeters": 2000,
+    "note": "OSRM/OpenStreetMap Table driving-network distance of the fastest route, not shortest-distance optimization or HGV routing. Exactly the existing land-cell centers; nearest road snap over 2000m is unavailable. No fallback_speed or distance estimates. Offshore cells excluded. Provider duration retained for audit; modeled freight and days use miles and miles/480. Table has no geometry, so grid routes are not certified domestic-only. Each displayed cell represents its sampled center; exact points within it may differ. Provider data version was retained where supplied; null means not supplied.",
+    "profile": "driving",
+    "requestCount": 139,
+    "retrievedAt": "2026-11-23T17:53:06.778087Z",
+    "schemaVersion": "road-grid-source-1",
+    "serviceUrl": "https://router.project-osrm.org/table/v1/driving/",
+    "sourceMatrixSha256": "12620bd756d712a0f57dc23dfcff53e6c2b2ea7f66661c73991a6d7ce58f77f7",
+    "sourceResponseDigestSha256": "c706550c0214b3c2ef79717a023466ddfaac8ee95a7a41c3b9fc32722c9e3c22",
+    "statusCounts": {
+      "no-route": 9,
+      "offshore": 31686,
+      "routed": 35973,
+      "snap-too-far": 4332
+    }
+  },
+  "sourcePayloadSha256": "e581dc84d0e7a3f5bc1052b826e57e07822e61847886d45e47e0daa6bddae127",
+  "checks": [
+    "Exactly one ready, unchanged release control before and after full extraction",
+    "Complete release-filtered OSDK traversal with exact counts and no unexpected/duplicate records",
+    "SHA-256 of original payload text sorted by ASCII entity ID matches frozen control",
+    "Version, release, fixed grid, gateway ordering, factorization and destination references",
+    "Every row/cell and destination present; completed road statuses and nullable raw metres reconcile to computed inland values without proxy fallback",
+    "Exactly three ordered public-source origins,38destinations,nine ocean routes and114road routes with reconciled city/warehouse charges"
+  ],
+  "errors": [],
+  "warnings": []
+}

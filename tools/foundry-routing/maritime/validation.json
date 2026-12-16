@@ -1,0 +1,472 @@
+{
+  "routeCount": 9,
+  "antimeridianSafe": true,
+  "finiteCoordinates": true,
+  "hamburgPassageLabelsChecked": 3,
+  "adjacentDuplicateLabelsAbsent": true,
+  "seaEndpointSnapMaxKm": 5e-05,
+  "routes": [
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:ocean:CNSGH:la",
+      "distanceKm": 10630.376476,
+      "coordinateCount": 72,
+      "partCount": 2,
+      "snapDistancesKm": [
+        0.0,
+        0.0
+      ],
+      "landIntersections": [],
+      "outsideExemptionsLandIntersectionCount": 0,
+      "bounds": [
+        -180,
+        31.258596,
+        180,
+        51.295103
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:ocean:CNSGH:sav",
+      "distanceKm": 18990.980933,
+      "coordinateCount": 112,
+      "partCount": 2,
+      "snapDistancesKm": [
+        0.0,
+        0.0
+      ],
+      "landIntersections": [
+        {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -79.56085366209659,
+              8.939113674000055
+            ],
+            [
+              -79.58592199999998,
+              8.992656
+            ],
+            [
+              -79.64174700000001,
+              9.035982
+            ],
+            [
+              -79.68933099999998,
+              9.10639
+            ],
+            [
+              -79.741379,
+              9.118236
+            ],
+            [
+              -79.803246,
+              9.118307
+            ],
+            [
+              -79.821304,
+              9.173012
+            ],
+            [
+              -79.90061200000002,
+              9.208176
+            ],
+            [
+              -79.91813573150931,
+              9.303708441555239
+            ]
+          ]
+        }
+      ],
+      "outsideExemptionsLandIntersectionCount": 0,
+      "bounds": [
+        -180,
+        6.9,
+        180,
+        50.687849
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:ocean:CNSGH:ny",
+      "distanceKm": 19751.293981,
+      "coordinateCount": 134,
+      "partCount": 2,
+      "snapDistancesKm": [
+        0.0,
+        1.9e-05
+      ],
+      "landIntersections": [
+        {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -79.56085366209659,
+              8.939113674000055
+            ],
+            [
+              -79.58592199999998,
+              8.992656
+            ],
+            [
+              -79.64174700000001,
+              9.035982
+            ],
+            [
+              -79.68933099999998,
+              9.10639
+            ],
+            [
+              -79.741379,
+              9.118236
+            ],
+            [
+              -79.803246,
+              9.118307
+            ],
+            [
+              -79.821304,
+              9.173012
+            ],
+            [
+              -79.90061200000002,
+              9.208176
+            ],
+            [
+              -79.91813573150931,
+              9.303708441555239
+            ]
+          ]
+        }
+      ],
+      "outsideExemptionsLandIntersectionCount": 0,
+      "bounds": [
+        -180,
+        6.9,
+        180,
+        50.687849
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:ocean:DEHAM:la",
+      "distanceKm": 14961.765056,
+      "coordinateCount": 123,
+      "partCount": 1,
+      "snapDistancesKm": [
+        0.0,
+        0.0
+      ],
+      "verifiedUkPassage": "English Channel",
+      "landIntersections": [
+        {
+          "type": "MultiLineString",
+          "coordinates": [
+            [
+              [
+                9.92725200000001,
+                53.545112
+              ],
+              [
+                9.825265111277037,
+                53.55069266047924
+              ]
+            ],
+            [
+              [
+                9.44622802861716,
+                53.743018975407644
+              ],
+              [
+                9.433859288388305,
+                53.75118466492043
+              ]
+            ],
+            [
+              [
+                9.291509081016121,
+                53.85531437377761
+              ],
+              [
+                9.263463040888535,
+                53.8648165964876
+              ]
+            ],
+            [
+              [
+                -79.9181357315093,
+                9.30370844155525
+              ],
+              [
+                -79.900612,
+                9.208176
+              ],
+              [
+                -79.821304,
+                9.173012
+              ],
+              [
+                -79.803246,
+                9.118307
+              ],
+              [
+                -79.741379,
+                9.118236
+              ],
+              [
+                -79.689331,
+                9.10639
+              ],
+              [
+                -79.641747,
+                9.035982
+              ],
+              [
+                -79.585922,
+                8.992656
+              ],
+              [
+                -79.56085366209659,
+                8.939113674000055
+              ]
+            ]
+          ]
+        }
+      ],
+      "outsideExemptionsLandIntersectionCount": 0,
+      "bounds": [
+        -118.194489,
+        6.9,
+        9.92725200000001,
+        53.909831
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:ocean:DEHAM:sav",
+      "distanceKm": 7484.786352,
+      "coordinateCount": 93,
+      "partCount": 1,
+      "snapDistancesKm": [
+        0.0,
+        0.0
+      ],
+      "verifiedUkPassage": "North of Scotland",
+      "landIntersections": [
+        {
+          "type": "MultiLineString",
+          "coordinates": [
+            [
+              [
+                9.92725200000001,
+                53.545112
+              ],
+              [
+                9.825265111277037,
+                53.55069266047924
+              ]
+            ],
+            [
+              [
+                9.44622802861716,
+                53.743018975407644
+              ],
+              [
+                9.433859288388305,
+                53.75118466492043
+              ]
+            ],
+            [
+              [
+                9.291509081016121,
+                53.85531437377761
+              ],
+              [
+                9.263463040888535,
+                53.8648165964876
+              ]
+            ]
+          ]
+        }
+      ],
+      "outsideExemptionsLandIntersectionCount": 0,
+      "bounds": [
+        -80.835342,
+        31.9811,
+        9.92725200000001,
+        58.762202
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:ocean:DEHAM:ny",
+      "distanceKm": 6486.001451,
+      "coordinateCount": 78,
+      "partCount": 1,
+      "snapDistancesKm": [
+        0.0,
+        1.9e-05
+      ],
+      "verifiedUkPassage": "North of Scotland",
+      "landIntersections": [
+        {
+          "type": "MultiLineString",
+          "coordinates": [
+            [
+              [
+                9.92725200000001,
+                53.545112
+              ],
+              [
+                9.825265111277037,
+                53.55069266047924
+              ]
+            ],
+            [
+              [
+                9.44622802861716,
+                53.743018975407644
+              ],
+              [
+                9.433859288388305,
+                53.75118466492043
+              ]
+            ],
+            [
+              [
+                9.291509081016121,
+                53.85531437377761
+              ],
+              [
+                9.263463040888535,
+                53.8648165964876
+              ]
+            ]
+          ]
+        }
+      ],
+      "outsideExemptionsLandIntersectionCount": 0,
+      "bounds": [
+        -74.155483,
+        40.5253,
+        9.92725200000001,
+        58.762202
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:ocean:BRSSZ:la",
+      "distanceKm": 14007.378779,
+      "coordinateCount": 60,
+      "partCount": 1,
+      "snapDistancesKm": [
+        5e-05,
+        0.0
+      ],
+      "landIntersections": [
+        {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -79.9181357315093,
+              9.30370844155525
+            ],
+            [
+              -79.900612,
+              9.208176
+            ],
+            [
+              -79.821304,
+              9.173012
+            ],
+            [
+              -79.803246,
+              9.118307
+            ],
+            [
+              -79.741379,
+              9.118236
+            ],
+            [
+              -79.689331,
+              9.10639
+            ],
+            [
+              -79.641747,
+              9.035982
+            ],
+            [
+              -79.585922,
+              8.992656
+            ],
+            [
+              -79.56085366209659,
+              8.939113674000055
+            ]
+          ]
+        }
+      ],
+      "outsideExemptionsLandIntersectionCount": 0,
+      "bounds": [
+        -118.194489,
+        -24.3,
+        -33.97522000000001,
+        33.703898
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:ocean:BRSSZ:sav",
+      "distanceKm": 9322.135457,
+      "coordinateCount": 55,
+      "partCount": 1,
+      "snapDistancesKm": [
+        5e-05,
+        0.0
+      ],
+      "landIntersections": [],
+      "outsideExemptionsLandIntersectionCount": 0,
+      "bounds": [
+        -80.835342,
+        -24.3,
+        -33.97522000000001,
+        32.51071
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r2:ocean:BRSSZ:ny",
+      "distanceKm": 9327.548447,
+      "coordinateCount": 66,
+      "partCount": 1,
+      "snapDistancesKm": [
+        5e-05,
+        1.9e-05
+      ],
+      "landIntersections": [],
+      "outsideExemptionsLandIntersectionCount": 0,
+      "bounds": [
+        -74.155483,
+        -24.3,
+        -33.97522000000001,
+        40.686411
+      ]
+    }
+  ],
+  "landValidationSource": "Natural Earth 1:10m land 5.1.1; public domain; generalized coastline",
+  "landArchiveSha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+  "landExemptions": [
+    {
+      "name": "Lower Elbe port/river corridor",
+      "bounds": [
+        9.2,
+        53.5,
+        10.0,
+        53.9
+      ],
+      "reason": "Generalized marine-network river centerline and land polygons do not resolve all river banks/islands. This is illustrative access, not navigational detail."
+    },
+    {
+      "name": "Panama Canal corridor",
+      "bounds": [
+        -80.0,
+        8.8,
+        -79.4,
+        9.4
+      ],
+      "reason": "Natural Earth land includes the canal and inland waters; a canal traversal is intentional."
+    }
+  ],
+  "outsideExemptionsLandIntersectionCount": 0
+}

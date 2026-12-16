@@ -1,0 +1,319 @@
+{
+  "retrievedAt": "2026-11-23T03:28:43Z",
+  "downloads": [
+    {
+      "url": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sha256": "a15729cf99546631212e7c9bbb9ef0965d7a4bf213c39a891b279004c73f4da1"
+    },
+    {
+      "url": "https://download.geonames.org/export/dump/CN.zip",
+      "sha256": "443ec67dbccf3228a3b10da74e15194d11f76d9e6aaf1d969cf37cbc963faaad"
+    },
+    {
+      "url": "https://download.geonames.org/export/dump/IN.zip",
+      "sha256": "f1ce814c1841d5e3a57c7f89c5df294d793b6e1a0adcbe7b34c72cb325378725"
+    }
+  ],
+  "locations": [
+    {
+      "sourceCode": "CNXMN",
+      "geonamesId": 1790645,
+      "geonamesName": "Xiamen",
+      "featureClass": "P",
+      "featureCode": "PPLA2",
+      "countryCode": "CN",
+      "latitude": 24.47979,
+      "longitude": 118.08187,
+      "sourceModifiedDate": "2024-09-05",
+      "sourceUrl": "https://www.geonames.org/1790645"
+    },
+    {
+      "sourceCode": "CNDLC",
+      "geonamesId": 1814087,
+      "geonamesName": "Dalian",
+      "featureClass": "P",
+      "featureCode": "PPL",
+      "countryCode": "CN",
+      "latitude": 38.91222,
+      "longitude": 121.60222,
+      "sourceModifiedDate": "2026-08-25",
+      "sourceUrl": "https://www.geonames.org/1814087"
+    },
+    {
+      "sourceCode": "CNNGB",
+      "geonamesId": 1799397,
+      "geonamesName": "Ningbo",
+      "featureClass": "P",
+      "featureCode": "PPLA2",
+      "countryCode": "CN",
+      "latitude": 29.87819,
+      "longitude": 121.54945,
+      "sourceModifiedDate": "2024-12-12",
+      "sourceUrl": "https://www.geonames.org/1799397"
+    },
+    {
+      "sourceCode": "CNSGH",
+      "geonamesId": 1796236,
+      "geonamesName": "Shanghai",
+      "featureClass": "P",
+      "featureCode": "PPLA",
+      "countryCode": "CN",
+      "latitude": 31.22222,
+      "longitude": 121.45806,
+      "sourceModifiedDate": "2026-08-26",
+      "sourceUrl": "https://www.geonames.org/1796236"
+    },
+    {
+      "sourceCode": "CNFZH",
+      "geonamesId": 1810821,
+      "geonamesName": "Fuzhou",
+      "featureClass": "P",
+      "featureCode": "PPLA",
+      "countryCode": "CN",
+      "latitude": 26.06139,
+      "longitude": 119.30611,
+      "sourceModifiedDate": "2026-09-02",
+      "sourceUrl": "https://www.geonames.org/1810821"
+    },
+    {
+      "sourceCode": "CNTAO",
+      "geonamesId": 1797929,
+      "geonamesName": "Qingdao",
+      "featureClass": "P",
+      "featureCode": "PPLA2",
+      "countryCode": "CN",
+      "latitude": 36.06488,
+      "longitude": 120.38042,
+      "sourceModifiedDate": "2024-03-26",
+      "sourceUrl": "https://www.geonames.org/1797929"
+    },
+    {
+      "sourceCode": "CNTXG",
+      "geonamesId": 1792947,
+      "geonamesName": "Tianjin",
+      "featureClass": "P",
+      "featureCode": "PPLA",
+      "countryCode": "CN",
+      "latitude": 39.14222,
+      "longitude": 117.17667,
+      "sourceModifiedDate": "2026-08-26",
+      "sourceUrl": "https://www.geonames.org/1792947"
+    },
+    {
+      "sourceCode": "CNYTN",
+      "geonamesId": 11494324,
+      "geonamesName": "Yantian",
+      "featureClass": "L",
+      "featureCode": "PRT",
+      "countryCode": "CN",
+      "latitude": 22.58333,
+      "longitude": 114.26667,
+      "sourceModifiedDate": "2021-09-20",
+      "sourceUrl": "https://www.geonames.org/11494324"
+    },
+    {
+      "sourceCode": "HKHKG",
+      "geonamesId": 1819729,
+      "geonamesName": "Hong Kong",
+      "featureClass": "P",
+      "featureCode": "PPLC",
+      "countryCode": "HK",
+      "latitude": 22.27832,
+      "longitude": 114.17469,
+      "sourceModifiedDate": "2025-08-25",
+      "sourceUrl": "https://www.geonames.org/1819729"
+    },
+    {
+      "sourceCode": "IDJKT",
+      "geonamesId": 1642911,
+      "geonamesName": "Jakarta",
+      "featureClass": "P",
+      "featureCode": "PPLC",
+      "countryCode": "ID",
+      "latitude": -6.21462,
+      "longitude": 106.84513,
+      "sourceModifiedDate": "2026-02-23",
+      "sourceUrl": "https://www.geonames.org/1642911"
+    },
+    {
+      "sourceCode": "INMUN",
+      "geonamesId": 1262497,
+      "geonamesName": "Mundra",
+      "featureClass": "P",
+      "featureCode": "PPL",
+      "countryCode": "IN",
+      "latitude": 22.83918,
+      "longitude": 69.7219,
+      "sourceModifiedDate": "2024-12-31",
+      "sourceUrl": "https://www.geonames.org/1262497"
+    },
+    {
+      "sourceCode": "INNSA",
+      "geonamesId": 11524262,
+      "geonamesName": "Jawaharlal Nehru",
+      "featureClass": "L",
+      "featureCode": "PRT",
+      "countryCode": "IN",
+      "latitude": 18.94977,
+      "longitude": 72.95083,
+      "sourceModifiedDate": "2024-01-06",
+      "sourceUrl": "https://www.geonames.org/11524262"
+    },
+    {
+      "sourceCode": "TWKEL",
+      "geonamesId": 1678228,
+      "geonamesName": "Keelung",
+      "featureClass": "P",
+      "featureCode": "PPLA2",
+      "countryCode": "TW",
+      "latitude": 25.13089,
+      "longitude": 121.74094,
+      "sourceModifiedDate": "2025-06-14",
+      "sourceUrl": "https://www.geonames.org/1678228"
+    },
+    {
+      "sourceCode": "TWKHH",
+      "geonamesId": 1673820,
+      "geonamesName": "Kaohsiung",
+      "featureClass": "P",
+      "featureCode": "PPLA",
+      "countryCode": "TW",
+      "latitude": 22.61626,
+      "longitude": 120.31333,
+      "sourceModifiedDate": "2026-04-14",
+      "sourceUrl": "https://www.geonames.org/1673820"
+    },
+    {
+      "sourceCode": "TWTPE",
+      "geonamesId": 1668341,
+      "geonamesName": "Taipei",
+      "featureClass": "P",
+      "featureCode": "PPLC",
+      "countryCode": "TW",
+      "latitude": 25.05306,
+      "longitude": 121.52639,
+      "sourceModifiedDate": "2025-02-24",
+      "sourceUrl": "https://www.geonames.org/1668341"
+    },
+    {
+      "sourceCode": "TWTXG",
+      "geonamesId": 1668399,
+      "geonamesName": "Taichung",
+      "featureClass": "P",
+      "featureCode": "PPLA2",
+      "countryCode": "TW",
+      "latitude": 24.1469,
+      "longitude": 120.6839,
+      "sourceModifiedDate": "2025-06-14",
+      "sourceUrl": "https://www.geonames.org/1668399"
+    },
+    {
+      "sourceCode": "TWTYN",
+      "geonamesId": 6696918,
+      "geonamesName": "Taoyuan",
+      "featureClass": "P",
+      "featureCode": "PPLA2",
+      "countryCode": "TW",
+      "latitude": 24.99368,
+      "longitude": 121.29696,
+      "sourceModifiedDate": "2026-04-29",
+      "sourceUrl": "https://www.geonames.org/6696918"
+    },
+    {
+      "sourceCode": "VNDAD",
+      "geonamesId": 1583992,
+      "geonamesName": "Da Nang",
+      "featureClass": "P",
+      "featureCode": "PPLA",
+      "countryCode": "VN",
+      "latitude": 16.06778,
+      "longitude": 108.22083,
+      "sourceModifiedDate": "2026-04-14",
+      "sourceUrl": "https://www.geonames.org/1583992"
+    },
+    {
+      "sourceCode": "VNSGN",
+      "geonamesId": 1566083,
+      "geonamesName": "Ho Chi Minh City",
+      "featureClass": "P",
+      "featureCode": "PPL",
+      "countryCode": "VN",
+      "latitude": 10.82302,
+      "longitude": 106.62965,
+      "sourceModifiedDate": "2025-10-19",
+      "sourceUrl": "https://www.geonames.org/1566083"
+    },
+    {
+      "sourceCode": "VNVUT",
+      "geonamesId": 1562414,
+      "geonamesName": "Vũng Tàu",
+      "featureClass": "P",
+      "featureCode": "PPLA2",
+      "countryCode": "VN",
+      "latitude": 10.34599,
+      "longitude": 107.08426,
+      "sourceModifiedDate": "2025-07-29",
+      "sourceUrl": "https://www.geonames.org/1562414"
+    },
+    {
+      "sourceCode": "BDCGP",
+      "geonamesId": 1205733,
+      "geonamesName": "Chattogram",
+      "featureClass": "P",
+      "featureCode": "PPLA",
+      "countryCode": "BD",
+      "latitude": 22.3384,
+      "longitude": 91.83168,
+      "sourceModifiedDate": "2026-04-13",
+      "sourceUrl": "https://www.geonames.org/1205733"
+    },
+    {
+      "sourceCode": "KRPUS",
+      "geonamesId": 1838524,
+      "geonamesName": "Busan",
+      "featureClass": "P",
+      "featureCode": "PPLA",
+      "countryCode": "KR",
+      "latitude": 35.10168,
+      "longitude": 129.03004,
+      "sourceModifiedDate": "2026-04-14",
+      "sourceUrl": "https://www.geonames.org/1838524"
+    },
+    {
+      "sourceCode": "LKCMB",
+      "geonamesId": 1248991,
+      "geonamesName": "Colombo",
+      "featureClass": "P",
+      "featureCode": "PPLC",
+      "countryCode": "LK",
+      "latitude": 6.93548,
+      "longitude": 79.84868,
+      "sourceModifiedDate": "2019-09-05",
+      "sourceUrl": "https://www.geonames.org/1248991"
+    },
+    {
+      "sourceCode": "VNHPH",
+      "geonamesId": 1581298,
+      "geonamesName": "Haiphong",
+      "featureClass": "P",
+      "featureCode": "PPLA",
+      "countryCode": "VN",
+      "latitude": 20.86481,
+      "longitude": 106.68345,
+      "sourceModifiedDate": "2026-04-14",
+      "sourceUrl": "https://www.geonames.org/1581298"
+    },
+    {
+      "sourceCode": "INMAA",
+      "geonamesId": 1264527,
+      "geonamesName": "Chennai",
+      "featureClass": "P",
+      "featureCode": "PPLA",
+      "countryCode": "IN",
+      "latitude": 13.08784,
+      "longitude": 80.27847,
+      "sourceModifiedDate": "2024-09-05",
+      "sourceUrl": "https://www.geonames.org/1264527"
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "status": "passed",
+  "count": 42,
+  "profile": "driving",
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL; routing by OSRM / FOSSGIS",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "sourceUrl": "https://routing.openstreetmap.de/about.html",
+  "receipts": [
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:atlanta-moreland:la",
+      "responseSha256": "b013f80cc9b0d616cb219d6ee6c13bd1475c6d9a39f806276a974a0f425e30e1",
+      "snapDistancesMeters": [
+        15.29377362,
+        2.287532666
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-franklin-park:la",
+      "responseSha256": "e91f931c998ab6aab7d3e1d8fa7e70796c667718c9778ab29246e9ca1ec9515c",
+      "snapDistancesMeters": [
+        15.29377362,
+        7.779009094
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:dallas-lewisville:la",
+      "responseSha256": "72f7d2e5d94058105637325c4a655d253ce0be81043d59f9d962f17784a6a8ed",
+      "snapDistancesMeters": [
+        15.29377362,
+        0.7151074203
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:los-angeles-mckinley:la",
+      "responseSha256": "c245de3b96865855840aa3dcc31196156312a103c2b0ba9228d3807f949ec19d",
+      "snapDistancesMeters": [
+        15.29377362,
+        15.87358126
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:san-bernardino:la",
+      "responseSha256": "4d8dc38df6e6813f99f305319b97c471cbe0e2e20c0cc04ec7b6652c23afa15c",
+      "snapDistancesMeters": [
+        15.29377362,
+        5.660164688
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:new-jersey-phillipsburg:la",
+      "responseSha256": "ee82a6552aa92851daea8ef9d1cf704119ab8b8b0f893f415d9e1ee53e841bd8",
+      "snapDistancesMeters": [
+        15.29377362,
+        28.14200662
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:pleasant-prairie:la",
+      "responseSha256": "fba9692d723feeea784569f49bf608c547d47c9c7889a2cd96c030370e349b61",
+      "snapDistancesMeters": [
+        15.29377362,
+        7.560111938
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-des-plaines:la",
+      "responseSha256": "c51b434e0ce9e06d16fcb0f1b6a507db7b874801acfeb6fb2a6bf2792f639a76",
+      "snapDistancesMeters": [
+        15.29377362,
+        9.898046458
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-northlake-sortation:la",
+      "responseSha256": "a7e5ff12bc797c9c1df59c4392b0549e658d4fdbbaadaf318f8d599a512fae5a",
+      "snapDistancesMeters": [
+        15.29377362,
+        46.77367089
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:perris-replenishment:la",
+      "responseSha256": "88443e4eb80845008bed79cf26c6a842bb1427951171c09fb20b93e3e2e14351",
+      "snapDistancesMeters": [
+        15.29377362,
+        1.002556241
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:fontana-custom-goods:la",
+      "responseSha256": "b09714110fb46ec00cf3c916dab772a971defdcc0551b45f2010b934237b0ce0",
+      "snapDistancesMeters": [
+        15.29377362,
+        3.118184624
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:springfield-gardens-amazon-prep:la",
+      "responseSha256": "9379bdbe83b5a9e823490adc4cc3721d07b8471bfde72712a0bbe53ffca41fe1",
+      "snapDistancesMeters": [
+        15.29377362,
+        14.92932459
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:north-bergen-amazon-prep:la",
+      "responseSha256": "dd1486b09a84d42bc5f1bba0fd3dc520c2d422ef69bead02c38730457bfd3e2f",
+      "snapDistancesMeters": [
+        15.29377362,
+        30.39243554
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:edison-amazon-prep:la",
+      "responseSha256": "e494e0d0aa7f6a9ab0b35adb2ff65b74076b75b4cb85d623d5bad09d691d6de5",
+      "snapDistancesMeters": [
+        15.29377362,
+        34.33518963
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:atlanta-moreland:sav",
+      "responseSha256": "5252687c020bbf79e7ad0f0c54ea99a258b02dc369b56ddd46c2ff7ff15c1869",
+      "snapDistancesMeters": [
+        5.295676815,
+        2.287532666
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-franklin-park:sav",
+      "responseSha256": "695a4be90044f5b6d9c75b1ee0576cf80bbd2bea96db05795fb4ed162fc63fc1",
+      "snapDistancesMeters": [
+        5.295676815,
+        7.779009094
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:dallas-lewisville:sav",
+      "responseSha256": "90fe612d77367613a4ca4b5dfa21257502fdcaaa4fddf120a265f4f78fbadbb7",
+      "snapDistancesMeters": [
+        5.295676815,
+        0.7151074203
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:los-angeles-mckinley:sav",
+      "responseSha256": "55b58bde3e3a3c62dbd12304aaaa3686ab3b9b08f1e38402d2035ab6fb5f9d12",
+      "snapDistancesMeters": [
+        5.295676815,
+        15.87358126
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:san-bernardino:sav",
+      "responseSha256": "c37765e6f7d0a325c0f812ddc777221c53dac3eb00ea4cd2674c6073e057301f",
+      "snapDistancesMeters": [
+        5.295676815,
+        5.660164688
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:new-jersey-phillipsburg:sav",
+      "responseSha256": "3d02828857623c2ad79d35777cce8c1d75809dff0f2106c09314a509d11da113",
+      "snapDistancesMeters": [
+        5.295676815,
+        28.14200662
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:pleasant-prairie:sav",
+      "responseSha256": "2b3ed9f20b69effc6cfbdd63de4abb4ce8c8a2c66ada1203148ca1f6ca1330b8",
+      "snapDistancesMeters": [
+        5.295676815,
+        7.560111938
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-des-plaines:sav",
+      "responseSha256": "b2f363c335f07e097aeb564fc84194d0f80ae37b4515d0f69545ffa8f4ca7535",
+      "snapDistancesMeters": [
+        5.295676815,
+        9.898046458
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-northlake-sortation:sav",
+      "responseSha256": "9f736d9fceda0db874a75f806d5b2a2f4ca6b80b0dcc52c0e22b6ec3e3ecb53e",
+      "snapDistancesMeters": [
+        5.295676815,
+        46.77367089
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:perris-replenishment:sav",
+      "responseSha256": "8a7cea4090db1b6bf2ea76fb5ab447d7326f7564604689b4d78117dfff08d286",
+      "snapDistancesMeters": [
+        5.295676815,
+        1.002556241
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:fontana-custom-goods:sav",
+      "responseSha256": "6b0e3b5f3e6fc51bab804aded6e93abfaf823ef6de57b11522fa0ca89f390508",
+      "snapDistancesMeters": [
+        5.295676815,
+        3.118184624
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:springfield-gardens-amazon-prep:sav",
+      "responseSha256": "a16aeb31c72ec015fa97fd76f718d5d4f08b1970260a02d6667e3f90834bf270",
+      "snapDistancesMeters": [
+        5.295676815,
+        14.92932459
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:north-bergen-amazon-prep:sav",
+      "responseSha256": "93f6a39da6f5c9a10859124d6d0619faa58fa129d0566b99ac338b5a182a17bb",
+      "snapDistancesMeters": [
+        5.295676815,
+        30.39243554
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:edison-amazon-prep:sav",
+      "responseSha256": "93f75837f8f32c3cbe60a51239c31e46e3895fbff2db85cdb05b316ae2bbc5cb",
+      "snapDistancesMeters": [
+        5.295676815,
+        34.33518963
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:atlanta-moreland:ny",
+      "responseSha256": "4dd51b4ba2ff9769ad0520d126d05ced1c4446482c11adc5db5185a8c82182dd",
+      "snapDistancesMeters": [
+        6.133124811,
+        2.287532666
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-franklin-park:ny",
+      "responseSha256": "e05a8c527f07819b0c587ef08d3119f1b75036bdcaefc661b3e45190429d8b6e",
+      "snapDistancesMeters": [
+        6.133124811,
+        7.779009094
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:dallas-lewisville:ny",
+      "responseSha256": "3d9db4744b3dafdbe6ea3803ea8e8497b465bc0d425c1569bb8cf175129f7ada",
+      "snapDistancesMeters": [
+        6.133124811,
+        0.7151074203
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:los-angeles-mckinley:ny",
+      "responseSha256": "2ff01ca014682e2901d7c56a336a3131a855b96dd26101a1e63ddd459f3a1ae1",
+      "snapDistancesMeters": [
+        6.133124811,
+        15.87358126
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:san-bernardino:ny",
+      "responseSha256": "7dba7b43b8de0408b7f8ef993750e65cd39672bf905eaaa616967e30355cffb8",
+      "snapDistancesMeters": [
+        6.133124811,
+        5.660164688
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:new-jersey-phillipsburg:ny",
+      "responseSha256": "8115fafc74f37be544921d3419d49836386d03794cfe9502332198a5895e659f",
+      "snapDistancesMeters": [
+        6.133124811,
+        28.14200662
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:pleasant-prairie:ny",
+      "responseSha256": "de2b61bcb43cdb8ce7d206b89fec071f6d0c659b405ce46f9142d7b5dc1d2c7f",
+      "snapDistancesMeters": [
+        6.133124811,
+        7.560111938
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-des-plaines:ny",
+      "responseSha256": "d0804709adcd09acd03b9b07838612234c2369281ac8dee255dbc5cdaf5f6d3e",
+      "snapDistancesMeters": [
+        6.133124811,
+        9.898046458
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:chicago-northlake-sortation:ny",
+      "responseSha256": "ee36f3c9871bb1f2e4b7777dec4263f9c122a7823315a687c4f3373c94d4be71",
+      "snapDistancesMeters": [
+        6.133124811,
+        46.77367089
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:perris-replenishment:ny",
+      "responseSha256": "0f4a8db694d37294671e9d537f40a33bb7c755ef0691d79bc4f75123e18e4d17",
+      "snapDistancesMeters": [
+        6.133124811,
+        1.002556241
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:fontana-custom-goods:ny",
+      "responseSha256": "d47165a4f9da2468167f41e0aec9ee1fe2e73ad517abc48f63b10f81c96dc1b6",
+      "snapDistancesMeters": [
+        6.133124811,
+        3.118184624
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:springfield-gardens-amazon-prep:ny",
+      "responseSha256": "5b90fc8945c8ed3aa49d8ecd0b6ade233d597971b2c94537018b7b751625ada9",
+      "snapDistancesMeters": [
+        6.133124811,
+        14.92932459
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:north-bergen-amazon-prep:ny",
+      "responseSha256": "c85c7e0fd708aaf43b69b8a41a865a9e965107991ef75c0c35f07790724440a4",
+      "snapDistancesMeters": [
+        6.133124811,
+        30.39243554
+      ]
+    },
+    {
+      "id": "fcf-isocost-warehouse-routes-2026-11-23-r1:road:edison-amazon-prep:ny",
+      "responseSha256": "1eb674adc2799dfa17a033b0ee109ab2f17b4d8c989cb723cddf806adefc3472",
+      "snapDistancesMeters": [
+        6.133124811,
+        34.33518963
+      ]
+    }
+  ]
+}

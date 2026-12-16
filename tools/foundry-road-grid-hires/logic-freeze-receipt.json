@@ -1,0 +1,51 @@
+{
+  "artifactKind": "frozen-transform-logic-not-Foundry-execution",
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r2",
+  "version": "isocost-4.3.0",
+  "checkedAt": "2026-11-23T19:58:22.489488Z",
+  "localValidation": "11 deterministic producer/normalization/schema tests passed with synthetic unit inputs; actual acquired matrix still pending",
+  "logic": {
+    "producer_r5.py": {
+      "bytes": 29410,
+      "sha256": "0c650d5aa4590c8db9670a7fbb0ebbd65ebe89912f8336f0c8bcd308109ab311",
+      "gzipBytes": 8752,
+      "base64Characters": 11672,
+      "transportPath": "tools/foundry-road-grid-hires/transfer/producer_r5.py.gz.b64"
+    },
+    "serialization_r5.py": {
+      "bytes": 4253,
+      "sha256": "68edd5537054810b1b2874ce381c097a73f1bcec318eb54f0d710bbd95c35fe5",
+      "gzipBytes": 1610,
+      "base64Characters": 2148,
+      "transportPath": "tools/foundry-road-grid-hires/transfer/serialization_r5.py.gz.b64"
+    },
+    "wrapper_r5.py": {
+      "bytes": 2782,
+      "sha256": "d51a8a3863ba74db29a4b0671bc56bbd7b89e51d4e4e619b05b1b6c3a40851ae",
+      "gzipBytes": 1230,
+      "base64Characters": 1640,
+      "transportPath": "tools/foundry-road-grid-hires/transfer/wrapper_r5.py.gz.b64"
+    }
+  },
+  "bindings": "bindings_r5.py is deliberately separate; new input RIDs and source-string digests remain pending and block execution.",
+  "bundle": {
+    "path": "tools/foundry-road-grid-hires/transfer/logic.tar.gz.b64",
+    "gzipBytes": 10917,
+    "gzipSha256": "776d213204260b3cce9eaa7e560a8a448ccad2294bd6878ad0c432130e906a64",
+    "base64Characters": 14556,
+    "files": [
+      "producer_r5.py",
+      "serialization_r5.py",
+      "wrapper_r5.py"
+    ]
+  },
+  "supersededProducer": {
+    "bytes": 29355,
+    "sha256": "433a653693c72038a42f9a50beb41eda7a2d94fb284dc6ac75ed6ed39739c430",
+    "reason": "Clarified total grid centers versus land centers actually requested; no formula or source-contract change."
+  },
+  "wordingCorrection": {
+    "oldLiteral": "grid prices use completed OSRM Table driving distances at 96,000 sampled Mercator cell centers on the approved400x240grid.",
+    "newLiteral": "The approved400x240grid has96,000 Mercator cell centers; included land centers use completed OSRM Table driving distances, while excluded offshore centers have null road inputs."
+  }
+}

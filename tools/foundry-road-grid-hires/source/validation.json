@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "landCells": 53946,
+  "excludedOffshoreCells": 42054,
+  "matrixPairs": 288000,
+  "requestedPairs": 161838,
+  "statusCounts": {
+    "fcf-2026-11-22-r1:gateway-la": {
+      "offshore": 42054,
+      "routed": 48060,
+      "snap-too-far": 5876,
+      "no-route": 10
+    },
+    "fcf-2026-11-22-r1:gateway-sav": {
+      "offshore": 42054,
+      "routed": 48060,
+      "snap-too-far": 5876,
+      "no-route": 10
+    },
+    "fcf-2026-11-22-r1:gateway-ny": {
+      "offshore": 42054,
+      "routed": 48060,
+      "snap-too-far": 5876,
+      "no-route": 10
+    }
+  },
+  "requestCount": 557,
+  "sourceResponseBytes": 7213564,
+  "sourceResponseDigestSha256": "f8d0ba9d3ec3a50d18d6a5ead37b9410ba76c0713d1418f6ec9dd74ad673ad11",
+  "matrixSha256": "7c65244f7c85b293d7ebe2493625f4cfbfd6a62c230d007387e445794c19816e",
+  "matrixBytes": 9763326,
+  "maxAcceptedDestinationSnapMeters": 1999.556102,
+  "maxRequestedDestinationSnapMeters": 90251.07325,
+  "usagePolicy": "https://routing.openstreetmap.de/about.html",
+  "apiDocumentation": "https://project-osrm.org/docs/v5.24.0/api/#table-service",
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL; routing by OSRM",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "policy": "One finite noncommercial acquisition. Serial batches of at most97 destinations plus3 sources; >=3s request-start spacing, durable cached raw responses. Stop on errors or sustained latency, no automated retries and no parallel bursts.",
+  "comparisonReportSha256": "099785127838c86f9def903c9c383bf966e4369c84e21b6758a0c3f37e82327c",
+  "namedComparisons": 114,
+  "independentGridRouteSamples": 12,
+  "independentValidationRequests": 13,
+  "maxNamedDistanceDifferenceMeters": 196.39999999990687,
+  "maxGridSampleDistanceDifferenceMeters": 0.19999999995343387,
+  "minimumObservedGridRequestStartSpacingSeconds": 3.0000901222229004,
+  "maximumGridResponseLatencySeconds": 2.772966,
+  "meanGridResponseLatencySeconds": 0.558616105924595,
+  "comparisonNote": "Both bounds must pass; this is a cross-API validation tolerance, not pricing rounding. Source values remain unchanged."
+}

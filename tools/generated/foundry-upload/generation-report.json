@@ -1,0 +1,42 @@
+{
+  "status": "development-fixture",
+  "source": "seeded-local",
+  "releaseId": "fcf-2026-11-22-r1",
+  "snapshotSha256": "cf0fe82e0ed7a45a0a8b1032e0ee733ce81a100e8f7af29a4037935e7c4dfbd5",
+  "bytes": 7317256,
+  "counts": {
+    "locations": 28,
+    "routes": 72,
+    "rateComponents": 288,
+    "customers": 75,
+    "customerOffers": 225,
+    "servicingAssumptions": 225,
+    "forecastCohorts": 226,
+    "capacity": 21,
+    "financingTerms": 1,
+    "shipments": 5400,
+    "shipmentCharges": 16200,
+    "sources": 3
+  },
+  "generatedWith": "Mulberry32/20261122",
+  "money": "USD integer cents",
+  "historyMonths": [
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "forecastMonths": [
+    "2026-12",
+    "2027-01",
+    "2027-02"
+  ]
+}

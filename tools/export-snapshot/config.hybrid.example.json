@@ -1,0 +1,98 @@
+{
+  "baseUrl": "https://YOUR-ENROLLMENT.palantirfoundry.com",
+  "ontologyRid": "REPLACE-WITH-ONTOLOGY-RID",
+  "sdkPackage": "@your-generated-app/sdk",
+  "sdkVersion": "REPLACE-WITH-PINNED-VERSION",
+  "releaseId": "fcf-2026-11-22-r1",
+  "sourceManifestPath": "tools/generated/foundry-upload/fcf-source-manifest.json",
+  "publishCurrent": true,
+  "releaseControl": {
+    "exportName": "FcfReleaseControl",
+    "releaseProperty": "releaseId",
+    "statusProperty": "status",
+    "countsProperty": "countsJson",
+    "revisionProperty": "sourceRevision",
+    "readyValue": "ready"
+  },
+  "oauth": {
+    "clientId": "REPLACE-WITH-PUBLIC-CLIENT-ID",
+    "redirectUri": "http://localhost:8788/callback",
+    "scopes": [
+      "api:use-ontologies-read"
+    ]
+  },
+  "collections": {
+    "locations": {
+      "exportName": "FcfLocation",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "name": "name",
+        "kind": "kind",
+        "longitude": "longitude",
+        "latitude": "latitude",
+        "region": "region",
+        "sourceId": "sourceId"
+      }
+    },
+    "routes": {
+      "exportName": "FcfRoute",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "name": "name",
+        "originId": "originId",
+        "gatewayId": "gatewayId",
+        "destinationId": "destinationId",
+        "inlandMode": "inlandMode",
+        "oceanDays": "oceanDays",
+        "dwellDays": "dwellDays",
+        "inlandDays": "inlandDays",
+        "available": "available",
+        "unavailableReason": "unavailableReason",
+        "equipment": "equipment",
+        "serviceScope": "serviceScope",
+        "sourceId": "sourceId"
+      }
+    },
+    "customers": {
+      "exportName": "FcfCustomer",
+      "releaseProperty": "releaseId",
+      "properties": {
+        "id": "id",
+        "name": "name",
+        "segment": "segment",
+        "destinationId": "destinationId",
+        "baselineRouteId": "baselineRouteId",
+        "inventoryValueCents": "inventoryValueCents",
+        "annualCapitalRate": "annualCapitalRate",
+        "maxTransitDays": "maxTransitDays",
+        "inventoryHoldingDays": "inventoryHoldingDays",
+        "collectionDays": "collectionDays",
+        "supplierPaymentOffsetDays": "supplierPaymentOffsetDays",
+        "financingEligible": "financingEligible",
+        "financingEligibilityReason": "financingEligibilityReason",
+        "demoCohort": "demoCohort",
+        "sourceId": "sourceId"
+      }
+    }
+  },
+  "recordBundle": {
+    "exportName": "FcfReleaseRecord",
+    "releaseProperty": "releaseId",
+    "entityTypeProperty": "entityType",
+    "entityIdProperty": "entityId",
+    "payloadProperty": "payloadJson",
+    "collections": [
+      "rateComponents",
+      "customerOffers",
+      "servicingAssumptions",
+      "forecastCohorts",
+      "capacity",
+      "financingTerms",
+      "shipments",
+      "shipmentCharges",
+      "sources"
+    ]
+  }
+}

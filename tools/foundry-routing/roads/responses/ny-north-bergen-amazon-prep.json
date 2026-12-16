@@ -1,0 +1,104 @@
+{
+  "sourceUrl": "https://router.project-osrm.org/route/v1/driving/-74.162584717128,40.685698045091;-74.01208,40.80427?overview=simplified&geometries=geojson&steps=false&alternatives=false&generate_hints=false",
+  "retrievedAt": "2026-11-23T14:21:50.211555Z",
+  "responseSha256": "c85c7e0fd708aaf43b69b8a41a865a9e965107991ef75c0c35f07790724440a4",
+  "response": {
+    "code": "Ok",
+    "routes": [
+      {
+        "legs": [
+          {
+            "steps": [],
+            "weight": 1431.1,
+            "summary": "",
+            "duration": 1431.1,
+            "distance": 22435.5
+          }
+        ],
+        "weight_name": "routability",
+        "geometry": {
+          "coordinates": [
+            [
+              -74.162649,
+              40.685724
+            ],
+            [
+              -74.150387,
+              40.704585
+            ],
+            [
+              -74.14702,
+              40.703799
+            ],
+            [
+              -74.161297,
+              40.708882
+            ],
+            [
+              -74.153395,
+              40.71496
+            ],
+            [
+              -74.147079,
+              40.721913
+            ],
+            [
+              -74.123811,
+              40.734855
+            ],
+            [
+              -74.101592,
+              40.734484
+            ],
+            [
+              -74.065128,
+              40.739147
+            ],
+            [
+              -74.060353,
+              40.749559
+            ],
+            [
+              -74.051186,
+              40.759964
+            ],
+            [
+              -74.025244,
+              40.796713
+            ],
+            [
+              -74.017223,
+              40.806151
+            ],
+            [
+              -74.012269,
+              40.804037
+            ]
+          ],
+          "type": "LineString"
+        },
+        "weight": 1431.1,
+        "duration": 1431.1,
+        "distance": 22435.5
+      }
+    ],
+    "waypoints": [
+      {
+        "distance": 6.133124811,
+        "name": "Corbin Street",
+        "location": [
+          -74.162649,
+          40.685724
+        ]
+      },
+      {
+        "distance": 30.39243554,
+        "name": "79th Street",
+        "location": [
+          -74.012269,
+          40.804037
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "level": "financial",
+  "provenance": "foundry-osdk-export",
+  "snapshotId": "fcf-2026-11-22-r1-osdk-2026-11-23T01-30-36-107Z",
+  "checks": [
+    "Schema versions, field types, safe integer cents, unique release-scoped IDs",
+    "Source references, route/customer/charge joins, nullable costs with reason codes, invoice/accrual separation",
+    "Effective-date uniqueness, baseline cost completeness, cohort conservation, fixed adoption periods and lead-in dates",
+    "Calendar validity, required release population, 80 eligible golden containers per forecast month",
+    "Shared-engine baseline reset and independently specified 120-container / $16,000 contribution / -$48,000 revenue fixture",
+    "Canonical whole-source digest matches Foundry release control across every exported record"
+  ],
+  "warnings": [],
+  "counts": {
+    "locations": 28,
+    "routes": 72,
+    "rateComponents": 288,
+    "customers": 75,
+    "customerOffers": 225,
+    "servicingAssumptions": 225,
+    "forecastCohorts": 226,
+    "capacity": 21,
+    "financingTerms": 1,
+    "shipments": 5400,
+    "shipmentCharges": 16200,
+    "sources": 3
+  },
+  "errors": [],
+  "golden": {
+    "migratedContainers": 120,
+    "contributionDeltaCents": 1600000,
+    "revenueDeltaCents": -4800000,
+    "bridgeResidualCents": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-11-23T15:18:38.993355Z",
+  "snapshotId": "fcf-isocost-warehouse-routes-2026-11-23-r1-osdk-2026-11-23T15-18-27-744Z",
+  "releaseId": "fcf-isocost-warehouse-routes-2026-11-23-r1",
+  "sourcePayloadSha256": "dbd5f8db204ae06bca1781d49de77178357e3b31c47c094d2e86ca2ad034178c",
+  "referenceSourcePayloadSha256": "13479ca695a4d09a15784ce433bb9c74890cd895cb87877aa8266021312f0b7e",
+  "numericOnlyHashReconstruction": "dbd5f8db204ae06bca1781d49de77178357e3b31c47c094d2e86ca2ad034178c",
+  "selectedSha256": "7c0009a7af958af99f59622e46a2950ff892acf880e802df42e4a2f7c7581264",
+  "selectedBytes": 3246878,
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 120,
+    "isocostDestination": 38,
+    "isocostOrigin": 3,
+    "isocostOceanRoute": 9,
+    "isocostRoadRoute": 42
+  },
+  "exactMetadataRouteOriginAndWarehouseDifferences": 0,
+  "numeric": {
+    "compared": 216342,
+    "different": 34,
+    "maximumAbsoluteDifference": 1.000444171950221e-09
+  },
+  "independentWarehouseCatalogUnchanged": true,
+  "selectedEqualsImmutable": true,
+  "manifestHashesAndSizesVerified": true,
+  "note": "Only computed inland floats may differ within1e-8; all source metadata, origin profiles, marine/road geometry and land flags compare exactly. Actual source text hash was verified during OSDK extraction; this audit reconstructs it from original JSON number types."
+}

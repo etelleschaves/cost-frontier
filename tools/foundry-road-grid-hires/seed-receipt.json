@@ -1,0 +1,40 @@
+{
+  "artifactKind": "public-reference-inputs-not-Foundry-export",
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r2",
+  "routing": {
+    "configJsonBytes": 6062401,
+    "configJsonSha256": "ed2ae01acb343b14a10a7dd73079a95e90754452ef793fff64fa833ca98884ab",
+    "files": {
+      "json": {
+        "bytes": 6062402,
+        "sha256": "d0befb625f1fccd063d98df76500f5778e978fe1f142ad38706d5706198f3831"
+      },
+      "csv": {
+        "bytes": 6074105,
+        "sha256": "926f1dd3df050789cd08f91372b5a198dbc51e784a42acbc7495a9406121260c"
+      },
+      "parquet": {
+        "bytes": 3428244,
+        "sha256": "72fc283c04355e64a96139082623a8e0a8e75ff5f2c692adde13701df5ee8d96"
+      }
+    }
+  },
+  "matrix": {
+    "configJsonBytes": 9763325,
+    "configJsonSha256": "c90cd276a06735685eb081cdb118810b4de790dd133d181a2466cc05b855a5b4",
+    "files": {
+      "json": {
+        "bytes": 9763326,
+        "sha256": "7c65244f7c85b293d7ebe2493625f4cfbfd6a62c230d007387e445794c19816e"
+      },
+      "csv": {
+        "bytes": 10339513,
+        "sha256": "47373560cdffe5da05689d85ed1a19d87e20d7b5cdc2bef4f1d85b4babbf91f1"
+      },
+      "parquet": {
+        "bytes": 3603819,
+        "sha256": "308130fd0dd7947e6d7e1183f36c8b449dfb03b25fa589a0871e5bcd79631bfe"
+      }
+    }
+  }
+}

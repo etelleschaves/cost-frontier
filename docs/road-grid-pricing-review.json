@@ -1,0 +1,4178 @@
+{
+  "artifactKind": "local-reference-independent-review-not-a-published-export",
+  "sourceMatrixSha256": "12620bd756d712a0f57dc23dfcff53e6c2b2ea7f66661c73991a6d7ce58f77f7",
+  "routeChecks": 864,
+  "maxArithmeticDifferenceUsd": 4.721437107946258e-08,
+  "namedVsGridComparisons": 228,
+  "namedVsGridWinnerDifferences": 18,
+  "unavailableNeighborComparisons": 18,
+  "differences": [
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 5266.416293993658,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 4134.15364902789,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 4363.557705180835,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 7745.187917191466,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 6667.069752041589,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 6754.827614901384,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 3840.3888967333833,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 3134.42762163063,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 2937.5303079205614,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 4872.585177465438,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 4293.097149301863,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 3882.224875175356,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 4398.1971159114655,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 3260.7289914936437,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 3495.3385270986437,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 5864.365999383246,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 4491.727286288165,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 4874.005697093164,
+      "gridCost": null,
+      "status": "offshore"
+    }
+  ],
+  "allComparisons": [
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Atlanta",
+      "destinationId": "fcf-2026-11-22-r1:market-atlanta",
+      "cellIndex": 15937,
+      "cellCoordinate": [
+        -84.4375,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4477.050542797288,
+      "gridCost": 4488.699699573726,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Boston",
+      "destinationId": "fcf-2026-11-22-r1:market-boston",
+      "cellIndex": 8182,
+      "cellCoordinate": [
+        -71.1625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4667.826625311986,
+      "gridCost": 4665.900309474863,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Charlotte",
+      "destinationId": "fcf-2026-11-22-r1:market-charlotte",
+      "cellIndex": 14749,
+      "cellCoordinate": [
+        -80.89750000000001,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4485.710731355945,
+      "gridCost": 4474.047834268452,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Chicago",
+      "destinationId": "fcf-2026-11-22-r1:market-chicago",
+      "cellIndex": 8526,
+      "cellCoordinate": [
+        -87.6825,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5458.2550931746855,
+      "gridCost": 5461.2082642863425,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Columbus",
+      "destinationId": "fcf-2026-11-22-r1:market-columbus",
+      "cellIndex": 10342,
+      "cellCoordinate": [
+        -82.9625,
+        39.9688735992391
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5102.237383691685,
+      "gridCost": 5098.923529579973,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Dallas",
+      "destinationId": "fcf-2026-11-22-r1:market-dallas",
+      "cellIndex": 16695,
+      "cellCoordinate": [
+        -96.8275,
+        32.85939152660709
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5014.541677462096,
+      "gridCost": 5016.6377420985345,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Denver",
+      "destinationId": "fcf-2026-11-22-r1:market-denver",
+      "cellIndex": 10467,
+      "cellCoordinate": [
+        -105.0875,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4618.368553254439,
+      "gridCost": 4613.923804588082,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 5266.416293993658,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Houston",
+      "destinationId": "fcf-2026-11-22-r1:market-houston",
+      "cellIndex": 19300,
+      "cellCoordinate": [
+        -95.35249999999999,
+        29.790077533677184
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5122.453290508959,
+      "gridCost": 5119.911908551767,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Indianapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-indianapolis",
+      "cellIndex": 10531,
+      "cellCoordinate": [
+        -86.20750000000001,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5195.707251848124,
+      "gridCost": 5199.0095351741365,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Kansas City",
+      "destinationId": "fcf-2026-11-22-r1:market-kansas-city",
+      "cellIndex": 11103,
+      "cellCoordinate": [
+        -94.4675,
+        39.116162331359654
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5191.647332654384,
+      "gridCost": 5199.788998256726,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Los Angeles",
+      "destinationId": "fcf-2026-11-22-r1:market-los-angeles",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 3657.3674743727533,
+      "gridCost": 3657.915607434123,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Memphis",
+      "destinationId": "fcf-2026-11-22-r1:market-memphis",
+      "cellIndex": 14718,
+      "cellCoordinate": [
+        -90.04249999999999,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5031.950302029192,
+      "gridCost": 5033.206635916151,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Miami",
+      "destinationId": "fcf-2026-11-22-r1:market-miami",
+      "cellIndex": 22551,
+      "cellCoordinate": [
+        -80.3075,
+        25.87988957927001
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4820.70658842852,
+      "gridCost": 4816.6970410045615,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Minneapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-minneapolis",
+      "cellIndex": 5307,
+      "cellCoordinate": [
+        -93.2875,
+        45.058701344033864
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5469.667375913726,
+      "gridCost": 5474.170859484041,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Nashville",
+      "destinationId": "fcf-2026-11-22-r1:market-nashville",
+      "cellIndex": 13729,
+      "cellCoordinate": [
+        -86.7975,
+        36.2730925557003
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4842.864908668863,
+      "gridCost": 4853.492130283863,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "New York",
+      "destinationId": "fcf-2026-11-22-r1:market-new-york",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4337.855653632096,
+      "gridCost": 4337.0761038879045,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Phoenix",
+      "destinationId": "fcf-2026-11-22-r1:market-phoenix",
+      "cellIndex": 16043,
+      "cellCoordinate": [
+        -112.1675,
+        33.553295387179304
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 3998.1361462068767,
+      "gridCost": 3997.4708399968767,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Portland",
+      "destinationId": "fcf-2026-11-22-r1:market-portland",
+      "cellIndex": 4807,
+      "cellCoordinate": [
+        -122.7875,
+        45.447921370295774
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4574.659109212589,
+      "gridCost": 4569.200916551548,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Sacramento",
+      "destinationId": "fcf-2026-11-22-r1:market-sacramento",
+      "cellIndex": 11611,
+      "cellCoordinate": [
+        -121.6075,
+        38.46977034398574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4024.047610584356,
+      "gridCost": 4031.793675879849,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Salt Lake City",
+      "destinationId": "fcf-2026-11-22-r1:market-salt-lake-city",
+      "cellIndex": 9444,
+      "cellCoordinate": [
+        -111.8725,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4306.643755090768,
+      "gridCost": 4307.9649936961505,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 4134.15364902789,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Seattle",
+      "destinationId": "fcf-2026-11-22-r1:market-seattle",
+      "cellIndex": 2609,
+      "cellCoordinate": [
+        -122.1975,
+        47.540986299648225
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4738.581212012233,
+      "gridCost": 4736.003402544959,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Washington DC",
+      "destinationId": "fcf-2026-11-22-r1:market-washington-dc",
+      "cellIndex": 11362,
+      "cellCoordinate": [
+        -77.0625,
+        38.901349832010574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4650.73845828274,
+      "gridCost": 4654.949321481931,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Atlanta fulfillment and returns hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:atlanta-moreland",
+      "cellIndex": 16336,
+      "cellCoordinate": [
+        -84.7325,
+        33.322605650751576
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4488.805011777918,
+      "gridCost": 4481.311845149617,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Chicago warehouse — Franklin Park",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-franklin-park",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5486.625567806356,
+      "gridCost": 5481.384455204027,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Dallas/Fort Worth fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:dallas-lewisville",
+      "cellIndex": 16494,
+      "cellCoordinate": [
+        -97.1225,
+        33.091303645712564
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5013.734280241684,
+      "gridCost": 4986.660398829041,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Los Angeles (I) warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:los-angeles-mckinley",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 3658.3752228460135,
+      "gridCost": 3657.915607434123,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Los Angeles (II) / San Bernardino fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:san-bernardino",
+      "cellIndex": 15626,
+      "cellCoordinate": [
+        -117.1825,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 3706.2196037961917,
+      "gridCost": 3706.669311416069,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "New Jersey / Phillipsburg fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:new-jersey-phillipsburg",
+      "cellIndex": 9768,
+      "cellCoordinate": [
+        -75.29249999999999,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4413.1502657284655,
+      "gridCost": 4427.961131128041,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Pleasant Prairie automated fulfillment warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:pleasant-prairie",
+      "cellIndex": 7925,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.463781797969354
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5537.986735890643,
+      "gridCost": 5532.372646319342,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Chicago fulfillment hub — Des Plaines",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-des-plaines",
+      "cellIndex": 8325,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.05458207386358
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5486.698427589987,
+      "gridCost": 5502.745114590192,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Chicago sortation — North Lake",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-northlake-sortation",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5483.4793092619175,
+      "gridCost": 5481.384455204027,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Perris replenishment / reserve storage",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:perris-replenishment",
+      "cellIndex": 15826,
+      "cellCoordinate": [
+        -117.1825,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 3699.7630958439863,
+      "gridCost": 3706.6844994354656,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "Custom Goods replenishment — Fontana",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:fontana-custom-goods",
+      "cellIndex": 15625,
+      "cellCoordinate": [
+        -117.4775,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 3689.311309529192,
+      "gridCost": 3690.780215980055,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 4363.557705180835,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "East Coast LCL-prep warehouse — North Bergen",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:north-bergen-amazon-prep",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4339.620243551165,
+      "gridCost": 4337.0761038879045,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 80000,
+      "destination": "East Coast ocean-prep warehouse — Edison",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:edison-amazon-prep",
+      "cellIndex": 9771,
+      "cellCoordinate": [
+        -74.4075,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4353.195847719274,
+      "gridCost": 4347.290437206781,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Atlanta",
+      "destinationId": "fcf-2026-11-22-r1:market-atlanta",
+      "cellIndex": 15937,
+      "cellCoordinate": [
+        -84.4375,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 7045.483273186329,
+      "gridCost": 7058.339028147973,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Boston",
+      "destinationId": "fcf-2026-11-22-r1:market-boston",
+      "cellIndex": 8182,
+      "cellCoordinate": [
+        -71.1625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 7088.5851529086995,
+      "gridCost": 7086.472145601987,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Charlotte",
+      "destinationId": "fcf-2026-11-22-r1:market-charlotte",
+      "cellIndex": 14749,
+      "cellCoordinate": [
+        -80.89750000000001,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 7055.040468142794,
+      "gridCost": 7042.1695496569455,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Chicago",
+      "destinationId": "fcf-2026-11-22-r1:market-chicago",
+      "cellIndex": 8526,
+      "cellCoordinate": [
+        -87.6825,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7620.325903981192,
+      "gridCost": 7615.533586188288,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Columbus",
+      "destinationId": "fcf-2026-11-22-r1:market-columbus",
+      "cellIndex": 10342,
+      "cellCoordinate": [
+        -82.9625,
+        39.9688735992391
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 7604.758617255137,
+      "gridCost": 7600.873837716754,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Dallas",
+      "destinationId": "fcf-2026-11-22-r1:market-dallas",
+      "cellIndex": 16695,
+      "cellCoordinate": [
+        -96.8275,
+        32.85939152660709
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6968.7448116451105,
+      "gridCost": 6971.171675586753,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Denver",
+      "destinationId": "fcf-2026-11-22-r1:market-denver",
+      "cellIndex": 10467,
+      "cellCoordinate": [
+        -105.0875,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6510.047951919643,
+      "gridCost": 6504.901736447808,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 7745.187917191466,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Houston",
+      "destinationId": "fcf-2026-11-22-r1:market-houston",
+      "cellIndex": 19300,
+      "cellCoordinate": [
+        -95.35249999999999,
+        29.790077533677184
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7093.686951859096,
+      "gridCost": 7090.744490975876,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Indianapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-indianapolis",
+      "cellIndex": 10531,
+      "cellCoordinate": [
+        -86.20750000000001,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7671.072501137412,
+      "gridCost": 7669.705612784178,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Kansas City",
+      "destinationId": "fcf-2026-11-22-r1:market-kansas-city",
+      "cellIndex": 11103,
+      "cellCoordinate": [
+        -94.4675,
+        39.116162331359654
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7173.801144106439,
+      "gridCost": 7183.227721070973,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Los Angeles",
+      "destinationId": "fcf-2026-11-22-r1:market-los-angeles",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5397.382427273575,
+      "gridCost": 5398.017066263712,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Memphis",
+      "destinationId": "fcf-2026-11-22-r1:market-memphis",
+      "cellIndex": 14718,
+      "cellCoordinate": [
+        -90.04249999999999,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7371.52131356611,
+      "gridCost": 7370.588622954809,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Miami",
+      "destinationId": "fcf-2026-11-22-r1:market-miami",
+      "cellIndex": 22551,
+      "cellCoordinate": [
+        -80.3075,
+        25.87988957927001
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 7424.734577833453,
+      "gridCost": 7420.309728899356,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Minneapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-minneapolis",
+      "cellIndex": 5307,
+      "cellCoordinate": [
+        -93.2875,
+        45.058701344033864
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7495.698095207972,
+      "gridCost": 7500.912315093904,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Nashville",
+      "destinationId": "fcf-2026-11-22-r1:market-nashville",
+      "cellIndex": 13729,
+      "cellCoordinate": [
+        -86.7975,
+        36.2730925557003
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 7449.188015995987,
+      "gridCost": 7460.915985610987,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "New York",
+      "destinationId": "fcf-2026-11-22-r1:market-new-york",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 6726.63461565511,
+      "gridCost": 6725.779514824891,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Phoenix",
+      "destinationId": "fcf-2026-11-22-r1:market-phoenix",
+      "cellIndex": 16043,
+      "cellCoordinate": [
+        -112.1675,
+        33.553295387179304
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5791.930946897288,
+      "gridCost": 5791.160642607288,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Portland",
+      "destinationId": "fcf-2026-11-22-r1:market-portland",
+      "cellIndex": 4807,
+      "cellCoordinate": [
+        -122.7875,
+        45.447921370295774
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6459.4403172739585,
+      "gridCost": 6453.120716843055,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Sacramento",
+      "destinationId": "fcf-2026-11-22-r1:market-sacramento",
+      "cellIndex": 11611,
+      "cellCoordinate": [
+        -121.6075,
+        38.46977034398574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5821.931738509836,
+      "gridCost": 5830.900281843685,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Salt Lake City",
+      "destinationId": "fcf-2026-11-22-r1:market-salt-lake-city",
+      "cellIndex": 9444,
+      "cellCoordinate": [
+        -111.8725,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6149.1269875948765,
+      "gridCost": 6150.656743092315,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 6667.069752041589,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Seattle",
+      "destinationId": "fcf-2026-11-22-r1:market-seattle",
+      "cellIndex": 2609,
+      "cellCoordinate": [
+        -122.1975,
+        47.540986299648225
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6649.232479348123,
+      "gridCost": 6646.247841975096,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Washington DC",
+      "destinationId": "fcf-2026-11-22-r1:market-washington-dc",
+      "cellIndex": 11362,
+      "cellCoordinate": [
+        -77.0625,
+        38.901349832010574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 7069.840863900275,
+      "gridCost": 7074.4598284254935,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Atlanta fulfillment and returns hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:atlanta-moreland",
+      "cellIndex": 16336,
+      "cellCoordinate": [
+        -84.7325,
+        33.322605650751576
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 7058.4552483981915,
+      "gridCost": 7050.185953377562,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Chicago warehouse — Franklin Park",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-franklin-park",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7607.577552704835,
+      "gridCost": 7595.955326787658,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Dallas/Fort Worth fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:dallas-lewisville",
+      "cellIndex": 16494,
+      "cellCoordinate": [
+        -97.1225,
+        33.091303645712564
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6967.809991606068,
+      "gridCost": 6936.463331238903,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Los Angeles (I) warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:los-angeles-mckinley",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5398.549217809301,
+      "gridCost": 5398.017066263712,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Los Angeles (II) / San Bernardino fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:san-bernardino",
+      "cellIndex": 15626,
+      "cellCoordinate": [
+        -117.1825,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5453.944361922218,
+      "gridCost": 5454.465042072507,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "New Jersey / Phillipsburg fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:new-jersey-phillipsburg",
+      "cellIndex": 9768,
+      "cellCoordinate": [
+        -75.29249999999999,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 6809.226502960247,
+      "gridCost": 6825.472782577905,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Pleasant Prairie automated fulfillment warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:pleasant-prairie",
+      "cellIndex": 7925,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.463781797969354
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7638.6303517606575,
+      "gridCost": 7630.364726614453,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Chicago fulfillment hub — Des Plaines",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-des-plaines",
+      "cellIndex": 8325,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.05458207386358
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7614.695964345588,
+      "gridCost": 7613.594567874685,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Chicago sortation — North Lake",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-northlake-sortation",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7605.179745251863,
+      "gridCost": 7595.955326787658,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Perris replenishment / reserve storage",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:perris-replenishment",
+      "cellIndex": 15826,
+      "cellCoordinate": [
+        -117.1825,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5446.468892880699,
+      "gridCost": 5454.4826270672465,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "Custom Goods replenishment — Fontana",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:fontana-custom-goods",
+      "cellIndex": 15625,
+      "cellCoordinate": [
+        -117.4775,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5434.3676137352195,
+      "gridCost": 5436.068341913206,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 6754.827614901384,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "East Coast LCL-prep warehouse — North Bergen",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:north-bergen-amazon-prep",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 6728.570223110617,
+      "gridCost": 6725.779514824891,
+      "status": "routed"
+    },
+    {
+      "origin": "CNSGH",
+      "cargoValue": 300000,
+      "destination": "East Coast ocean-prep warehouse — Edison",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:edison-amazon-prep",
+      "cellIndex": 9771,
+      "cellCoordinate": [
+        -74.4075,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 6743.461524585027,
+      "gridCost": 6736.983783554178,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Atlanta",
+      "destinationId": "fcf-2026-11-22-r1:market-atlanta",
+      "cellIndex": 15937,
+      "cellCoordinate": [
+        -84.4375,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3477.324515400027,
+      "gridCost": 3488.9736721764657,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Boston",
+      "destinationId": "fcf-2026-11-22-r1:market-boston",
+      "cellIndex": 8182,
+      "cellCoordinate": [
+        -71.1625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3241.799228051713,
+      "gridCost": 3239.872912214589,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Charlotte",
+      "destinationId": "fcf-2026-11-22-r1:market-charlotte",
+      "cellIndex": 14749,
+      "cellCoordinate": [
+        -80.89750000000001,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3485.9847039586853,
+      "gridCost": 3474.321806871192,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Chicago",
+      "destinationId": "fcf-2026-11-22-r1:market-chicago",
+      "cellIndex": 8526,
+      "cellCoordinate": [
+        -87.6825,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4112.571456742165,
+      "gridCost": 4115.727623635124,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Columbus",
+      "destinationId": "fcf-2026-11-22-r1:market-columbus",
+      "cellIndex": 10342,
+      "cellCoordinate": [
+        -82.9625,
+        39.9688735992391
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3712.367004786096,
+      "gridCost": 3708.82545880826,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Dallas",
+      "destinationId": "fcf-2026-11-22-r1:market-dallas",
+      "cellIndex": 16695,
+      "cellCoordinate": [
+        -96.8275,
+        32.85939152660709
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4545.3838812461645,
+      "gridCost": 4555.047202421274,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Denver",
+      "destinationId": "fcf-2026-11-22-r1:market-denver",
+      "cellIndex": 10467,
+      "cellCoordinate": [
+        -105.0875,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5523.573971486671,
+      "gridCost": 5530.190651312561,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 3840.3888967333833,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Houston",
+      "destinationId": "fcf-2026-11-22-r1:market-houston",
+      "cellIndex": 19300,
+      "cellCoordinate": [
+        -95.35249999999999,
+        29.790077533677184
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4525.111327407643,
+      "gridCost": 4524.950421213493,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Indianapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-indianapolis",
+      "cellIndex": 10531,
+      "cellCoordinate": [
+        -86.20750000000001,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3985.408045265548,
+      "gridCost": 3988.591166469082,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Kansas City",
+      "destinationId": "fcf-2026-11-22-r1:market-kansas-city",
+      "cellIndex": 11103,
+      "cellCoordinate": [
+        -94.4675,
+        39.116162331359654
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4649.205260974041,
+      "gridCost": 4648.769458280123,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Los Angeles",
+      "destinationId": "fcf-2026-11-22-r1:market-los-angeles",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4888.874323687822,
+      "gridCost": 4889.422456749192,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Memphis",
+      "destinationId": "fcf-2026-11-22-r1:market-memphis",
+      "cellIndex": 14718,
+      "cellCoordinate": [
+        -90.04249999999999,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4032.2242746319316,
+      "gridCost": 4033.48060851889,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Miami",
+      "destinationId": "fcf-2026-11-22-r1:market-miami",
+      "cellIndex": 22551,
+      "cellCoordinate": [
+        -80.3075,
+        25.87988957927001
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3820.9805610312605,
+      "gridCost": 3816.9710136073013,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Minneapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-minneapolis",
+      "cellIndex": 5307,
+      "cellCoordinate": [
+        -93.2875,
+        45.058701344033864
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4752.639470673932,
+      "gridCost": 4763.871884950233,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Nashville",
+      "destinationId": "fcf-2026-11-22-r1:market-nashville",
+      "cellIndex": 13729,
+      "cellCoordinate": [
+        -86.7975,
+        36.2730925557003
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3843.1388812716027,
+      "gridCost": 3853.7661028866028,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "New York",
+      "destinationId": "fcf-2026-11-22-r1:market-new-york",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 2911.828256371822,
+      "gridCost": 2911.04870662763,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Phoenix",
+      "destinationId": "fcf-2026-11-22-r1:market-phoenix",
+      "cellIndex": 16043,
+      "cellCoordinate": [
+        -112.1675,
+        33.553295387179304
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5229.6429955219455,
+      "gridCost": 5228.977689311945,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Portland",
+      "destinationId": "fcf-2026-11-22-r1:market-portland",
+      "cellIndex": 4807,
+      "cellCoordinate": [
+        -122.7875,
+        45.447921370295774
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5806.1659585276575,
+      "gridCost": 5800.707765866617,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Sacramento",
+      "destinationId": "fcf-2026-11-22-r1:market-sacramento",
+      "cellIndex": 11611,
+      "cellCoordinate": [
+        -121.6075,
+        38.46977034398574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5255.554459899425,
+      "gridCost": 5263.300525194918,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Salt Lake City",
+      "destinationId": "fcf-2026-11-22-r1:market-salt-lake-city",
+      "cellIndex": 9444,
+      "cellCoordinate": [
+        -111.8725,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5538.150604405836,
+      "gridCost": 5539.471843011219,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 3134.42762163063,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Seattle",
+      "destinationId": "fcf-2026-11-22-r1:market-seattle",
+      "cellIndex": 2609,
+      "cellCoordinate": [
+        -122.1975,
+        47.540986299648225
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5970.088061327301,
+      "gridCost": 5967.510251860027,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Washington DC",
+      "destinationId": "fcf-2026-11-22-r1:market-washington-dc",
+      "cellIndex": 11362,
+      "cellCoordinate": [
+        -77.0625,
+        38.901349832010574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3224.711061022466,
+      "gridCost": 3228.9219242216577,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Atlanta fulfillment and returns hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:atlanta-moreland",
+      "cellIndex": 16336,
+      "cellCoordinate": [
+        -84.7325,
+        33.322605650751576
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3489.0789843806574,
+      "gridCost": 3481.5858177523564,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Chicago warehouse — Franklin Park",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-franklin-park",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4140.346285581863,
+      "gridCost": 4141.507833041425,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Dallas/Fort Worth fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:dallas-lewisville",
+      "cellIndex": 16494,
+      "cellCoordinate": [
+        -97.1225,
+        33.091303645712564
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4577.836130312384,
+      "gridCost": 4591.728391805137,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Los Angeles (I) warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:los-angeles-mckinley",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4889.882072161083,
+      "gridCost": 4889.422456749192,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Los Angeles (II) / San Bernardino fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:san-bernardino",
+      "cellIndex": 15626,
+      "cellCoordinate": [
+        -117.1825,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4937.72645311126,
+      "gridCost": 4938.176160731136,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "New Jersey / Phillipsburg fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:new-jersey-phillipsburg",
+      "cellIndex": 9768,
+      "cellCoordinate": [
+        -75.29249999999999,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 2987.122868468192,
+      "gridCost": 3001.933733867767,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Pleasant Prairie automated fulfillment warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:pleasant-prairie",
+      "cellIndex": 7925,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.463781797969354
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4197.783808059301,
+      "gridCost": 4191.783719283822,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Chicago fulfillment hub — Des Plaines",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-des-plaines",
+      "cellIndex": 8325,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.05458207386358
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4142.970032239644,
+      "gridCost": 4150.443333788658,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Chicago sortation — North Lake",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-northlake-sortation",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4138.881477881055,
+      "gridCost": 4141.507833041425,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Perris replenishment / reserve storage",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:perris-replenishment",
+      "cellIndex": 15826,
+      "cellCoordinate": [
+        -117.1825,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4931.269945159055,
+      "gridCost": 4938.191348750534,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "Custom Goods replenishment — Fontana",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:fontana-custom-goods",
+      "cellIndex": 15625,
+      "cellCoordinate": [
+        -117.4775,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4920.81815884426,
+      "gridCost": 4922.287065295123,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 2937.5303079205614,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "East Coast LCL-prep warehouse — North Bergen",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:north-bergen-amazon-prep",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 2913.5928462908905,
+      "gridCost": 2911.04870662763,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 80000,
+      "destination": "East Coast ocean-prep warehouse — Edison",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:edison-amazon-prep",
+      "cellIndex": 9771,
+      "cellCoordinate": [
+        -74.4075,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 2927.168450459,
+      "gridCost": 2921.263039946507,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Atlanta",
+      "destinationId": "fcf-2026-11-22-r1:market-atlanta",
+      "cellIndex": 15937,
+      "cellCoordinate": [
+        -84.4375,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4671.5106704466025,
+      "gridCost": 4684.366425408246,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Boston",
+      "destinationId": "fcf-2026-11-22-r1:market-boston",
+      "cellIndex": 8182,
+      "cellCoordinate": [
+        -71.1625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4215.982413182672,
+      "gridCost": 4213.869405875959,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Charlotte",
+      "destinationId": "fcf-2026-11-22-r1:market-charlotte",
+      "cellIndex": 14749,
+      "cellCoordinate": [
+        -80.89750000000001,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4681.067865403069,
+      "gridCost": 4668.196946917219,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Chicago",
+      "destinationId": "fcf-2026-11-22-r1:market-chicago",
+      "cellIndex": 8526,
+      "cellCoordinate": [
+        -87.6825,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5171.146663981616,
+      "gridCost": 5174.608714944712,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Columbus",
+      "destinationId": "fcf-2026-11-22-r1:market-columbus",
+      "cellIndex": 10342,
+      "cellCoordinate": [
+        -82.9625,
+        39.9688735992391
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4732.15587752911,
+      "gridCost": 4728.271097990726,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Dallas",
+      "destinationId": "fcf-2026-11-22-r1:market-dallas",
+      "cellIndex": 16695,
+      "cellCoordinate": [
+        -96.8275,
+        32.85939152660709
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5850.197654245616,
+      "gridCost": 5860.861884407028,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Denver",
+      "destinationId": "fcf-2026-11-22-r1:market-denver",
+      "cellIndex": 10467,
+      "cellCoordinate": [
+        -105.0875,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 6860.447871384302,
+      "gridCost": 6864.732065363301,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 4872.585177465438,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Houston",
+      "destinationId": "fcf-2026-11-22-r1:market-houston",
+      "cellIndex": 19300,
+      "cellCoordinate": [
+        -95.35249999999999,
+        29.790077533677184
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5827.825306682164,
+      "gridCost": 5827.64773413185,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Indianapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-indianapolis",
+      "cellIndex": 10531,
+      "cellCoordinate": [
+        -86.20750000000001,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5031.659045237055,
+      "gridCost": 5035.150662808808,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Kansas City",
+      "destinationId": "fcf-2026-11-22-r1:market-kansas-city",
+      "cellIndex": 11103,
+      "cellCoordinate": [
+        -94.4675,
+        39.116162331359654
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5855.192452599369,
+      "gridCost": 5854.681553939177,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Los Angeles",
+      "destinationId": "fcf-2026-11-22-r1:market-los-angeles",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6990.533112205083,
+      "gridCost": 6991.167751195219,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Memphis",
+      "destinationId": "fcf-2026-11-22-r1:market-memphis",
+      "cellIndex": 14718,
+      "cellCoordinate": [
+        -90.04249999999999,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5283.885922695493,
+      "gridCost": 5285.272385292588,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Miami",
+      "destinationId": "fcf-2026-11-22-r1:market-miami",
+      "cellIndex": 22551,
+      "cellCoordinate": [
+        -80.3075,
+        25.87988957927001
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5050.761975093726,
+      "gridCost": 5046.337126159629,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Minneapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-minneapolis",
+      "cellIndex": 5307,
+      "cellCoordinate": [
+        -93.2875,
+        45.058701344033864
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5873.247701297493,
+      "gridCost": 5885.568719646123,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Nashville",
+      "destinationId": "fcf-2026-11-22-r1:market-nashville",
+      "cellIndex": 13729,
+      "cellCoordinate": [
+        -86.7975,
+        36.2730925557003
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5075.21541325626,
+      "gridCost": 5086.943382871261,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "New York",
+      "destinationId": "fcf-2026-11-22-r1:market-new-york",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3854.031875929082,
+      "gridCost": 3853.176775098863,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Phoenix",
+      "destinationId": "fcf-2026-11-22-r1:market-phoenix",
+      "cellIndex": 16043,
+      "cellCoordinate": [
+        -112.1675,
+        33.553295387179304
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7385.081631828794,
+      "gridCost": 7384.311327538795,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Portland",
+      "destinationId": "fcf-2026-11-22-r1:market-portland",
+      "cellIndex": 4807,
+      "cellCoordinate": [
+        -122.7875,
+        45.447921370295774
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 8052.591002205466,
+      "gridCost": 8046.271401774562,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Sacramento",
+      "destinationId": "fcf-2026-11-22-r1:market-sacramento",
+      "cellIndex": 11611,
+      "cellCoordinate": [
+        -121.6075,
+        38.46977034398574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7415.082423441342,
+      "gridCost": 7424.050966775192,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Salt Lake City",
+      "destinationId": "fcf-2026-11-22-r1:market-salt-lake-city",
+      "cellIndex": 9444,
+      "cellCoordinate": [
+        -111.8725,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 7539.6201469855205,
+      "gridCost": 7541.980284599247,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 4293.097149301863,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Seattle",
+      "destinationId": "fcf-2026-11-22-r1:market-seattle",
+      "cellIndex": 2609,
+      "cellCoordinate": [
+        -122.1975,
+        47.540986299648225
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 8242.38316427963,
+      "gridCost": 8239.398526906603,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Washington DC",
+      "destinationId": "fcf-2026-11-22-r1:market-washington-dc",
+      "cellIndex": 11362,
+      "cellCoordinate": [
+        -77.0625,
+        38.901349832010574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4197.238124174247,
+      "gridCost": 4201.857088699466,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Atlanta fulfillment and returns hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:atlanta-moreland",
+      "cellIndex": 16336,
+      "cellCoordinate": [
+        -84.7325,
+        33.322605650751576
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4684.482645658465,
+      "gridCost": 4676.213350637836,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Chicago warehouse — Franklin Park",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-franklin-park",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5201.613326508987,
+      "gridCost": 5202.8874468233425,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Dallas/Fort Worth fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:dallas-lewisville",
+      "cellIndex": 16494,
+      "cellCoordinate": [
+        -97.1225,
+        33.091303645712564
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5886.0112473644385,
+      "gridCost": 5901.342443678014,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Los Angeles (I) warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:los-angeles-mckinley",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6991.699902740809,
+      "gridCost": 6991.167751195219,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Los Angeles (II) / San Bernardino fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:san-bernardino",
+      "cellIndex": 15626,
+      "cellCoordinate": [
+        -117.1825,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7047.095046853726,
+      "gridCost": 7047.615727004013,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "New Jersey / Phillipsburg fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:new-jersey-phillipsburg",
+      "cellIndex": 9768,
+      "cellCoordinate": [
+        -75.29249999999999,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3936.623763234219,
+      "gridCost": 3952.870042851877,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Pleasant Prairie automated fulfillment warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:pleasant-prairie",
+      "cellIndex": 7925,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.463781797969354
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5264.61748109163,
+      "gridCost": 5258.035885881082,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Chicago fulfillment hub — Des Plaines",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-des-plaines",
+      "cellIndex": 8325,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.05458207386358
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5204.491356954164,
+      "gridCost": 5212.688943226466,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Chicago sortation — North Lake",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-northlake-sortation",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5200.006555014205,
+      "gridCost": 5202.8874468233425,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Perris replenishment / reserve storage",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:perris-replenishment",
+      "cellIndex": 15826,
+      "cellCoordinate": [
+        -117.1825,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7039.6195778122055,
+      "gridCost": 7047.633311998754,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "Custom Goods replenishment — Fontana",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:fontana-custom-goods",
+      "cellIndex": 15625,
+      "cellCoordinate": [
+        -117.4775,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7027.518298666726,
+      "gridCost": 7029.219026844712,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 3882.224875175356,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "East Coast LCL-prep warehouse — North Bergen",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:north-bergen-amazon-prep",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3855.9674833845893,
+      "gridCost": 3853.176775098863,
+      "status": "routed"
+    },
+    {
+      "origin": "DEHAM",
+      "cargoValue": 300000,
+      "destination": "East Coast ocean-prep warehouse — Edison",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:edison-amazon-prep",
+      "cellIndex": 9771,
+      "cellCoordinate": [
+        -74.4075,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3870.8587848589996,
+      "gridCost": 3864.3810438281507,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Atlanta",
+      "destinationId": "fcf-2026-11-22-r1:market-atlanta",
+      "cellIndex": 15937,
+      "cellCoordinate": [
+        -84.4375,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3603.625885263041,
+      "gridCost": 3615.275042039479,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Boston",
+      "destinationId": "fcf-2026-11-22-r1:market-boston",
+      "cellIndex": 8182,
+      "cellCoordinate": [
+        -71.1625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3799.6074472297946,
+      "gridCost": 3797.6811313926714,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Charlotte",
+      "destinationId": "fcf-2026-11-22-r1:market-charlotte",
+      "cellIndex": 14749,
+      "cellCoordinate": [
+        -80.89750000000001,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3612.2860738216987,
+      "gridCost": 3600.6231767342056,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Chicago",
+      "destinationId": "fcf-2026-11-22-r1:market-chicago",
+      "cellIndex": 8526,
+      "cellCoordinate": [
+        -87.6825,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4584.830435640439,
+      "gridCost": 4587.783606752096,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Columbus",
+      "destinationId": "fcf-2026-11-22-r1:market-columbus",
+      "cellIndex": 10342,
+      "cellCoordinate": [
+        -82.9625,
+        39.9688735992391
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4228.812726157438,
+      "gridCost": 4225.498872045726,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Dallas",
+      "destinationId": "fcf-2026-11-22-r1:market-dallas",
+      "cellIndex": 16695,
+      "cellCoordinate": [
+        -96.8275,
+        32.85939152660709
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4671.685251109178,
+      "gridCost": 4681.348572284288,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Denver",
+      "destinationId": "fcf-2026-11-22-r1:market-denver",
+      "cellIndex": 10467,
+      "cellCoordinate": [
+        -105.0875,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5544.6699231174525,
+      "gridCost": 5540.225174451096,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 4398.1971159114655,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Houston",
+      "destinationId": "fcf-2026-11-22-r1:market-houston",
+      "cellIndex": 19300,
+      "cellCoordinate": [
+        -95.35249999999999,
+        29.790077533677184
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4651.412697270657,
+      "gridCost": 4651.251791076507,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Indianapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-indianapolis",
+      "cellIndex": 10531,
+      "cellCoordinate": [
+        -86.20750000000001,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4322.282594313877,
+      "gridCost": 4325.584877639891,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Kansas City",
+      "destinationId": "fcf-2026-11-22-r1:market-kansas-city",
+      "cellIndex": 11103,
+      "cellCoordinate": [
+        -94.4675,
+        39.116162331359654
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4775.506630837055,
+      "gridCost": 4775.070828143137,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Los Angeles",
+      "destinationId": "fcf-2026-11-22-r1:market-los-angeles",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4583.668844235767,
+      "gridCost": 4584.2169772971365,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Memphis",
+      "destinationId": "fcf-2026-11-22-r1:market-memphis",
+      "cellIndex": 14718,
+      "cellCoordinate": [
+        -90.04249999999999,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4158.5256444949455,
+      "gridCost": 4159.781978381904,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Miami",
+      "destinationId": "fcf-2026-11-22-r1:market-miami",
+      "cellIndex": 22551,
+      "cellCoordinate": [
+        -80.3075,
+        25.87988957927001
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3947.281930894274,
+      "gridCost": 3943.272383470315,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Minneapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-minneapolis",
+      "cellIndex": 5307,
+      "cellCoordinate": [
+        -93.2875,
+        45.058701344033864
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5254.587841418644,
+      "gridCost": 5265.097637681891,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Nashville",
+      "destinationId": "fcf-2026-11-22-r1:market-nashville",
+      "cellIndex": 13729,
+      "cellCoordinate": [
+        -86.7975,
+        36.2730925557003
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3969.4402511346166,
+      "gridCost": 3980.0674727496166,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "New York",
+      "destinationId": "fcf-2026-11-22-r1:market-new-york",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3469.6364755499044,
+      "gridCost": 3468.8569258057123,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Phoenix",
+      "destinationId": "fcf-2026-11-22-r1:market-phoenix",
+      "cellIndex": 16043,
+      "cellCoordinate": [
+        -112.1675,
+        33.553295387179304
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4924.43751606989,
+      "gridCost": 4923.772209859891,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Portland",
+      "destinationId": "fcf-2026-11-22-r1:market-portland",
+      "cellIndex": 4807,
+      "cellCoordinate": [
+        -122.7875,
+        45.447921370295774
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5500.960479075603,
+      "gridCost": 5495.502286414562,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Sacramento",
+      "destinationId": "fcf-2026-11-22-r1:market-sacramento",
+      "cellIndex": 11611,
+      "cellCoordinate": [
+        -121.6075,
+        38.46977034398574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4950.34898044737,
+      "gridCost": 4958.0950457428635,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Salt Lake City",
+      "destinationId": "fcf-2026-11-22-r1:market-salt-lake-city",
+      "cellIndex": 9444,
+      "cellCoordinate": [
+        -111.8725,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5232.9451249537815,
+      "gridCost": 5234.266363559163,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 3260.7289914936437,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Seattle",
+      "destinationId": "fcf-2026-11-22-r1:market-seattle",
+      "cellIndex": 2609,
+      "cellCoordinate": [
+        -122.1975,
+        47.540986299648225
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 5664.882581875247,
+      "gridCost": 5662.304772407972,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Washington DC",
+      "destinationId": "fcf-2026-11-22-r1:market-washington-dc",
+      "cellIndex": 11362,
+      "cellCoordinate": [
+        -77.0625,
+        38.901349832010574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3782.519280200548,
+      "gridCost": 3786.73014339974,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Atlanta fulfillment and returns hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:atlanta-moreland",
+      "cellIndex": 16336,
+      "cellCoordinate": [
+        -84.7325,
+        33.322605650751576
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 3615.3803542436713,
+      "gridCost": 3607.88718761537,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Chicago warehouse — Franklin Park",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-franklin-park",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4613.2009102721095,
+      "gridCost": 4607.959797669781,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Dallas/Fort Worth fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:dallas-lewisville",
+      "cellIndex": 16494,
+      "cellCoordinate": [
+        -97.1225,
+        33.091303645712564
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4704.137500175398,
+      "gridCost": 4718.029761668151,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Los Angeles (I) warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:los-angeles-mckinley",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4584.676592709027,
+      "gridCost": 4584.2169772971365,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Los Angeles (II) / San Bernardino fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:san-bernardino",
+      "cellIndex": 15626,
+      "cellCoordinate": [
+        -117.1825,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4632.520973659205,
+      "gridCost": 4632.970681279083,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "New Jersey / Phillipsburg fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:new-jersey-phillipsburg",
+      "cellIndex": 9768,
+      "cellCoordinate": [
+        -75.29249999999999,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3544.931087646274,
+      "gridCost": 3559.741953045849,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Pleasant Prairie automated fulfillment warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:pleasant-prairie",
+      "cellIndex": 7925,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.463781797969354
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4664.562078356396,
+      "gridCost": 4658.947988785096,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Chicago fulfillment hub — Des Plaines",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-des-plaines",
+      "cellIndex": 8325,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.05458207386358
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4613.27377005574,
+      "gridCost": 4629.320457055946,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Chicago sortation — North Lake",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-northlake-sortation",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4610.054651727671,
+      "gridCost": 4607.959797669781,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Perris replenishment / reserve storage",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:perris-replenishment",
+      "cellIndex": 15826,
+      "cellCoordinate": [
+        -117.1825,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4626.064465707,
+      "gridCost": 4632.98586929848,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "Custom Goods replenishment — Fontana",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:fontana-custom-goods",
+      "cellIndex": 15625,
+      "cellCoordinate": [
+        -117.4775,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 4615.612679392205,
+      "gridCost": 4617.081585843069,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 3495.3385270986437,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "East Coast LCL-prep warehouse — North Bergen",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:north-bergen-amazon-prep",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3471.401065468973,
+      "gridCost": 3468.8569258057123,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 80000,
+      "destination": "East Coast ocean-prep warehouse — Edison",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:edison-amazon-prep",
+      "cellIndex": 9771,
+      "cellCoordinate": [
+        -74.4075,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 3484.976669637082,
+      "gridCost": 3479.0712591245892,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Atlanta",
+      "destinationId": "fcf-2026-11-22-r1:market-atlanta",
+      "cellIndex": 15937,
+      "cellCoordinate": [
+        -84.4375,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4870.140807432904,
+      "gridCost": 4882.996562394547,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Boston",
+      "destinationId": "fcf-2026-11-22-r1:market-boston",
+      "cellIndex": 8182,
+      "cellCoordinate": [
+        -71.1625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5207.7632351004795,
+      "gridCost": 5205.650227793767,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Charlotte",
+      "destinationId": "fcf-2026-11-22-r1:market-charlotte",
+      "cellIndex": 14749,
+      "cellCoordinate": [
+        -80.89750000000001,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4879.69800238937,
+      "gridCost": 4866.827083903521,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Chicago",
+      "destinationId": "fcf-2026-11-22-r1:market-chicago",
+      "cellIndex": 8526,
+      "cellCoordinate": [
+        -87.6825,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5952.976714305644,
+      "gridCost": 5956.235769415109,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Columbus",
+      "destinationId": "fcf-2026-11-22-r1:market-columbus",
+      "cellIndex": 10342,
+      "cellCoordinate": [
+        -82.9625,
+        39.9688735992391
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5560.083347542644,
+      "gridCost": 5556.426250539973,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Dallas",
+      "destinationId": "fcf-2026-11-22-r1:market-dallas",
+      "cellIndex": 16695,
+      "cellCoordinate": [
+        -96.8275,
+        32.85939152660709
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 6048.827791231917,
+      "gridCost": 6059.492021393329,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Denver",
+      "destinationId": "fcf-2026-11-22-r1:market-denver",
+      "cellIndex": 10467,
+      "cellCoordinate": [
+        -105.0875,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 7128.337005674069,
+      "gridCost": 7135.639028993657,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Detroit",
+      "destinationId": "fcf-2026-11-22-r1:market-detroit",
+      "cellIndex": 8142,
+      "cellCoordinate": [
+        -82.9625,
+        42.25951386696824
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 5864.365999383246,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Houston",
+      "destinationId": "fcf-2026-11-22-r1:market-houston",
+      "cellIndex": 19300,
+      "cellCoordinate": [
+        -95.35249999999999,
+        29.790077533677184
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 6026.455443668466,
+      "gridCost": 6026.277871118151,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Indianapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-indianapolis",
+      "cellIndex": 10531,
+      "cellCoordinate": [
+        -86.20750000000001,
+        39.756678510107754
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5663.234652124287,
+      "gridCost": 5666.878979853589,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Kansas City",
+      "destinationId": "fcf-2026-11-22-r1:market-kansas-city",
+      "cellIndex": 11103,
+      "cellCoordinate": [
+        -94.4675,
+        39.116162331359654
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 6163.402797890205,
+      "gridCost": 6162.921855536014,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Los Angeles",
+      "destinationId": "fcf-2026-11-22-r1:market-los-angeles",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6396.012564259876,
+      "gridCost": 6396.647203250013,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Memphis",
+      "destinationId": "fcf-2026-11-22-r1:market-memphis",
+      "cellIndex": 14718,
+      "cellCoordinate": [
+        -90.04249999999999,
+        35.15080854353475
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5482.516059681795,
+      "gridCost": 5483.90252227889,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Miami",
+      "destinationId": "fcf-2026-11-22-r1:market-miami",
+      "cellIndex": 22551,
+      "cellCoordinate": [
+        -80.3075,
+        25.87988957927001
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5249.392112080028,
+      "gridCost": 5244.967263145931,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Minneapolis",
+      "destinationId": "fcf-2026-11-22-r1:market-minneapolis",
+      "cellIndex": 5307,
+      "cellCoordinate": [
+        -93.2875,
+        45.058701344033864
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 6692.106356053164,
+      "gridCost": 6703.704737655589,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Nashville",
+      "destinationId": "fcf-2026-11-22-r1:market-nashville",
+      "cellIndex": 13729,
+      "cellCoordinate": [
+        -86.7975,
+        36.2730925557003
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5273.845550242562,
+      "gridCost": 5285.573519857562,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "New York",
+      "destinationId": "fcf-2026-11-22-r1:market-new-york",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4845.812697846891,
+      "gridCost": 4844.957597016672,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Phoenix",
+      "destinationId": "fcf-2026-11-22-r1:market-phoenix",
+      "cellIndex": 16043,
+      "cellCoordinate": [
+        -112.1675,
+        33.553295387179304
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6790.561083883589,
+      "gridCost": 6789.79077959359,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Portland",
+      "destinationId": "fcf-2026-11-22-r1:market-portland",
+      "cellIndex": 4807,
+      "cellCoordinate": [
+        -122.7875,
+        45.447921370295774
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7458.07045426026,
+      "gridCost": 7451.750853829357,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Sacramento",
+      "destinationId": "fcf-2026-11-22-r1:market-sacramento",
+      "cellIndex": 11611,
+      "cellCoordinate": [
+        -121.6075,
+        38.46977034398574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6820.561875496137,
+      "gridCost": 6829.530418829987,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Salt Lake City",
+      "destinationId": "fcf-2026-11-22-r1:market-salt-lake-city",
+      "cellIndex": 9444,
+      "cellCoordinate": [
+        -111.8725,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7147.757124581178,
+      "gridCost": 7149.286880078616,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Savannah",
+      "destinationId": "fcf-2026-11-22-r1:market-savannah",
+      "cellIndex": 17548,
+      "cellCoordinate": [
+        -81.1925,
+        31.925686599954254
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": null,
+      "exactCost": 4491.727286288165,
+      "gridCost": null,
+      "status": "snap-too-far"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Seattle",
+      "destinationId": "fcf-2026-11-22-r1:market-seattle",
+      "cellIndex": 2609,
+      "cellCoordinate": [
+        -122.1975,
+        47.540986299648225
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 7647.862616334424,
+      "gridCost": 7644.877978961397,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Washington DC",
+      "destinationId": "fcf-2026-11-22-r1:market-washington-dc",
+      "cellIndex": 11362,
+      "cellCoordinate": [
+        -77.0625,
+        38.901349832010574
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 5189.018946092055,
+      "gridCost": 5193.637910617274,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Atlanta fulfillment and returns hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:atlanta-moreland",
+      "cellIndex": 16336,
+      "cellCoordinate": [
+        -84.7325,
+        33.322605650751576
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 4883.112782644766,
+      "gridCost": 4874.843487624137,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Chicago warehouse — Franklin Park",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-franklin-park",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5984.285750298411,
+      "gridCost": 5978.501772977179,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Dallas/Fort Worth fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:dallas-lewisville",
+      "cellIndex": 16494,
+      "cellCoordinate": [
+        -97.1225,
+        33.091303645712564
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 6084.64138435074,
+      "gridCost": 6099.9725806643155,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Los Angeles (I) warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:los-angeles-mckinley",
+      "cellIndex": 15622,
+      "cellCoordinate": [
+        -118.3625,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6397.179354795602,
+      "gridCost": 6396.647203250013,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Los Angeles (II) / San Bernardino fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:san-bernardino",
+      "cellIndex": 15626,
+      "cellCoordinate": [
+        -117.1825,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6452.574498908521,
+      "gridCost": 6453.095179058808,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "New Jersey / Phillipsburg fulfillment hub",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:new-jersey-phillipsburg",
+      "cellIndex": 9768,
+      "cellCoordinate": [
+        -75.29249999999999,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4928.404585152028,
+      "gridCost": 4944.650864769685,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Pleasant Prairie automated fulfillment warehouse",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:pleasant-prairie",
+      "cellIndex": 7925,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.463781797969354
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 6040.966813411739,
+      "gridCost": 6034.771226808109,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Chicago fulfillment hub — Des Plaines",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-des-plaines",
+      "cellIndex": 8325,
+      "cellCoordinate": [
+        -87.97749999999999,
+        42.05458207386358
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5984.366156793274,
+      "gridCost": 6002.074930002795,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Chicago sortation — North Lake",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:chicago-northlake-sortation",
+      "cellIndex": 8525,
+      "cellCoordinate": [
+        -87.97749999999999,
+        41.848986891341546
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-sav",
+      "exactCost": 5980.813608128767,
+      "gridCost": 5978.501772977179,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Perris replenishment / reserve storage",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:perris-replenishment",
+      "cellIndex": 15826,
+      "cellCoordinate": [
+        -117.1825,
+        33.78337074590827
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6445.099029867,
+      "gridCost": 6453.112764053548,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "Custom Goods replenishment — Fontana",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:fontana-custom-goods",
+      "cellIndex": 15625,
+      "cellCoordinate": [
+        -117.4775,
+        34.012829663147166
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-la",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-la",
+      "exactCost": 6432.997750721521,
+      "gridCost": 6434.698478899507,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:springfield-gardens-amazon-prep",
+      "cellIndex": 9773,
+      "cellCoordinate": [
+        -73.8175,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": null,
+      "exactCost": 4874.005697093164,
+      "gridCost": null,
+      "status": "offshore"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "East Coast LCL-prep warehouse — North Bergen",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:north-bergen-amazon-prep",
+      "cellIndex": 9572,
+      "cellCoordinate": [
+        -74.1125,
+        40.81107919334675
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4847.748305302397,
+      "gridCost": 4844.957597016672,
+      "status": "routed"
+    },
+    {
+      "origin": "BRSSZ",
+      "cargoValue": 300000,
+      "destination": "East Coast ocean-prep warehouse — Edison",
+      "destinationId": "fcf-isocost-road-grid-2026-11-23-r1:warehouse:edison-amazon-prep",
+      "cellIndex": 9771,
+      "cellCoordinate": [
+        -74.4075,
+        40.60151561779652
+      ],
+      "exactWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "gridWinner": "fcf-2026-11-22-r1:gateway-ny",
+      "exactCost": 4862.639606776808,
+      "gridCost": 4856.1618657459585,
+      "status": "routed"
+    }
+  ],
+  "validationScope": "Original evidence below is the local producer reference and browser-runtime review. actualExportValidation adds independent checks against the immutable actual OSDK export selected after the successful Foundry build. The original local review, source discrepancies and resolution limitations are preserved.",
+  "namedVsGridAvailableComparisons": 210,
+  "namedVsGridAvailableWinnerMatches": 210,
+  "unavailableNearestCellCases": [
+    {
+      "destination": "Detroit",
+      "cellIndex": 8142,
+      "sourceStatus": "offshore",
+      "meaning": "The sample center is outside the contiguous-US land mask. The legacy status name offshore also includes non-US land; it must not be interpreted as proof that this coordinate is physically water.",
+      "exactNamedDestinationRoutable": true
+    },
+    {
+      "destination": "Savannah",
+      "cellIndex": 17548,
+      "sourceStatus": "snap-too-far",
+      "meaning": "The sampled cell center exceeds the 2,000 m accepted road snap offset. The exact named city coordinate remains routable.",
+      "exactNamedDestinationRoutable": true
+    },
+    {
+      "destination": "East Coast air-prep warehouse — Springfield Gardens",
+      "cellIndex": 9773,
+      "sourceStatus": "offshore",
+      "meaning": "The sample center is outside the contiguous-US land mask. The exact named warehouse reference remains routable.",
+      "exactNamedDestinationRoutable": true
+    }
+  ],
+  "arithmeticChecks": "Raw provider metres / 1609.344; fixed gateway rates 0.9 / 1.4 / 1.5 USD per mile; inland days = miles / 480; approved origin bases; LA-only scenario delay; capital = cargoValue × annualRate × totalTransitDays / 365; freight/economic basis; delivery-limit filtering before choosing the winner; budget-independent prices; unavailable samples remain null. Checked 864 route evaluations at 4 grid centers across 3 origins, 2 cargo values, 2 cost bases, 3 delivery limits and 2 delay states.",
+  "limitations": "Named and sampled destinations are different coordinates. This is a resolution audit, not an equality gate. Table and Route outputs can also differ slightly at identical coordinates; the independent acquisition comparisons retain those differences.",
+  "reviewedAt": "2026-11-23T18:01:35.462580Z",
+  "actualExportValidation": {
+    "status": "passed",
+    "validatedAt": "2026-11-23T18:54:19.122Z",
+    "evidenceKind": "independent-validation-of-actual-selected-osdk-export",
+    "sourceSnapshotId": "fcf-isocost-road-grid-2026-11-23-r1-osdk-2026-11-23T18-53-07-898Z",
+    "sourceReleaseId": "fcf-isocost-road-grid-2026-11-23-r1",
+    "sourcePayloadSha256": "e581dc84d0e7a3f5bc1052b826e57e07822e61847886d45e47e0daa6bddae127",
+    "sourceMatrixSha256": "12620bd756d712a0f57dc23dfcff53e6c2b2ea7f66661c73991a6d7ce58f77f7",
+    "artifactPath": "apps/web/public/snapshots/isocost/fcf-isocost-road-grid-2026-11-23-r1-osdk-2026-11-23T18-53-07-898Z/model.json",
+    "artifactBytes": 10550847,
+    "artifactSha256": "c77ffce16a92c0216c3073e62dc9d5c28cf5a4a68af992d4e704f17de0e1532c",
+    "selectedArtifactExactlyMatchesImmutableSnapshot": true,
+    "sourcePairsReconciled": 72000,
+    "routedPairs": 35973,
+    "unavailablePairs": 36027,
+    "allSourceMetersDurationsStatusesSnapsAndMaskExactlyMatch": true,
+    "maxUnroundedBaseArithmeticDifference": 4.999947122996673e-10,
+    "preservedNamedDestinations": 38,
+    "preservedRoadRouteRecords": 114,
+    "preservationRule": "All named inland vectors exactly equal r3. All 114 road-route records exactly equal r3 after normalizing only new-release record and warehouse-destination IDs.",
+    "runtimeScenarioChecks": 864,
+    "maxRuntimeArithmeticDifference": 4.721437107946258e-08,
+    "namedVsGridComparisons": 228,
+    "availableNeighborWinnerMatches": 210,
+    "unavailableNeighborCases": 18,
+    "resolutionFindingsUnchangedFromLocalReview": true,
+    "unavailableNeighborDetails": [
+      {
+        "origin": "CNSGH",
+        "cargoValue": 80000,
+        "destination": "Detroit",
+        "cellIndex": 8142,
+        "status": "offshore"
+      },
+      {
+        "origin": "CNSGH",
+        "cargoValue": 80000,
+        "destination": "Savannah",
+        "cellIndex": 17548,
+        "status": "snap-too-far"
+      },
+      {
+        "origin": "CNSGH",
+        "cargoValue": 80000,
+        "destination": "East Coast air-prep warehouse — Springfield Gardens",
+        "cellIndex": 9773,
+        "status": "offshore"
+      },
+      {
+        "origin": "CNSGH",
+        "cargoValue": 300000,
+        "destination": "Detroit",
+        "cellIndex": 8142,
+        "status": "offshore"
+      },
+      {
+        "origin": "CNSGH",
+        "cargoValue": 300000,
+        "destination": "Savannah",
+        "cellIndex": 17548,
+        "status": "snap-too-far"
+      },
+      {
+        "origin": "CNSGH",
+        "cargoValue": 300000,
+        "destination": "East Coast air-prep warehouse — Springfield Gardens",
+        "cellIndex": 9773,
+        "status": "offshore"
+      },
+      {
+        "origin": "DEHAM",
+        "cargoValue": 80000,
+        "destination": "Detroit",
+        "cellIndex": 8142,
+        "status": "offshore"
+      },
+      {
+        "origin": "DEHAM",
+        "cargoValue": 80000,
+        "destination": "Savannah",
+        "cellIndex": 17548,
+        "status": "snap-too-far"
+      },
+      {
+        "origin": "DEHAM",
+        "cargoValue": 80000,
+        "destination": "East Coast air-prep warehouse — Springfield Gardens",
+        "cellIndex": 9773,
+        "status": "offshore"
+      },
+      {
+        "origin": "DEHAM",
+        "cargoValue": 300000,
+        "destination": "Detroit",
+        "cellIndex": 8142,
+        "status": "offshore"
+      },
+      {
+        "origin": "DEHAM",
+        "cargoValue": 300000,
+        "destination": "Savannah",
+        "cellIndex": 17548,
+        "status": "snap-too-far"
+      },
+      {
+        "origin": "DEHAM",
+        "cargoValue": 300000,
+        "destination": "East Coast air-prep warehouse — Springfield Gardens",
+        "cellIndex": 9773,
+        "status": "offshore"
+      },
+      {
+        "origin": "BRSSZ",
+        "cargoValue": 80000,
+        "destination": "Detroit",
+        "cellIndex": 8142,
+        "status": "offshore"
+      },
+      {
+        "origin": "BRSSZ",
+        "cargoValue": 80000,
+        "destination": "Savannah",
+        "cellIndex": 17548,
+        "status": "snap-too-far"
+      },
+      {
+        "origin": "BRSSZ",
+        "cargoValue": 80000,
+        "destination": "East Coast air-prep warehouse — Springfield Gardens",
+        "cellIndex": 9773,
+        "status": "offshore"
+      },
+      {
+        "origin": "BRSSZ",
+        "cargoValue": 300000,
+        "destination": "Detroit",
+        "cellIndex": 8142,
+        "status": "offshore"
+      },
+      {
+        "origin": "BRSSZ",
+        "cargoValue": 300000,
+        "destination": "Savannah",
+        "cellIndex": 17548,
+        "status": "snap-too-far"
+      },
+      {
+        "origin": "BRSSZ",
+        "cargoValue": 300000,
+        "destination": "East Coast air-prep warehouse — Springfield Gardens",
+        "cellIndex": 9773,
+        "status": "offshore"
+      }
+    ],
+    "qaExpectations": [
+      {
+        "case": "Chicago · Standard",
+        "gateway": "Savannah",
+        "totalUsd": 5458.2550931746855,
+        "transitDays": 36.915658777,
+        "withinBudget": true
+      },
+      {
+        "case": "Chicago · High-value",
+        "gateway": "Los Angeles / Long Beach",
+        "totalUsd": 7620.325903981192,
+        "transitDays": 28.246277132,
+        "withinBudget": false
+      },
+      {
+        "case": "Chicago · Tight deadline",
+        "gateway": "Los Angeles / Long Beach",
+        "totalUsd": 5577.307503200918,
+        "transitDays": 28.246277132,
+        "withinBudget": true
+      },
+      {
+        "case": "Hamburg → Chicago · Standard",
+        "gateway": "New York / New Jersey",
+        "totalUsd": 4112.571456742165,
+        "transitDays": 14.635604191,
+        "withinBudget": true
+      },
+      {
+        "case": "Santos → Chicago · Standard",
+        "gateway": "Savannah",
+        "totalUsd": 4584.830435640439,
+        "transitDays": 18.915658777,
+        "withinBudget": true
+      },
+      {
+        "case": "Shanghai → Chicago warehouse · Standard",
+        "gateway": "Savannah",
+        "totalUsd": 5486.625567806356,
+        "transitDays": 36.956286614,
+        "withinBudget": true
+      }
+    ],
+    "scopeNote": "The actual selected artifact was independently read and checked here; this does not independently attest browser screenshots, Foundry CI, SQL preservation queries, or operator actions. Original source limitations and all prior local-review evidence remain applicable."
+  }
+}

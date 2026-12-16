@@ -1,0 +1,34 @@
+{
+  "r2ImmutableArtifactUnchanged": true,
+  "r3NamedInputsAndLandUnchanged": true,
+  "r3ImmutableArtifactUnchanged": true,
+  "rawRoadMatrixExact": true,
+  "r1ImmutableArtifactUnchanged": true,
+  "status": "passed",
+  "checkedAt": "2026-11-23T18:53:25.582313Z",
+  "snapshotId": "fcf-isocost-road-grid-2026-11-23-r1-osdk-2026-11-23T18-53-07-898Z",
+  "releaseId": "fcf-isocost-road-grid-2026-11-23-r1",
+  "sourcePayloadSha256": "e581dc84d0e7a3f5bc1052b826e57e07822e61847886d45e47e0daa6bddae127",
+  "referenceSourcePayloadSha256": "e581dc84d0e7a3f5bc1052b826e57e07822e61847886d45e47e0daa6bddae127",
+  "numericOnlyHashReconstruction": "e581dc84d0e7a3f5bc1052b826e57e07822e61847886d45e47e0daa6bddae127",
+  "selectedSha256": "c77ffce16a92c0216c3073e62dc9d5c28cf5a4a68af992d4e704f17de0e1532c",
+  "selectedBytes": 10550847,
+  "counts": {
+    "isocostModel": 1,
+    "isocostGridChunk": 120,
+    "isocostDestination": 38,
+    "isocostOrigin": 3,
+    "isocostOceanRoute": 9,
+    "isocostRoadRoute": 114
+  },
+  "exactMetadataRouteOriginAndWarehouseDifferences": 0,
+  "numeric": {
+    "compared": 108261,
+    "different": 0,
+    "maximumAbsoluteDifference": 0.0
+  },
+  "independentWarehouseCatalogUnchanged": true,
+  "selectedEqualsImmutable": true,
+  "manifestHashesAndSizesVerified": true,
+  "note": "Only computed inland floats may differ within1e-8; all source metadata, origin profiles, marine/road geometry and land flags compare exactly. Actual source text hash was verified during OSDK extraction; this audit reconstructs it from original JSON number types."
+}
